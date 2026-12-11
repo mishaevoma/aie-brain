@@ -8,7 +8,7 @@ published: 2025-09-29
 ingested: 2026-11-17
 kind: article
 read: full
-concepts: [context-engineering, instruction-files, memory, multi-agent-systems, retrieval, tool-design]
+concepts: [agent-filesystems, context-engineering, instruction-files, memory, multi-agent-systems, retrieval, tool-design]
 ---
 
 # Effective context engineering for AI agents

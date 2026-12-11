@@ -224,3 +224,23 @@ Research into how agents run in production, as of November 2026: durable executi
 - sources/2026-11-12-openai-securing-persistent-agents.md
 - sources/2026-11-17-langchain-proactive-agents.md
 - sources/2026-11-22-suh-agent-platform-2027.md
+
+## [2026-12-11] ingest | Agent filesystems, workspaces and file-based memory (10 sources)
+
+- considered.md
+- glossary.md
+- index.md
+- overview.md
+- watchlist.md
+- concepts/ (9 files)
+- playbooks/building-an-agent-product.md
+- sources/ (15 files)
+
+Ten sources on giving agents files, read on 11 December 2026: Vercel's just-bash and bash-tool, Mintlify's virtual filesystem, the backends and memory pages of LangChain's Deep Agents, Anthropic's memory tool, Cloudflare's `@cloudflare/computer` with the Think changelog of 20 October 2026, Turso's AgentFS, TigerData's TigerFS with InfoQ's coverage, and Mastra's workspace documentation. All ten notes rest on a full reading, and the text of every page read was kept as a local capture in `raw/`, which is not committed. Undated documentation and READMEs are dated by their last-modified date, last commit or the day read, and say so under Caveats. A script compared each note's figures with its captures and looked for runs of eight or more words shared with them; the runs left are titles, URLs and lists of tool names.
+
+- New concept page: agent filesystems, with seven recurring designs and their trade-offs, a first guide to what should back the tree, and two disagreements.
+- Edited: memory, tool design, retrieval, permissions and sandboxing, agent platforms, agent identity and tenancy, side effects and approvals, context engineering, and step 4 of the product playbook. `sources/2026-04-15-cloudflare-project-think.md` gains a caveat: its filesystem was replaced through a breaking change.
+- `overview.md`: agreement 5 extended, a timeline entry for 2026, LangChain's view added to the shared-memory debate, and the publisher count redone. `glossary.md`: 7 terms. `watchlist.md`: a feed for agent filesystem projects and the leads found but not read.
+- Not ingested: Upstash's Redis filesystem post, which repeats the Mintlify design (`considered.md`), and OpenAI's Manifest, which the Agents SDK note of April 2026 already covers.
+- Contradictions recorded: LangChain calls a lost write to shared memory not catastrophic where Anthropic measured lost facts; AgentFS's README claims more audit than its specification records; TigerFS's introduction says every change is versioned where history is opt-in.
+- Left open: the new concept page is over the guide of about 600 words, like most concept pages.

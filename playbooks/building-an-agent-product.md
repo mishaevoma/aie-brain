@@ -1,7 +1,7 @@
 ---
 type: playbook
 title: "Building an agent product"
-updated: 2026-11-22
+updated: 2026-12-11
 reviewed: 2026-11-17
 ---
 
@@ -39,8 +39,9 @@ Detail: [tool design](../concepts/tool-design.md), [MCP](../concepts/mcp.md).
 - Load on demand: references and search instead of everything up front, procedures as skills. [Context engineering, Sep 2025](../sources/2025-09-29-anthropic-context-engineering.md) · [Agent Skills, Oct 2025](../sources/2025-10-16-anthropic-agent-skills.md)
 - Send the relevant parts, not everything that fits. In one test every model did worse with a full history than with the relevant extract from it. [Context rot, Jul 2025](../sources/2025-07-14-chroma-context-rot.md)
 - If tasks run long, decide now between compaction, notes on disk and subagents, and keep the full log outside the context window. [Context engineering, Sep 2025](../sources/2025-09-29-anthropic-context-engineering.md) · [Managed Agents, Apr 2026](../sources/2026-04-08-anthropic-managed-agents.md)
+- If the agent should explore material you already store, consider giving it files and a shell over that store, read-only and pruned to the user's rights, before giving it a sandbox per session. [Mintlify, Mar 2026](../sources/2026-03-24-mintlify-virtual-filesystem.md) · [bash-tool, Jan 2026](../sources/2026-01-07-vercel-introducing-bash-tool.md)
 
-Detail: [context engineering](../concepts/context-engineering.md), [retrieval](../concepts/retrieval.md), [memory](../concepts/memory.md).
+Detail: [context engineering](../concepts/context-engineering.md), [retrieval](../concepts/retrieval.md), [memory](../concepts/memory.md), [agent filesystems](../concepts/agent-filesystems.md).
 
 ## 5. Define done and let the agent check it
 

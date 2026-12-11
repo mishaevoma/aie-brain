@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Side effects and approvals"
-updated: 2026-11-18
+updated: 2026-12-11
 reviewed: 2026-11-18
 status: evolving
 ---
@@ -39,6 +39,7 @@ A durable runtime remembers how far a run got. It does not stop a tool call from
 **After it went wrong**
 
 - For every action that changes something, decide beforehand how it is reversed, and keep that path outside the agent: versions, backups it cannot alter, a delete that can be undone during a grace period, an owner who can remove what the agent posted. [Remediation, Jul 2025](../sources/2025-07-28-vanlightly-remediation.md) · [Railway, Apr 2026](../sources/2026-04-29-railway-ai-wants-to-nuke-your-database.md) · [Notion, Feb 2026](../sources/2026-02-27-notion-security-in-custom-agents.md)
+- For files that agents change, the storage can keep the undo: an operation log with savepoints and undo of one user's changes, or a copy-on-write layer over a read-only base that can be thrown away. See [agent filesystems](agent-filesystems.md). [TigerFS, Jun 2026](../sources/2026-06-01-tigerdata-tigerfs.md) · [AgentFS, Mar 2026](../sources/2026-03-11-turso-agentfs.md)
 - Expect no rollback across systems. [Determinism, Nov 2025](../sources/2025-11-24-vanlightly-determinism-in-durable-execution.md) Write an undo (a *compensation*) for each step. When a step gives up, run the undos in reverse order and include the failed step, because whether it took effect is unknown. This pattern is called a saga. Its source shows it for a fixed workflow; undoing steps that a model chose is not addressed. [Fault tolerance, Jun 2026](../sources/2026-06-04-langchain-fault-tolerance-in-langgraph.md)
 - Check that the safeguards of the human interface also bind the API. One platform's dashboard held a volume deletion for 48 hours while its API ran the same deletion at once, for an agent that had found an account-wide token on disk. [Railway, Apr 2026](../sources/2026-04-29-railway-ai-wants-to-nuke-your-database.md)
 

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Permissions, sandboxing and containment"
-updated: 2026-11-22
+updated: 2026-12-11
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -20,11 +20,14 @@ Risk is the likelihood of a failure times its blast radius, and giving an agent 
 
 - Limit the filesystem and the network together, at the operating-system level so child processes inherit the limits. With only one of the two, a hijacked agent can leak secrets or tamper its way out. [Claude Code sandboxing, Oct 2025](../sources/2025-10-20-anthropic-claude-code-sandboxing.md)
 - Deny network by default and send all traffic through a proxy with a domain allow-list. Treat each allowed domain as a capability you are granting. [Claude Code sandboxing, Oct 2025](../sources/2025-10-20-anthropic-claude-code-sandboxing.md) · [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md)
-- Keep real credentials outside the sandbox. Give it a scoped stand-in and let a proxy attach the real token after checking the request. [Claude Code sandboxing, Oct 2025](../sources/2025-10-20-anthropic-claude-code-sandboxing.md) · [Managed Agents, Apr 2026](../sources/2026-04-08-anthropic-managed-agents.md)
+- Keep real credentials outside the sandbox. Give it a scoped stand-in and let a proxy attach the real token after checking the request. An in-process shell can do the same at its fetch boundary, so that scripts never see the secret. [Claude Code sandboxing, Oct 2025](../sources/2025-10-20-anthropic-claude-code-sandboxing.md) · [Managed Agents, Apr 2026](../sources/2026-04-08-anthropic-managed-agents.md) · [just-bash, Oct 2026](../sources/2026-10-14-vercel-just-bash.md)
 - Use a disposable environment per session where data is sensitive. [Every, Aug 2026](../sources/2026-08-25-every-shared-company-agent.md) · [Managed Agents, Apr 2026](../sources/2026-04-08-anthropic-managed-agents.md)
 - Keep the agent loop outside the sandbox, with the session history, credentials and approval checks. Assume that anything reachable from inside will be leaked or abused, and that a check enforced inside can be bypassed. [Rivet, Jul 2026](../sources/2026-07-27-rivet-harness-outside-the-sandbox.md)
 - Keep whatever configures the agent out of its reach, since an agent can rewrite its own configuration. OpenAI treats the agent, its environment and its code as untrusted, and runs the gateway that configures the agent apart from the harness. [OpenAI, Nov 2026](../sources/2026-11-12-openai-securing-persistent-agents.md)
 - Start from no access and grant capabilities one at a time, instead of starting broad and taking away. [Project Think, Apr 2026](../sources/2026-04-15-cloudflare-project-think.md) · [Notion, Feb 2026](../sources/2026-02-27-notion-security-in-custom-agents.md)
+- Know where each rule is enforced. Path rules on an agent's file tools do not bind a shell, custom tools or MCP tools that reach the same files, and two agent frameworks say so of their own rules. With a shell present, put the limit in the storage backend, the mount or the sandbox. See [agent filesystems](agent-filesystems.md). [Deep Agents backends, Dec 2026](../sources/2026-12-09-langchain-deep-agents-backends.md) · [Mastra docs, Dec 2026](../sources/2026-12-11-mastra-sandboxes-and-filesystems.md)
+- Do not treat a shell interpreter that runs inside your process as a sandbox for hostile code. just-bash has no VM boundary and cannot reliably cap the memory of its WebAssembly runtimes, and its authors point to a VM for full isolation. [just-bash, Oct 2026](../sources/2026-10-14-vercel-just-bash.md)
+- Give an agent that only reads a filesystem that refuses every write. It needs no cleanup, and one session cannot corrupt another's view. [Mintlify, Mar 2026](../sources/2026-03-24-mintlify-virtual-filesystem.md)
 
 **Then add a gate**
 
@@ -71,4 +74,4 @@ On the provider side, the same principle appears as confidential inference: shri
 
 ## Related
 
-[Harness](harness.md) · [MCP](mcp.md) · [Memory](memory.md) · [Side effects and approvals](side-effects.md) · [Agent identity and tenancy](agent-identity.md) · [Agent platforms](agent-platforms.md) · [Running agents in production](production-operations.md)
+[Harness](harness.md) · [MCP](mcp.md) · [Memory](memory.md) · [Agent filesystems](agent-filesystems.md) · [Side effects and approvals](side-effects.md) · [Agent identity and tenancy](agent-identity.md) · [Agent platforms](agent-platforms.md) · [Running agents in production](production-operations.md)

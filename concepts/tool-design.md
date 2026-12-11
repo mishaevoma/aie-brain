@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Tool design"
-updated: 2026-11-17
+updated: 2026-12-11
 reviewed: 2026-11-17
 status: settled
 ---
@@ -28,6 +28,7 @@ An agent may call a tool, skip it or misuse it, and it decides from the descript
 
 - Settle the tool set by experiment. More tools give more capability and are harder to use well. Remove one tool at a time, and drop any that the results do not miss. [Huyen, Jan 2025](../sources/2025-01-07-huyen-agents.md)
 - Log every tool call with its parameters and output, and watch which tools are called and in what order. Tools that usually run together are candidates to merge. A tool the agent keeps misusing is a candidate to replace. [Huyen, Jan 2025](../sources/2025-01-07-huyen-agents.md)
+- For agents that search and analyse material, test a filesystem and one bash tool against a set of narrow lookup tools. Vercel says it rebuilt its own text-to-SQL agent this way to use fewer tokens and answer more accurately, without giving figures. See [agent filesystems](agent-filesystems.md). [bash-tool, Jan 2026](../sources/2026-01-07-vercel-introducing-bash-tool.md)
 
 **Inputs**
 
@@ -52,6 +53,7 @@ An agent may call a tool, skip it or misuse it, and it decides from the descript
 - Use deferred tool loading once definitions pass about 10K tokens: the model searches for tools and loads only the ones it needs. The threshold is Anthropic's guidance for its own tool-search feature. [Advanced tool use, Nov 2025](../sources/2025-11-24-anthropic-advanced-tool-use.md)
 - Do not have a model copy long text exactly. Pass it by reference or move it in code. In one test of copying, fidelity fell as the text grew in every model scored. [Context rot, Jul 2025](../sources/2025-07-14-chroma-context-rot.md)
 - Use programmatic tool calling when results are bulky or calls depend on each other: the model calls tools from code and returns aggregates. [Advanced tool use, Nov 2025](../sources/2025-11-24-anthropic-advanced-tool-use.md) · [Code execution with MCP, Nov 2025](../sources/2025-11-04-anthropic-code-execution-with-mcp.md)
+- Keep large reference material in files and let the agent slice it with shell commands (find, grep, jq, pipes), so only the output reaches the model. When grep has to run over a remote store, let the store's index narrow the candidates and match exactly in memory. [bash-tool, Jan 2026](../sources/2026-01-07-vercel-introducing-bash-tool.md) · [Mintlify, Mar 2026](../sources/2026-03-24-mintlify-virtual-filesystem.md)
 
 **Improving tools**
 
@@ -64,4 +66,4 @@ A dedicated no-op "think" tool helped in policy-heavy tool use in early 2025. Si
 
 ## Related
 
-[MCP](mcp.md) · [Context engineering](context-engineering.md) · [Evals](evals.md) · [Agents and workflows](agents-and-workflows.md)
+[MCP](mcp.md) · [Context engineering](context-engineering.md) · [Agent filesystems](agent-filesystems.md) · [Evals](evals.md) · [Agents and workflows](agents-and-workflows.md)

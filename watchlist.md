@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-11
 ---
 
 # Watchlist
@@ -46,6 +46,7 @@ Last checked: 2026-11-18 (seed on 17 November, then research on agent platforms 
 | Engineering blogs of companies that run agents | Stripe (stripe.dev/blog), Ramp (builders.ramp.com), Shopify (shopify.engineering), Spotify (engineering.atspotify.com), Dropbox (dropbox.tech), DoorDash (careersatdoordash.com/blog), Uber (uber.com/blog), Harvey (harvey.ai/blog), Sierra (sierra.ai/blog), Linear (linear.app/now), Notion (notion.com/blog), Atlassian (atlassian.com/blog), GitHub (github.blog), Meta (engineering.fb.com), Cognition (cognition.com/blog), Cursor (cursor.com/blog) | Accounts from teams that run agent platforms in production: the most useful kind of source for the runtime pages. |
 | AI Engineer talks | https://ai.engineer | Talks by teams that run agent platforms. Transcripts are rough, so check figures against the slides. |
 | IETF WIMSE working group | https://datatracker.ietf.org/wg/wimse/documents/ | Drafts on agent identity. Drafts expire and are replaced. |
+| Agent filesystem projects | https://github.com/vercel-labs/just-bash, https://github.com/tursodatabase/agentfs, https://github.com/timescale/tigerfs, https://github.com/cloudflare/computer | Young projects whose READMEs change faster than any post about them. The notes on the first three are dated by their last commit, so re-read before relying on a detail. |
 
 ## Open leads
 
@@ -77,7 +78,7 @@ Found during the research on agent platforms and durable runtimes (18 November 2
 - Talks from Temporal's Replay 2026 by companies that run agents on it. No transcripts were found.
 - Trigger.dev's documentation on its AI Agents SDK, which freezes an idle run instead of replaying it. A fifth mechanism for [durable execution](concepts/durable-execution.md), if it holds up.
 - Vercel, "The best workflow engine is a programming language" (August 2026).
-- Cloudflare: "Your agent needs a computer, not a container" (August 2026), "Building durable agents with Durable Objects", and the Agents documentation on durable execution.
+- Cloudflare: "Building durable agents with Durable Objects", and the Agents documentation on durable execution. ("Your agent needs a computer, not a container" was ingested on 11 December 2026.)
 - AWS, "Building ambient agents with Amazon Bedrock AgentCore" (October 2026), and its general guidance on multi-tenant agents beyond the one customer case ingested.
 - Google's documentation for its agent runtime and sessions.
 - Restate's customer story on Replit. Undated when checked, so not ingested.
@@ -123,3 +124,12 @@ These leads follow from Suh's platform blueprint. [Suh, Nov 2026](sources/2026-1
 - Comparative outcomes for a conversation view, a session view and an approval inbox, and maintenance costs for apps customized by agents.
 - *Formalizing Fermat's Last Theorem*, to check the tool-set example and Suh's inference about bespoke agent definitions.
 - Memory correctness under concurrent writers, conflicting evidence and access scopes for the proposed log/current-state layout.
+
+Found during the ingest on agent filesystems (11 December 2026) and not read:
+
+- Vercel's post on removing most of its text-to-SQL agent's tools, linked from the bash-tool changelog. It may hold the token and accuracy figures the changelog leaves out.
+- arXiv 2601.11672, which Mintlify cites for agents converging on filesystems.
+- Turso's other AgentFS posts: the announcement, FUSE, the overlay filesystem and AgentFS in the browser.
+- The `cloudflare/computer` repository and its tutorial, and Cloudflare's documentation of Think's workspace tools.
+- LangChain's OpenWiki, a generated repository wiki for coding agents, linked from its memory documentation.
+- Any measurement of a virtual filesystem, a FUSE mount and a real disk on agent workloads. Apart from Mintlify's start-up times, the sources give no performance figures.
