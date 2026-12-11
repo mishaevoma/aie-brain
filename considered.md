@@ -60,3 +60,4 @@ Rules:
 | 2026-11-17 | [Codex as a platform](https://developers.openai.com/blog/codex-as-a-platform) | no material | Positioning with no practice to act on. |
 | 2026-11-17 | [Horizon](https://sierra.ai/blog/horizon) | no material | Launch announcement. |
 | 2026-11-17 | [Missions](https://decagon.ai/blog/missions) | no material | Launch announcement. |
+| 2026-12-11 | [Building a really fast virtual filesystem for AI agents](https://upstash.com/blog/redis-virtual-fs) | no material | Repeats the Mintlify note's pattern (a just-bash mount whose grep becomes an index query) on Redis, read-only and without measurements. |

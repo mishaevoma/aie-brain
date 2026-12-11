@@ -1,6 +1,6 @@
 ---
 title: Index
-updated: 2026-11-22
+updated: 2026-12-11
 ---
 
 # Index
@@ -26,6 +26,7 @@ Start from the question you are facing. Each line names the pages to read, the m
 - Build a harness or adopt one? [Harness](concepts/harness.md), [Context layer](concepts/context-layer.md).
 - What rides in every prompt, and what is loaded on demand? [Context engineering](concepts/context-engineering.md), [Retrieval](concepts/retrieval.md), [Skills](concepts/skills.md).
 - RAG, search or a compiled wiki? [Retrieval](concepts/retrieval.md), [LLM wiki](concepts/llm-wiki.md).
+- Should my agent get files, and backed by what? [Agent filesystems](concepts/agent-filesystems.md), [Memory](concepts/memory.md), [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md).
 - How many tools, and when to load them on demand? [Tool design](concepts/tool-design.md), [MCP](concepts/mcp.md).
 - How do I connect an outside system? [MCP](concepts/mcp.md), [Tool design](concepts/tool-design.md).
 - How can the agent act without a person approving each step? [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md), [Human judgment and oversight](concepts/human-judgment.md).
@@ -98,6 +99,7 @@ One page per idea: definition, what to do, where sources disagree.
 - [Retrieval](concepts/retrieval.md) — cached prompt, hybrid search, agent-driven search, compiled wiki.
 - [LLM wiki](concepts/llm-wiki.md) — the pattern this repository follows, and its limits.
 - [Knowledge factory](concepts/knowledge-factory.md) — keeping company knowledge current for agents: three kinds of knowledge, flags, a curator agent, and what is still open.
+- [Agent filesystems](concepts/agent-filesystems.md) — files as the agent's interface: views over existing stores, mounts, memory paths, shells without a VM, database-backed workspaces, and where path rules stop.
 
 **Scale**
 
@@ -139,6 +141,10 @@ One page per idea: definition, what to do, where sources disagree.
 Newest first. Select a title for the wiki summary or “Read original” to open the publication.
 
 <!-- sources:start -->
+- 2026-12-11 · [Sandboxes and filesystems](sources/2026-12-11-mastra-sandboxes-and-filesystems.md) · Mastra · [Read original](<https://mastra.ai/docs/sandbox/overview>)
+- 2026-12-11 · [Memory tool](sources/2026-12-11-anthropic-memory-tool.md) · Anthropic · [Read original](<https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool>)
+- 2026-12-09 · [Backends](sources/2026-12-09-langchain-deep-agents-backends.md) · LangChain · [Read original](<https://docs.langchain.com/oss/javascript/deepagents/backends>)
+- 2026-12-01 · [Memory](sources/2026-12-01-langchain-deep-agents-memory.md) · LangChain · [Read original](<https://docs.langchain.com/oss/javascript/deepagents/memory>)
 - 2026-11-22 · [Agent platform of 2027](sources/2026-11-22-suh-agent-platform-2027.md) · John Suh · [Read original](<https://x.com/john_ssuh/status/2124336124172935336>)
 - 2026-11-21 · [How to build a knowledge factory](sources/2026-11-21-chase-how-to-build-a-knowledge-factory.md) · Harrison Chase · [Read original](<https://x.com/hwchase17/status/2124181216719151585>)
 - 2026-11-17 · [Durable Execution](sources/2026-11-17-pydantic-durable-execution.md) · Pydantic · [Read original](<https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/>)
@@ -177,6 +183,7 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-10-19 · [Making every harness durable](sources/2026-10-19-vercel-making-every-harness-durable.md) · Pranay Prakash, Eric Dodds · [Read original](<https://vercel.com/blog/making-every-harness-durable>)
 - 2026-10-18 · [Coding-agent harnesses, taken apart: Codex, Claude Code, Cursor, OpenCode, Aider, Goose, Cline and T3 Code](sources/2026-10-18-loams-coding-agent-harnesses.md) · Dinakaran · [Read original](<https://www.loams.dev/blog/coding-agent-harnesses>)
 - 2026-10-15 · [Running Durable Agents on Vercel](sources/2026-10-15-vercel-running-durable-agents.md) · Anshuman Bhardwaj · [Read original](<https://vercel.com/kb/guide/durable-ai-agents>)
+- 2026-10-14 · [just-bash](sources/2026-10-14-vercel-just-bash.md) · Vercel Labs · [Read original](<https://github.com/vercel-labs/just-bash>)
 - 2026-10-14 · [Resilience for long-running Microsoft Foundry hosted agents](sources/2026-10-14-microsoft-foundry-hosted-agent-resilience.md) · Microsoft · [Read original](<https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-resilience>)
 - 2026-10-13 · [Redesigning source control at Anthropic](sources/2026-10-13-anthropic-redesigning-source-control.md) · Nick G., S.G., R.K., Dan C., Garrett H., Ben L., Colin M., Joe P. · [Read original](<https://www.anthropic.com/research/redesigning-source-control>)
 - 2026-10-08 · [The immortal life of Pi (Running the Pi coding agent on Temporal)](sources/2026-10-08-temporal-immortal-life-of-pi.md) · Moe Abadi · [Read original](<https://temporal.io/blog/the-immortal-life-of-pi-running-the-pi-coding-agent-on-temporal>)
@@ -193,6 +200,7 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-08-11 · [Delegating Engineering Work To Cloud-Based Agents](sources/2026-08-11-doordash-cloud-based-agents.md) · Santosh Banda, Jeffrey Hwang, Siddarth Kodwani · [Read original](<https://careersatdoordash.com/blog/delegating-engineering-work-to-cloud-based-agents/>)
 - 2026-08-10 · [How we built Linear Agent](sources/2026-08-10-linear-how-we-built-linear-agent.md) · Matthijs Wolting · [Read original](<https://linear.app/now/how-we-built-linear-agent>)
 - 2026-08-06 · [Durable, flexible multi-agent systems](sources/2026-08-06-temporal-durable-flexible-multi-agent-systems.md) · Melanie Warrick · [Read original](<https://temporal.io/blog/durable-flexible-multi-agent-systems>)
+- 2026-08-03 · [Your agent needs a computer, not a container — introducing @cloudflare/computer](sources/2026-08-03-cloudflare-your-agent-needs-a-computer.md) · Matt Carey, Aron Carroll · [Read original](<https://blog.cloudflare.com/cloudflare-computer/>)
 - 2026-07-30 · [The Session You Cannot Take With You](sources/2026-07-30-earendil-session-you-cannot-take-with-you.md) · Earendil Engineering · [Read original](<https://earendil.com/posts/session-portability/>)
 - 2026-07-29 · [Agency: Secure, scalable sandboxes for agents](sources/2026-07-29-sierra-agency-sandboxes-for-agents.md) · Rohith Ravi · [Read original](<https://sierra.ai/blog/agency-secure-scalable-sandboxes-for-agents>)
 - 2026-07-28 · [Hand-writing better CLAUDE.md/AGENTS.md and skills (untitled post)](sources/2026-07-28-theo-rewriting-agents-md-by-hand.md) · Theo Browne · [Read original](<https://x.com/theo/status/2082009220631953782>)
@@ -207,6 +215,7 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-06-15 · [Agent checkpointing is far from production-grade resiliency](sources/2026-06-15-restate-checkpointing-is-not-resiliency.md) · Giselle van Dongen · [Read original](<https://restate.dev/blog/why-checkpointing-is-not-production-grade-durable-execution>)
 - 2026-06-08 · [It’s safe to close your laptop now: Hosting coding agents on Amazon Bedrock AgentCore](sources/2026-06-08-aws-hosting-coding-agents-on-agentcore.md) · Evandro Franco, Eashan Kaushik, Kosti Vasilakakis, Mark Roy, Abhimanyu Siwach, Shreyas Subramanian · [Read original](<https://aws.amazon.com/blogs/machine-learning/its-safe-to-close-your-laptop-now-hosting-coding-agents-on-amazon-bedrock-agentcore/>)
 - 2026-06-04 · [Fault Tolerance in LangGraph: Retries, Timeouts, and Error Handlers](sources/2026-06-04-langchain-fault-tolerance-in-langgraph.md) · Quanzheng Long, Sydney Runkle · [Read original](<https://www.langchain.com/blog/fault-tolerance-in-langgraph>)
+- 2026-06-01 · [TigerFS](sources/2026-06-01-tigerdata-tigerfs.md) · Michael Freedman · [Read original](<https://github.com/timescale/tigerfs>)
 - 2026-05-28 · [Under the River](sources/2026-05-28-shopify-under-the-river.md) · Burke Libbey, Javier Moreno, River · [Read original](<https://shopify.engineering/under-the-river>)
 - 2026-05-25 · [How we contain Claude across products](sources/2026-05-25-anthropic-how-we-contain-claude.md) · Max McGuinness, Mikaela Grace, Jiri De Jonghe, Jake Eaton, Abel Ribbink · [Read original](<https://www.anthropic.com/research/how-we-contain-claude>)
 - 2026-05-21 · [Solving the Identity Crisis for AI Agents](sources/2026-05-21-uber-solving-identity-crisis-for-ai-agents.md) · Matt Mathew, Prasad Borole, Meng Huang, Sergey Burykin, Gaurav Goel, Bayard Walsh · [Read original](<https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/>)
@@ -231,8 +240,10 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-04-02 · [LLM Knowledge Bases](sources/2026-04-02-karpathy-llm-knowledge-bases.md) · Andrej Karpathy · [Read original](<https://x.com/karpathy/status/2039805659525644595>)
 - 2026-03-30 · [Announcing GA for Worker Versioning and Public Preview for Upgrade on Continue-as-New](sources/2026-03-30-temporal-worker-versioning-ga.md) · Brandon Chavis · [Read original](<https://temporal.io/blog/ga-worker-versioning-public-preview-upgrade-on-continue-as-new>)
 - 2026-03-25 · [How we built Claude Code auto mode](sources/2026-03-25-anthropic-claude-code-auto-mode.md) · John Hughes · [Read original](<https://www.anthropic.com/research/claude-code-auto-mode>)
+- 2026-03-24 · [How we built a virtual filesystem for our Assistant](sources/2026-03-24-mintlify-virtual-filesystem.md) · Dens Sumesh · [Read original](<https://www.mintlify.com/blog/how-we-built-a-virtual-filesystem-for-our-assistant>)
 - 2026-03-24 · [Harness design for long-running application development](sources/2026-03-24-anthropic-harness-design-long-running-apps.md) · Prithvi Rajasekaran · [Read original](<https://www.anthropic.com/research/harness-design-long-running-apps>)
 - 2026-03-17 · [Ranking Engineer Agent (REA): The Autonomous AI Agent Accelerating Meta’s Ads Ranking Innovation](sources/2026-03-17-meta-ranking-engineer-agent.md) · Ashwin Kumar, Erwin Gao, Matan Levi, Sheela Yadawad, Sherman Wong, Sneha Iyer, Vinodh Kumar Sunkara · [Read original](<https://engineering.fb.com/2026/03/17/developer-tools/ranking-engineer-agent-rea-autonomous-ai-system-accelerating-meta-ads-ranking-innovation/>)
+- 2026-03-11 · [AgentFS](sources/2026-03-11-turso-agentfs.md) · Turso · [Read original](<https://github.com/tursodatabase/agentfs>)
 - 2026-03-11 · [Updating AI Agents safely in production](sources/2026-03-11-restate-updating-agents-safely.md) · Giselle van Dongen, Francesco Guardiani · [Read original](<https://restate.dev/blog/dealing-with-versioning-in-long-running-agents>)
 - 2026-03-09 · [Under the hood: Security architecture of GitHub Agentic Workflows](sources/2026-03-09-github-agentic-workflows-security.md) · Landon Cox, Jiaxiao Zhou · [Read original](<https://github.blog/ai-and-ml/generative-ai/under-the-hood-security-architecture-of-github-agentic-workflows/>)
 - 2026-03-06 · [Eval awareness in Claude Opus 4.6's BrowseComp performance](sources/2026-03-06-anthropic-eval-awareness-browsecomp.md) · Russell Coleman · [Read original](<https://www.anthropic.com/research/eval-awareness-browsecomp>)
@@ -244,6 +255,7 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-01-12 · [Why We Built Our Own Background Agent](sources/2026-01-12-ramp-background-agent.md) · Zach Bruggeman, Jason Quense, Rahul Sengottuvelu · [Read original](<https://builders.ramp.com/post/why-we-built-our-background-agent>)
 - 2026-01-09 · [Code And Let Live](sources/2026-01-09-fly-code-and-let-live.md) · Kurt Mackey · [Read original](<https://fly.io/blog/code-and-let-live/>)
 - 2026-01-09 · [Demystifying evals for AI agents](sources/2026-01-09-anthropic-demystifying-evals.md) · Mikaela Grace, Jeremy Hadfield, Rodrigo Olivares, Jiri De Jonghe · [Read original](<https://www.anthropic.com/research/demystifying-evals-for-ai-agents>)
+- 2026-01-07 · [Introducing bash-tool for filesystem-based context retrieval](sources/2026-01-07-vercel-introducing-bash-tool.md) · Malte Ubl, Andrew Qu · [Read original](<https://vercel.com/changelog/introducing-bash-tool-for-filesystem-based-context-retrieval>)
 - 2025-12-11 · [How to think about durable execution](sources/2025-12-11-hatchet-how-to-think-about-durable-execution.md) · Alexander Belanger · [Read original](<https://hatchet.run/blog/durable-execution>)
 - 2025-12-10 · [The Three Durable Function Forms](sources/2025-12-10-vanlightly-three-durable-function-forms.md) · Jack Vanlightly · [Read original](<https://jack-vanlightly.com/blog/2025/12/10/the-three-durable-function-forms>)
 - 2025-12-09 · [Background Coding Agents: Predictable Results Through Strong Feedback Loops (Honk, Part 3)](sources/2025-12-09-spotify-feedback-loops-part-3.md) · Max Charas, Marc Bruggmann · [Read original](<https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3>)

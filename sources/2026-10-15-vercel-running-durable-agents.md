@@ -8,7 +8,7 @@ published: 2026-10-15
 ingested: 2026-11-17
 kind: docs
 read: full
-concepts: [production-operations, side-effects]
+concepts: [agent-filesystems, agent-platforms, production-operations, side-effects]
 ---
 
 # Running Durable Agents on Vercel

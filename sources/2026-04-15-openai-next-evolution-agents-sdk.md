@@ -8,7 +8,7 @@ published: 2026-04-15
 ingested: 2026-11-17
 kind: article
 read: full
-concepts: [agent-platforms]
+concepts: [agent-filesystems, agent-platforms]
 ---
 
 # The next evolution of the Agents SDK

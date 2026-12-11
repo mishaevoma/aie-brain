@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-11
 ---
 
 # Glossary
@@ -18,6 +18,7 @@ One line per term. The linked page has the detail and the sources.
 - **Admission control** — Deciding when an accepted task may start: a queue with limits between accepting work and running it. [Background agents](concepts/background-agents.md)
 - **Agent** — A model running in a loop that chooses its own steps and tool calls. Model plus harness. [Agents and workflows](concepts/agents-and-workflows.md)
 - **Agent definition** — The reusable configuration from which agent instances and sessions are created. [Agent platforms](concepts/agent-platforms.md)
+- **Agent filesystem (virtual filesystem)** — The directory tree an agent lists, reads, searches and writes, answered from memory, a database, a search index or object storage as often as from a disk. [Agent filesystems](concepts/agent-filesystems.md)
 - **Agent interface** — Where people give work, receive results and review proposed actions. [Agent interfaces](concepts/agent-interfaces.md)
 - **Agent identity** — An agent's own verifiable identity, distinct from the person who asked and the platform that runs it. [Agent identity and tenancy](concepts/agent-identity.md)
 - **Agent platform (agent runtime)** — The shared infrastructure agents run on in production: session record, loop host, sandboxes, tool gateway, triggers, queue, traces. [Agent platforms](concepts/agent-platforms.md)
@@ -110,13 +111,16 @@ One line per term. The linked page has the detail and the sources.
 - **Managed agent runtime** — A hosted service that runs the loop, the session history, the sandboxes, or all of them. [Managed agent runtimes](concepts/managed-agent-runtimes.md)
 - **MCP (Model Context Protocol)** — A standard way to connect an agent to tools and data outside its harness. [MCP](concepts/mcp.md)
 - **Memory** — Knowledge from experience that an agent keeps across sessions as readable context. [Memory](concepts/memory.md)
+- **Memory tool** — Anthropic's file tool for memory: Claude asks for operations under `/memories`, and the application carries them out on storage it controls. [Memory](concepts/memory.md)
 - **Meta-harness** — Infrastructure that fixes the interfaces around an agent (session, harness, sandbox) but not the loop. Also the title of a paper on improving harness code from traces. [Harness](concepts/harness.md)
 - **Micro agent** — A short agent loop inside otherwise deterministic code. [Agents and workflows](concepts/agents-and-workflows.md)
+- **Mount (path-prefix routing)** — Attaching a store at a path prefix, so that one tree spans several backends, each with its own lifetime and write rule. [Agent filesystems](concepts/agent-filesystems.md)
 - **Observe mode** — A gate that logs what it would block without blocking. [Verification](concepts/verification.md)
 - **On behalf of** — An agent acting with a named person's authority, limited by that person's rights. [Agent identity and tenancy](concepts/agent-identity.md)
 - **Open coding, axial coding** — Writing a free-form note on each failure, then grouping the notes into failure modes. The two steps of error analysis. [Error analysis](concepts/error-analysis.md)
 - **Orchestration tax** — What your agents produce minus what you can stand behind. [Human judgment](concepts/human-judgment.md)
 - **Orchestrator-workers** — A lead agent decides subtasks at run time, delegates them and merges the results. [Multi-agent systems](concepts/multi-agent-systems.md)
+- **Overlay filesystem (copy-on-write)** — A writable layer over a read-only base: reads fall through to the base, changes stay in the layer and can be kept or thrown away. [Agent filesystems](concepts/agent-filesystems.md)
 - **pass@k / pass^k** — The chance of at least one success in k tries / the chance that all k succeed. [Evals](concepts/evals.md)
 - **Poka-yoke** — Designing a tool so that mistakes are hard to make. [Tool design](concepts/tool-design.md)
 - **Pool, bridge, silo** — Three places to enforce tenant isolation: application code on a shared runtime, a gateway that swaps credentials, a runtime per customer. [Agent identity and tenancy](concepts/agent-identity.md)
@@ -136,12 +140,14 @@ One line per term. The linked page has the detail and the sources.
 
 - **Sandbox** — The boundary on what any action can reach: files, network, credentials. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
 - **Sandbox as a tool** — The loop runs outside the sandbox and reaches it through tool calls. [Agent platforms](concepts/agent-platforms.md)
+- **Savepoint** — A named point in a shared workspace's history to which every file can be rolled back in one step. [Agent filesystems](concepts/agent-filesystems.md)
 - **Scaffold, scaffolding** — Older words for the code around the model. Here: the harness, or one removable part of it. [Harness](concepts/harness.md)
 - **Schema** — The instruction file that tells an agent how a wiki is organised and maintained. [LLM wiki](concepts/llm-wiki.md)
 - **Session** — The agent's execution state and intermediate calls, which may be presented through a separate conversation. [Agent interfaces](concepts/agent-interfaces.md)
 - **Session log** — The durable, append-only record of everything in a run, kept outside the context window. [Long-running agents](concepts/long-running-agents.md)
 - **Side effect** — Anything an agent does that changes the world outside its own run. [Side effects and approvals](concepts/side-effects.md)
 - **Skill** — A folder with a `SKILL.md` and optional scripts, loaded only when a task needs it. [Skills](concepts/skills.md)
+- **Sleep time compute (background consolidation)** — Merging recent conversations into memory in a scheduled pass between them, a term LangChain's memory documentation uses. Compare dreaming. [Memory](concepts/memory.md)
 - **Snapshot** — A saved image of a sandbox's disk, sometimes with its memory. [Durable execution](concepts/durable-execution.md)
 - **Software factory** — The systems a company's best engineers build so that everyone can build software through agents. [Knowledge factory](concepts/knowledge-factory.md)
 - **Split brain** — Two sets of instructions for one project drifting apart because tools read different files. [Instruction files](concepts/instruction-files.md)
@@ -160,3 +166,4 @@ One line per term. The linked page has the detail and the sources.
 - **Version pinning** — Keeping each run on the release it started with. [Running agents in production](concepts/production-operations.md)
 - **Warm pool** — Sandboxes started ahead of demand, so that a session does not wait for one. [Agent platforms](concepts/agent-platforms.md)
 - **Workflow** — Model calls and tools wired together along code paths you define. [Agents and workflows](concepts/agents-and-workflows.md)
+- **Workspace** — The files an agent is given for its work, often with runtimes that can run commands against them. Kept best in storage that outlives any one sandbox. [Agent filesystems](concepts/agent-filesystems.md)

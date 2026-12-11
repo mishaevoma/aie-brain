@@ -8,7 +8,7 @@ published: 2026-04-15
 ingested: 2026-11-17
 kind: article
 read: full
-concepts: [agent-platforms, long-running-agents, multi-agent-systems, sandboxing-and-permissions]
+concepts: [agent-filesystems, agent-platforms, long-running-agents, multi-agent-systems, sandboxing-and-permissions]
 ---
 
 # Project Think: building the next generation of AI agents on Cloudflare
@@ -43,3 +43,4 @@ concepts: [agent-platforms, long-running-agents, multi-agent-systems, sandboxing
 ## Caveats
 
 - A vendor's launch post. Project Think was a preview with APIs expected to change, and the cost comparison is illustrative, not measured.
+- They did change. Since 20 October 2026 Think agents use the workspace of `@cloudflare/computer`, `@cloudflare/shell` is deprecated, and existing workspace files have to be copied over by hand. See [Your agent needs a computer, not a container](2026-08-03-cloudflare-your-agent-needs-a-computer.md).

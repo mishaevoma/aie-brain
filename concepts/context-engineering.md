@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Context engineering"
-updated: 2026-11-17
+updated: 2026-12-11
 reviewed: 2026-11-17
 status: settled
 ---
@@ -50,7 +50,7 @@ Four names for what goes wrong, useful when reading a bad transcript. [How to fi
 
 - Use compaction for long back-and-forth: summarise near the limit and continue. Tune the summary for recall first. Clearing old tool results is the lightest form. [Context engineering, Sep 2025](../sources/2025-09-29-anthropic-context-engineering.md)
 - Treat the summariser as a component of its own, and collect eval data on it. It is easy to add and hard to get right, and one team fine-tuned a smaller model for the job. [How to fix your context, Jun 2025](../sources/2025-06-26-breunig-how-to-fix-your-context.md) · [Cognition, Jun 2025](../sources/2025-06-12-cognition-dont-build-multi-agents.md)
-- Use structured notes for milestone work: the agent writes progress outside the window and reads it back. [Context engineering, Sep 2025](../sources/2025-09-29-anthropic-context-engineering.md)
+- Use structured notes for milestone work: the agent writes progress outside the window and reads it back. [Context engineering, Sep 2025](../sources/2025-09-29-anthropic-context-engineering.md) Anthropic's memory tool offers this as an API, and its documentation pairs it with compaction and with clearing old tool results, so that whatever must survive is on file before the window is cleared. [Memory tool, Dec 2026](../sources/2026-12-11-anthropic-memory-tool.md)
 - Use subagents for exploration: each works in a clean context and returns a condensed summary of about 1,000 to 2,000 tokens, or writes to a file and returns a reference. [Context engineering, Sep 2025](../sources/2025-09-29-anthropic-context-engineering.md) · [Multi-agent research system, Jun 2025](../sources/2025-06-13-anthropic-multi-agent-research-system.md)
 
 ## Risks
