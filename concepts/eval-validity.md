@@ -60,4 +60,4 @@ See [running agents in production](production-operations.md) for what to add.
 
 ## Related
 
-[Evals](evals.md) · [Running agents in production](production-operations.md) · [Harness](harness.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)
+[Evals](evals.md) · [Running agents in production](production-operations.md) · [Harness](harness.md) · [Evaluating bots, and bots as testers](bot-evaluation.md) · [Learned game agents](learned-game-agents.md)

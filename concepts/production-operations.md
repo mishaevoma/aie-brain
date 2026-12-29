@@ -65,4 +65,4 @@ Quality can fall while the model stays the same, and pre-release evals will not 
 
 ## Related
 
-[Evals](evals.md) · [Trusting eval numbers](eval-validity.md) · [Harness](harness.md) · [Long-running agents](long-running-agents.md) · [Durable execution](durable-execution.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Side effects and approvals](side-effects.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Live parameters](live-parameters.md)
+[Evals](evals.md) · [Trusting eval numbers](eval-validity.md) · [Harness](harness.md) · [Long-running agents](long-running-agents.md) · [Durable execution](durable-execution.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Side effects and approvals](side-effects.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Live parameters](live-parameters.md) · [Worlds open to agents](worlds-open-to-agents.md)

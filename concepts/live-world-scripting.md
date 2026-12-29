@@ -70,4 +70,4 @@ None of these is proven. The budget per family did not end the attacks on Second
 
 ## Related
 
-[Permissions, sandboxing and containment](sandboxing-and-permissions.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Embodied control](embodied-control.md) · [Directors and game masters](ai-directors.md) · [Live parameters](live-parameters.md) · [Skills](skills.md)
+[Permissions, sandboxing and containment](sandboxing-and-permissions.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Embodied control](embodied-control.md) · [Directors and game masters](ai-directors.md) · [Live parameters](live-parameters.md) · [Skills](skills.md) · [Background agents](background-agents.md) · [Side effects and approvals](side-effects.md)

@@ -37,9 +37,10 @@ Unfair matches drive people away. When Activision loosened skill matching in Cal
 - Turn a failure that ruins the player's plan into a rule. Ellie's hiding worked 90 to 95% of the time, which was not enough, so enemies ignore her while the player sneaks. [Ellie, Apr 2015](../sources/2015-04-17-dyckhoff-ellie-buddy-ai.md)
 - Let it speak only of what the player can check from where they stand. [Ellie, Apr 2015](../sources/2015-04-17-dyckhoff-ellie-buddy-ai.md) Pair every "look there" with a marker. [Elizabeth, Mar 2014](../sources/2014-03-20-gamesbeat-elizabeth-companion.md)
 - Choose its place by the player's attention: near and in view while exploring, out of the line of fire in a fight. [Elizabeth, Mar 2014](../sources/2014-03-20-gamesbeat-elizabeth-companion.md)
+- Check that it does what it says. PUBG's teammate, steered by a 2B model in a two-week live beta, was rated higher for its talk than for its play: 2.58 of 5 for combat skill and 2.99 for obeying commands. Some players complained that it acknowledged requests and did not carry them out. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
 - Ration help with long timers. A gift every minute stops being one. [Ellie, Apr 2015](../sources/2015-04-17-dyckhoff-ellie-buddy-ai.md)
 
-Both companions belong to games with one player. This brain's reading is that their hidden tricks do not carry over to a shared world, where somebody else is always watching.
+Ellie and Elizabeth belong to games with one player. This brain's reading is that their hidden tricks do not carry over to a shared world, where somebody else is always watching.
 
 **Match fairly and say so**
 

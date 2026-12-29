@@ -54,4 +54,4 @@ This brain's reading for a team without a machine-learning group: write the scri
 
 ## Related
 
-[Bots as opponents and companions](believable-bots.md) · [Classical game AI](classical-game-ai.md) · [Embodied control](embodied-control.md) · [Bot movement and sensing](bot-movement-and-sensing.md) · [Evals](evals.md)
+[Bots as opponents and companions](believable-bots.md) · [Classical game AI](classical-game-ai.md) · [Embodied control](embodied-control.md) · [Bot movement and sensing](bot-movement-and-sensing.md) · [Evals](evals.md) · [Trusting eval numbers](eval-validity.md)

@@ -8,7 +8,7 @@ published: 2026-02-11
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [bot-movement-and-sensing]
+concepts: [bot-movement-and-sensing, classical-game-ai]
 ---
 
 # NPC Technical Rundown

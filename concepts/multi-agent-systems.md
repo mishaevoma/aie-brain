@@ -77,4 +77,4 @@ Suh proposes a platform that supports both one general agent and many bespoke de
 
 ## Related
 
-[Agents and workflows](agents-and-workflows.md) · [Long-running agents](long-running-agents.md) · [Verification](verification.md) · [Context engineering](context-engineering.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Talking in a group](group-conversation.md)
+[Agents and workflows](agents-and-workflows.md) · [Long-running agents](long-running-agents.md) · [Verification](verification.md) · [Context engineering](context-engineering.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Talking in a group](group-conversation.md) · [Worlds open to agents](worlds-open-to-agents.md)

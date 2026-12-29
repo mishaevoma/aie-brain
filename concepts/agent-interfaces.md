@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Agent interfaces"
-updated: 2026-11-22
+updated: 2026-12-29
 reviewed: 2026-11-22
 status: evolving
 ---
@@ -33,4 +33,4 @@ Harvey describes one run reached from several surfaces, while Suh argues for a c
 
 ## Related
 
-[Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Harness](harness.md) · [Human judgment](human-judgment.md) · [Side effects and approvals](side-effects.md)
+[Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Harness](harness.md) · [Human judgment](human-judgment.md) · [Side effects and approvals](side-effects.md) · [Voice agents](voice-agents.md)

@@ -8,7 +8,7 @@ published: 2026-03-10
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [bot-movement-and-sensing]
+concepts: [bot-movement-and-sensing, classical-game-ai]
 ---
 
 # Supporting thousands of NPCs in Kingdom Come: Deliverance & Kingdom Come: Deliverance 2

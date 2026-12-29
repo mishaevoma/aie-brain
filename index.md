@@ -108,10 +108,10 @@ One page per idea: definition, what to do, where sources disagree.
 **Configuring an agent**
 
 - [Instruction files](concepts/instruction-files.md) — `AGENTS.md` and `CLAUDE.md`: keep short, use as an index, one source of truth.
-- [Skills](concepts/skills.md) — procedures loaded on demand, how to write and prune them.
+- [Skills](concepts/skills.md) — procedures loaded on demand, how to write and prune them, and what happens when an agent writes its own.
 - [MCP](concepts/mcp.md) — connecting outside tools and data, what it costs in context, long-running calls, security.
 - [Tool design](concepts/tool-design.md) — writing tools for a model: shape, choosing the set, inputs, outputs, edits, large tool sets.
-- [Memory](concepts/memory.md) — layers, dreaming, when and where to write, risks.
+- [Memory](concepts/memory.md) — layers, dreaming, when and where to write, searching the raw record, risks.
 
 **Information**
 
@@ -122,8 +122,8 @@ One page per idea: definition, what to do, where sources disagree.
 
 **Scale**
 
-- [Multi-agent systems](concepts/multi-agent-systems.md) — when several agents pay off and when one thread is better, delegation, coordination, risks.
-- [Long-running agents](concepts/long-running-agents.md) — state on disk, evaluators, scaffolding that expires, cost.
+- [Multi-agent systems](concepts/multi-agent-systems.md) — when several agents pay off and when one thread is better, delegation, coordination, agents in one running world, risks.
+- [Long-running agents](concepts/long-running-agents.md) — state on disk, evaluators, scaffolding that expires, cost, and lessons from agents that play long games.
 - [Running agents in production](concepts/production-operations.md) — regressions, deploys and version pinning, infrastructure at agent volume, queues and cost.
 
 **Runtime**
@@ -164,7 +164,7 @@ One page per idea: definition, what to do, where sources disagree.
 
 **Safety and people**
 
-- [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md) — boundary first, gate second, untrusted content.
+- [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md) — boundary first, gate second, untrusted content, generated code inside a running product.
 - [Human judgment and oversight](concepts/human-judgment.md) — what stays with the person, and how to keep it.
 
 ## Maintenance

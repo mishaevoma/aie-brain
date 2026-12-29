@@ -52,4 +52,4 @@ A durable runtime remembers how far a run got. It does not stop a tool call from
 
 ## Related
 
-[Durable execution](durable-execution.md) · [Human judgment](human-judgment.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Agent identity and tenancy](agent-identity.md) · [Background agents](background-agents.md) · [Tool design](tool-design.md) · [Scripts in a live world](live-world-scripting.md) · [Live parameters](live-parameters.md)
+[Durable execution](durable-execution.md) · [Human judgment](human-judgment.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Agent identity and tenancy](agent-identity.md) · [Background agents](background-agents.md) · [Tool design](tool-design.md) · [Scripts in a live world](live-world-scripting.md) · [Live parameters](live-parameters.md) · [Directors and game masters](ai-directors.md)

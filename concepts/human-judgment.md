@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Human judgment and oversight"
-updated: 2026-11-18
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -62,4 +62,4 @@ Which actions need a person's approval, and how an approval can wait for days, i
 
 ## Related
 
-[Verification](verification.md) · [Compounding](compounding.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Side effects and approvals](side-effects.md) · [Background agents](background-agents.md) · [Agent identity and tenancy](agent-identity.md)
+[Verification](verification.md) · [Compounding](compounding.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Side effects and approvals](side-effects.md) · [Background agents](background-agents.md) · [Agent identity and tenancy](agent-identity.md) · [Live parameters](live-parameters.md)

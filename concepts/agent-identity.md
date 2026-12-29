@@ -55,4 +55,4 @@ He also suggests keeping `.env` files in that shared filesystem. This differs fr
 
 ## Related
 
-[Permissions and sandboxing](sandboxing-and-permissions.md) · [Side effects and approvals](side-effects.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [MCP](mcp.md)
+[Permissions and sandboxing](sandboxing-and-permissions.md) · [Side effects and approvals](side-effects.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [MCP](mcp.md) · [Worlds open to agents](worlds-open-to-agents.md)

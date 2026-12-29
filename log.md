@@ -465,3 +465,20 @@ Fifth batch: code that players or agents run inside a shared world.
 - concepts/worlds-open-to-agents.md
 - sources/ (10 files)
 - Reworded eleven phrases in source notes that shared eight or more words with their originals, and four sentences on concept pages for precision.
+
+## [2026-12-29] lint | After the ingest on games and live worlds: links between new and older pages
+
+- index.md
+- overview.md
+- concepts/ (17 files)
+- site/graph_gif.html
+- sources/2026-02-11-hytale-npc-rundown.md
+- sources/2026-03-10-warhorse-thousands-of-npcs.md
+- sources/2026-03-31-singh-blom-arc-raiders-locomotion.md
+- sources/2026-09-24-krafton-pubg-ally.md
+
+- The new pages and the older ones hardly pointed at each other. Links from older pages to new ones went from 17 to 27, and from new to older from 27 to 33. Only believable bots and bot movement still have no older page that leads to them, because none fits.
+- The index lines of skills, multi-agent systems, long-running agents, permissions and memory now name the sections added for live worlds.
+- Classical game AI and believable bots rested mostly on old sources. Both now also cite notes from 2026 that were already here (Hytale, Kingdom Come 2, Arc Raiders, PUBG Ally).
+- The overview held one bullet on evals twice. The shorter one is gone.
+- `site/graph_gif.html` sets its spacing from the number of pages, so that 45 labels fit.

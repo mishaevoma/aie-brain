@@ -8,7 +8,7 @@ published: 2026-03-31
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [learned-game-agents]
+concepts: [classical-game-ai, learned-game-agents]
 ---
 
 # The magic of machine learning that powers enemy AI in Arc Raiders

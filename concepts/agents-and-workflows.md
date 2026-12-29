@@ -48,4 +48,4 @@ Suh proposes that agents write durable workflows per tenant on the platform that
 
 ## Related
 
-[Harness](harness.md) · [Tool design](tool-design.md) · [Multi-agent systems](multi-agent-systems.md) · [Long-running agents](long-running-agents.md) · [Durable execution](durable-execution.md) · [Background agents](background-agents.md) · [Agents in real time](real-time-agents.md)
+[Harness](harness.md) · [Tool design](tool-design.md) · [Multi-agent systems](multi-agent-systems.md) · [Long-running agents](long-running-agents.md) · [Durable execution](durable-execution.md) · [Background agents](background-agents.md) · [Agents in real time](real-time-agents.md) · [Classical game AI](classical-game-ai.md) · [Embodied control](embodied-control.md)

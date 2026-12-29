@@ -66,4 +66,4 @@ How to ask people before acting on them is on [scripts in a live world](live-wor
 
 ## Related
 
-[Characters that talk to strangers](public-character-safety.md) · [Embodied control](embodied-control.md) · [Classical game AI](classical-game-ai.md) · [Agents in real time](real-time-agents.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Live parameters](live-parameters.md) · [Agents and workflows](agents-and-workflows.md)
+[Characters that talk to strangers](public-character-safety.md) · [Embodied control](embodied-control.md) · [Classical game AI](classical-game-ai.md) · [Agents in real time](real-time-agents.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Live parameters](live-parameters.md) · [Agents and workflows](agents-and-workflows.md) · [Side effects and approvals](side-effects.md)

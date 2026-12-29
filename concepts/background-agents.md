@@ -53,4 +53,4 @@ Suh's proposed review inbox collects approvals, questions and apps that need hum
 
 ## Related
 
-[Agent platforms](agent-platforms.md) · [Durable execution](durable-execution.md) · [Side effects and approvals](side-effects.md) · [Agent identity and tenancy](agent-identity.md) · [Verification](verification.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Human judgment](human-judgment.md)
+[Agent platforms](agent-platforms.md) · [Durable execution](durable-execution.md) · [Side effects and approvals](side-effects.md) · [Agent identity and tenancy](agent-identity.md) · [Verification](verification.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Human judgment](human-judgment.md) · [Scripts in a live world](live-world-scripting.md)
