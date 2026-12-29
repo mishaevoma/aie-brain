@@ -324,3 +324,18 @@ Fifth batch: code that players or agents run inside a shared world.
 - New page: Evaluating bots, and bots as testers. Extended: Verification (state injection, actor tests, one paid run saved as a script), Trusting eval numbers (a paused clock, a report that becomes the goal), Evals (bots need separate questions).
 - Recorded side by side: 30% against at most 10.7% false reports from language-model testers; a copying bot used on 1,000 levels against a later study of where it differs from players; machines or people as bug finders.
 - The studio account of automated testing was read from slides and speaker notes, not from the recording. No study found covers bots and several people together in one running world.
+
+## [2026-12-29] ingest | Voice agents and talking in a group (18 sources)
+
+- glossary.md
+- index.md
+- concepts/bot-evaluation.md
+- concepts/group-conversation.md
+- concepts/real-time-agents.md
+- concepts/voice-agents.md
+- sources/ (19 files)
+- Eighth batch: talking by voice, and talking where several people and agents are present. Ten notes were drafted by research agents and checked against the originals; eight were read and written here.
+- New pages: Voice agents (one person and one agent) and Talking in a group (several of each, and commentary on events).
+- Recorded side by side: whether speed decides which agent people prefer; whether a speech model will absorb turn timing; whether prompted models talk too much or too little, which depends on who labelled the examples; when unasked remarks are welcome.
+- Two figures on the speech model comparison, a median and a rank correlation, are this brain's calculation from the published table. The 2009 study of turn timing in ten languages is known only through a later paper.
+- Not found: a measurement of several agents and several people who talk by voice in one running world.

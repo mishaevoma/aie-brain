@@ -8,7 +8,7 @@ published: 2026-09-24
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [embodied-control, real-time-agents]
+concepts: [embodied-control, group-conversation, real-time-agents, voice-agents]
 ---
 
 # PUBG Ally: A Conversational Embodied Agent as an AI Teammate

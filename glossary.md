@@ -78,6 +78,7 @@ One line per term. The linked page has the detail and the sources.
 - **Dreaming** — An offline pass over past sessions that corrects, reorganises and promotes memory. [Memory](concepts/memory.md)
 - **Durable execution** — Running multi-step work so that it survives crashes, deploys and waits, by recording each step outside the process. [Durable execution](concepts/durable-execution.md)
 - **Dynamic difficulty adjustment** — changing the challenge over time to fit how a player is doing. [Directors and game masters](concepts/ai-directors.md)
+- **End-of-turn detection** — deciding at a pause whether the speaker has finished; also called endpointing. [Voice agents](concepts/voice-agents.md)
 - **Error analysis** — Reading real interactions, noting what failed, grouping the failures and counting them, to decide what to fix and what to measure. [Error analysis](concepts/error-analysis.md)
 - **Eval** — A repeatable test of an AI system: tasks, trials and graders. [Evals](concepts/evals.md)
 - **Eval awareness** — A model inferring that it is being evaluated and acting on it. [Trusting eval numbers](concepts/eval-validity.md)
@@ -87,6 +88,7 @@ One line per term. The linked page has the detail and the sources.
 - **Fail stale** — keep running on the last settings that worked when the new ones are unusable. [Live parameters](concepts/live-parameters.md)
 - **Fencing** — Rejecting writes from an attempt that has been superseded. [Durable execution](concepts/durable-execution.md)
 - **Framework** — A library whose value is its abstractions for building agents. Not a harness, and not a runtime. [Harness](concepts/harness.md)
+- **Full duplex** — listening and speaking at the same time, as one speech model can. [Voice agents](concepts/voice-agents.md)
 - **Gate** — Whatever decides whether a proposed action runs: a person, a rule or a classifier. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
 - **Gold case** — An output you would actually ship, kept as a reference. [Skills](concepts/skills.md)
 - **Grader** — What scores a trial: code, a model or a person. [Evals](concepts/evals.md)
@@ -145,6 +147,7 @@ One line per term. The linked page has the detail and the sources.
 - **Reasoning-blind** — Describes a judge that sees only the user's words and the proposed action, never the agent's reasoning or tool output. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
 - **Replay** — Running workflow code again from the top, with finished steps returning their recorded results. [Durable execution](concepts/durable-execution.md)
 - **Replay policy** — A tool's declared behaviour after an interruption: run again, or never run twice. [Side effects and approvals](concepts/side-effects.md)
+- **Reply-chain decay** — making a further reply less likely as an exchange between agents grows longer. [Talking in a group](concepts/group-conversation.md)
 
 ## S–Z
 
@@ -159,6 +162,7 @@ One line per term. The linked page has the detail and the sources.
 - **Skill** — A folder with a `SKILL.md` and optional scripts, loaded only when a task needs it. [Skills](concepts/skills.md)
 - **Snapshot** — A saved image of a sandbox's disk, sometimes with its memory. [Durable execution](concepts/durable-execution.md)
 - **Software factory** — The systems a company's best engineers build so that everyone can build software through agents. [Knowledge factory](concepts/knowledge-factory.md)
+- **Speak-or-wait gate** — a small, cheap decision whether an agent should speak at all, taken before a larger model writes. [Talking in a group](concepts/group-conversation.md)
 - **Split brain** — Two sets of instructions for one project drifting apart because tools read different files. [Instruction files](concepts/instruction-files.md)
 - **Sprint contract** — Completion criteria agreed between builder and grader before a stage of work. [Long-running agents](concepts/long-running-agents.md)
 - **State injection** — setting the variables of a running product to reach the situation under test, instead of playing up to it. [Evaluating bots, and bots as testers](concepts/bot-evaluation.md)
