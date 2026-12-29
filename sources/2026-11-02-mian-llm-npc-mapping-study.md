@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [bot-evaluation]
+concepts: [bot-evaluation, public-character-safety]
 ---
 
 # LLM-based NPCs in Video Games: A Systematic Mapping Study

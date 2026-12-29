@@ -22,6 +22,7 @@ A model at every step is also expensive. In one hobby project fetching ten wood 
 
 - Build the code layer so that it can play alone, then let the model steer it. A late or missing answer should cost quality, never control. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
 - Give the model two handles: a one-off action that ends by itself, and a standing mode that opens or closes whole branches. Keep survival reflexes above both. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
+- Tie every promise to something the code layer can do. In a Ubisoft demo the squadmates acted through trees. The helper that ran on the model alone described health packs that the game did not have. [Teammates, Nov 2025](../sources/2025-11-25-gamesbeat-ubisoft-teammates.md)
 - Treat the *plan as a commitment*: turn it into limits that code enforces (allowed options, budgets, thresholds), not into advice for the fast layer. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
 - Keep "stop" and danger away from the model. A network call takes as long as a hit. [Blockmate, Dec 2026](../sources/2026-12-29-kaiffeetasse-blockmate-lessons.md)
 

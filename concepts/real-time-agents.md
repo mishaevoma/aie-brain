@@ -50,6 +50,7 @@ The split below is this brain's reading. The figures come from the cited systems
 
 - Give every decision a deadline and a harmless default action, because the default will run often. [AgileThinker, Nov 2025](../sources/2025-11-07-wen-agilethinker.md)
 - When an answer arrives, check it against the world as it is now. Drop it if it is too old or was made under an earlier plan. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
+- Give each object one owner while a model decides about it. In one shipped game physics ran faster than inference, so things settled before the model had ruled on them, and the studio replaced engine physics with a slower model of its own. [Retail Mage, Mar 2025](../sources/2025-03-13-jamtea-retail-mage.md)
 - If a call is still open after your own 95th percentile, send it again by another route and keep the first answer. Do this only for calls without side effects. [Tail at scale, Feb 2013](../sources/2013-02-01-dean-tail-at-scale.md)
 - Choose reasoning effort by the time that is left. With the clock running, more effort took GPT-5.6 Sol from 16.0% to 8.0%. [Realtime-Bench, Oct 2026](../sources/2026-10-15-tang-realtime-bench.md)
 

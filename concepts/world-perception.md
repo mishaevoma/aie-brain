@@ -22,6 +22,7 @@ Size matters as much, because the view is sent again on every step. A shipped te
 
 - If you own the world, hand over what the engine already knows. The first bots of one shipped shooter read rendered frames, and one server carried fewer than 1,000 of them. With positions from the engine it carried 2,918. [ParliRobo, Oct 2023](../sources/2023-10-29-zheng-parlirobo-lightweight-bots.md)
 - Cut that state down to what the character could see and hear. [ParliRobo, Oct 2023](../sources/2023-10-29-zheng-parlirobo-lightweight-bots.md)
+- Plan descriptions as content work. What nobody has put into words does not exist for the model: an assistant in a Ubisoft demo could not read the graffiti. [Teammates, Nov 2025](../sources/2025-11-25-gamesbeat-ubisoft-teammates.md)
 - Put current values into every prompt. A Pokémon agent kept insisting that its moves were used up. Telling it to check did not help, and showing the numbers did. [Gemini Plays Pokémon, Aug 2025](../sources/2025-08-13-zhang-making-of-gemini-plays-pokemon.md)
 
 **Write it so that a model can use it**

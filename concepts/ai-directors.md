@@ -41,6 +41,7 @@ A director sees more than any participant and can touch all of them, so its limi
 - Refuse inside the tool, from the properties of objects. [Hidden Door's founders, Oct 2025](../sources/2025-10-20-hiddendoor-creativity-from-authors.md)
 - Build the director from parts (rules, inventory, pacing, narration), so that each can be tested or turned into code. [Concordia, Jul 2025](../sources/2025-07-10-vezhnevets-concordia-game-engine.md)
 - Detect the strategies that players invent, store them as state, and choose the consequence before any line is written. [An LLM needs a DM, Oct 2026](../sources/2026-10-16-cole-llm-needs-a-dm.md)
+- Show examples of what can be tried. In front of an empty text box people looked for the one right item instead of improvising. [Retail Mage, Mar 2025](../sources/2025-03-13-jamtea-retail-mage.md)
 - When fresh answers are not the point, store the first one and serve it to everybody. [Infinite Craft, May 2024](../sources/2024-05-15-obrien-infinite-craft.md)
 
 **Put a contract around power over people**
@@ -58,4 +59,4 @@ A director sees more than any participant and can touch all of them, so its limi
 
 ## Related
 
-[Embodied control](embodied-control.md) · [Classical game AI](classical-game-ai.md) · [Agents in real time](real-time-agents.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Live parameters](live-parameters.md) · [Agents and workflows](agents-and-workflows.md)
+[Characters that talk to strangers](public-character-safety.md) · [Embodied control](embodied-control.md) · [Classical game AI](classical-game-ai.md) · [Agents in real time](real-time-agents.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Live parameters](live-parameters.md) · [Agents and workflows](agents-and-workflows.md)

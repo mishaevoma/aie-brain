@@ -62,4 +62,4 @@ Nearly all of this evidence comes from one person with one agent. For more peopl
 
 ## Related
 
-[Talking in a group](group-conversation.md) · [Agents in real time](real-time-agents.md) · [Embodied control](embodied-control.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)
+[Characters that talk to strangers](public-character-safety.md) · [Talking in a group](group-conversation.md) · [Agents in real time](real-time-agents.md) · [Embodied control](embodied-control.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)

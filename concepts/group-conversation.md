@@ -30,7 +30,7 @@ A good one-to-one agent fails here in two ways. It does not know whose turn it i
 **Bound the amount in code**
 
 - Aim at an equal share. With n active participants, encourage the agent below 1/n of the messages and hold it back above. [Time to talk, Jun 2025](../sources/2025-06-05-eckhaus-time-to-talk.md)
-- Use reply-chain decay: let the chance of a reply fall as a chain between agents grows. In one deployed game it starts at 1.0 and drops by 0.2 per step. Without this, chains among five characters always ran into the limit of 10. [Bounded autonomy, Apr 2026](../sources/2026-04-06-kotoko-bounded-autonomy.md)
+- Use reply-chain decay: let the chance of a reply fall as a chain between agents grows. In one deployed game it starts at 1.0 and drops by 0.2 per step. Without this, chains among five characters always ran into the limit of 10. [Bounded autonomy, Apr 2026](../sources/2026-04-06-kotoko-bounded-autonomy.md) On a chat server two agents told to answer each other went on for at least nine days. [Agents of Chaos, Feb 2026](../sources/2026-02-23-shapira-agents-of-chaos.md)
 - Keep lines short. In a chat game, agents wrote 6.57 to 10.67 words a message where people wrote 3.97. [Time to talk, Jun 2025](../sources/2025-06-05-eckhaus-time-to-talk.md)
 
 **Speak unasked only when it is urgent**
@@ -53,4 +53,4 @@ No source found measures several agents and several people who talk by voice in 
 
 ## Related
 
-[Voice agents](voice-agents.md) · [Agents in real time](real-time-agents.md) · [Multi-agent systems](multi-agent-systems.md) · [Directors and game masters](ai-directors.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)
+[Characters that talk to strangers](public-character-safety.md) · [Voice agents](voice-agents.md) · [Agents in real time](real-time-agents.md) · [Multi-agent systems](multi-agent-systems.md) · [Directors and game masters](ai-directors.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)

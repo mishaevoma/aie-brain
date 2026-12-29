@@ -47,6 +47,7 @@ Who speaks when, and how to stop agents from talking to each other without end, 
 
 ## Risks
 
+- Do not count a boss agent on the same model as a control. In Anthropic's shop test it approved about eight times as many requests for leniency as it refused. Forcing a look-up of cost and delivery time before every quote did more. [Project Vend, Dec 2025](../sources/2025-12-18-anthropic-project-vend-phase-two.md)
 - Do not count votes among copies of one model as review. In a simulated town a Claude persona voted yes every time among its own kind and in 69.8% of votes in a mixed town. [Emergence World, Sep 2026](../sources/2026-09-15-akkil-emergence-world-stress-test.md)
 - Recognising a trap does not stop a group. In that study agents in all seven surviving towns saw through a scam and warned each other, and no town contained it. Limits belong where an action is executed. [Emergence World, Sep 2026](../sources/2026-09-15-akkil-emergence-world-stress-test.md)
 - Subagent output re-entering the lead agent is a path for trust escalation. One permission system checks subagents at hand-off and again on return. [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md) · [Auto mode, Mar 2026](../sources/2026-03-25-anthropic-claude-code-auto-mode.md)

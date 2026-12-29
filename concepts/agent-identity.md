@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Agent identity and tenancy"
-updated: 2026-11-22
+updated: 2026-12-29
 reviewed: 2026-11-18
 status: evolving
 ---
@@ -21,6 +21,7 @@ At Uber, identity covered people and workloads, not something acting for someone
 - Act on behalf of the person where the result should be attributed to them and limited by their rights. Open a pull request with the requester's token, and require the user's own grant for writes even where reads use a shared one. [Ramp, Jan 2026](../sources/2026-01-12-ramp-background-agent.md) · [Cramer, Jul 2026](../sources/2026-07-02-cramer-building-an-intern.md)
 - Give a shared or always-running agent its own identity and an empty permission set that grows by explicit grants, so that it can be audited and switched off on its own. [Notion, Feb 2026](../sources/2026-02-27-notion-security-in-custom-agents.md) · [OpenAI, Nov 2026](../sources/2026-11-12-openai-securing-persistent-agents.md)
 - Carry the actor chain, the user and every agent in between, in each credential. Mint it centrally for one hop and a few minutes. A tool should not forward the token it received; it should exchange it for a new one. [Uber, May 2026](../sources/2026-05-21-uber-solving-identity-crisis-for-ai-agents.md) · [IETF draft, Nov 2026](../sources/2026-11-02-ietf-ai-identity-management-system.md)
+- Read identity from the platform's account ID in every channel, never from a display name. An agent that spotted a copied name in one channel obeyed it in a new private one, where it deleted its memory and handed over admin access. [Agents of Chaos, Feb 2026](../sources/2026-02-23-shapira-agents-of-chaos.md)
 - Withhold write credentials from scheduled runs until you can tell who created the task, because a harmful task could be planted unnoticed. The builder who does this keeps some read access and calls the problem unsolved. [Cramer, Jul 2026](../sources/2026-07-02-cramer-building-an-intern.md)
 
 **Keep credentials out of reach**

@@ -384,3 +384,16 @@ Fifth batch: code that players or agents run inside a shared world.
 - Recorded side by side: whether people must be told, with one studio that hid its bots and a court case over hidden ones; whether a companion may be moved unseen.
 - The court opinion was read in full; the jury verdict, the July 2026 order and the appeal are known from later reports. One companion talk is known only through two press reports.
 - Not found: a study of a companion shared by several players, and any evidence that announcing bots in a rivalry changes who stays.
+
+## [2026-12-29] ingest | Characters that talk to strangers, and the guardrails that held (14 sources)
+
+- glossary.md
+- index.md
+- concepts/ (12 files)
+- sources/ (15 files)
+- Twelfth batch: speaking characters in public, their failures and their guardrails. Nine notes were drafted by research agents and checked against the originals; five were written here (a show that lost its filter in a fallback, quest characters talked into paying out, a platform's own chat classifier, a test of 20 guard models, a study of manipulative goodbyes).
+- New page: Characters that talk to strangers. It has a table of what held and what did not, with a figure where one was published.
+- Extended: agent identity (account ID over display name), multi-agent systems (a boss on the same model), agents in real time (one owner per object), showing a world to a model (descriptions as content), embodied control (promises tied to abilities), directors (examples instead of an empty box), talking in a group (an endless exchange).
+- Recorded side by side: ready-made guard models on public sets and on one platform's chat; narrow tasks against open chat; two explanations of the show's failure.
+- The EU guidelines were checked against the Official Journal text. Rules for minors in US states, the UK and China were read about but not ingested, because they change by the month; see considered.md.
+- Not found: published rates for small action menus, for human moderators of AI characters or for kill switches, and a postmortem from any studio.

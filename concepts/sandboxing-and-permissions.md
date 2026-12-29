@@ -76,4 +76,4 @@ On the provider side, the same principle appears as confidential inference: shri
 
 ## Related
 
-[Harness](harness.md) · [MCP](mcp.md) · [Memory](memory.md) · [Side effects and approvals](side-effects.md) · [Agent identity and tenancy](agent-identity.md) · [Agent platforms](agent-platforms.md) · [Running agents in production](production-operations.md) · [Scripts in a live world](live-world-scripting.md)
+[Harness](harness.md) · [MCP](mcp.md) · [Memory](memory.md) · [Side effects and approvals](side-effects.md) · [Agent identity and tenancy](agent-identity.md) · [Agent platforms](agent-platforms.md) · [Running agents in production](production-operations.md) · [Scripts in a live world](live-world-scripting.md) · [Characters that talk to strangers](public-character-safety.md)
