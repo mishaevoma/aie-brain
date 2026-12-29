@@ -24,7 +24,7 @@ concepts: [bot-movement-and-sensing]
 - **Smoothing.** Obstacle velocities are averaged over the last half second, which removes noise and gives a more natural, slightly late reaction.
 - **No valid velocity.** The robot stops. If nothing opens up after a short while, it takes its desired velocity anyway.
 - **Walls are ignored.** An entity that avoids into the navmesh boundary just stops. The author accepts this for an open world and advises against it where narrow areas are common.
-- **Cost.** About 60 µs per entity in dense areas, such as a herd of 20 fleeing, on a PlayStation 4. That is about a third of movement CPU time, without animation logic.
+- **Cost.** On a PlayStation 4 about 60 µs per entity where many are close together, such as a herd of 20 fleeing. That is about a third of movement CPU time, without animation logic.
 - **People.** Correct avoidance still looked odd on civilians, because viewers know how people walk. Longer idle stops and a block on 360-degree loops helped. The studio was researching machine learning that imitates real people.
 
 ## What to do with it

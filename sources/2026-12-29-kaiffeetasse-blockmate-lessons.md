@@ -26,7 +26,7 @@ concepts: [embodied-control, real-time-agents]
 - **Stop and danger.** Words that mean stop never pass through a model. Code in the body handles danger, since a network call takes as long as a hit.
 - **Alive is not online.** The bot lay dead for two days while its page said that it was playing.
 - **Chat.** The game server kicks fast talkers: 20 points per message, one point back per tick, limit 200.
-- **Reading free sentences** ([model page](https://github.com/kaiffeetasse/blockmate/blob/main/docs/MODELS.md)). With thinking 60 of 60 were right, median 1.5 s, longest 7.2 s. Without it 53 of 59, median 0.7 s, longest 17.1 s. A sentence costs at most $0.0005.
+- **Reading free sentences** ([model page](https://github.com/kaiffeetasse/blockmate/blob/main/docs/MODELS.md)). `deepseek-flash` read 15 sentences four times each. With thinking 60 of 60 were right, median 1.5 s, longest 7.2 s. Without it 53 of 59, median 0.7 s, longest 17.1 s. A sentence costs at most $0.0005.
 
 ## What to do with it
 

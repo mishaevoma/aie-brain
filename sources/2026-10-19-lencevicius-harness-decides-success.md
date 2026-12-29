@@ -18,9 +18,9 @@ concepts: [context-engineering, harness, long-running-agents, memory]
 ## What it says
 
 - **Probe (research).** Short artificial episodes in which a fact is needed later. Either a lookup can show it again or nothing can. The plan was registered before the runs.
-- **Result with gpt-6-luna.** With a cut-off window the model was right in 15 of 200 episodes when the fact was gone for good, near chance, and in 200 of 200 when it could look it up. With full history it was right every time.
+- **Result with gpt-6-luna.** With a cut-off window the model was right in 15 of 200 episodes when the fact was gone for good, near chance, and in all 200 when a lookup was possible. With full history it was right every time.
 - **Same pattern with Claude Haiku 5.5:** 0 of 200 and 200 of 200. This model gave no answer where gpt-6-luna guessed.
-- **Cutting costs more.** The window used fewer tokens and still cost 2.9 to 4.0 times as much as full history with gpt-6-luna, and 3.3 to 3.7 times with Haiku 5.5. Dropped turns break the cache: 48% of input came from it, against 94%.
+- **Cutting costs more.** The window used fewer tokens and still came to 2.9 to 4.0 times the price of keeping everything with gpt-6-luna, and 3.3 to 3.7 times with Haiku 5.5. Dropped turns break the cache: 48% of input came from it, against 94%.
 - **One sentence is a partial cure.** Asking the model to repeat in each reply what it wants to carry forward raised success from 7.5% to 28.5%. When the fact stood in the notes, the model always used it.
 - **Interactive puzzle games (ARC-AGI-3), Gemini 3.8 Flash, four games, mean score.** Dropping old turns 9.24. Summarising them, with the note sentence, 63.08. Summarising without it, 36.32. Summarising plus sending the model's own earlier reasoning back, 71.83.
 - **Where it shows.** In the benchmark's published runs the two set-ups differ little on early levels (39 of 47 cleared against 47 of 50) and a lot on deep ones (15 of 26 against 63 of 75).

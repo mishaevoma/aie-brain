@@ -55,7 +55,7 @@ None of these is proven. The budget per family did not end the attacks on Second
 - Start with schemas. In a Roblox beta limited to cars and one-piece objects, players generate working objects during play, usually in 20 to 40 seconds. The developer writes the behaviour. [4D generation, Feb 2026](../sources/2026-02-04-roblox-4d-generation-beta.md)
 - Check generated code against the functions that exist, return errors to the model a few times, then give up. Mindcraft allows five attempts. [Mindcraft, Dec 2026](../sources/2026-12-14-mindcraft-code-sandbox.md)
 - Keep switches that stop one script, one family, one owner and everything. Second Life had to turn off all scripts in the world on 18 September 2006. [Grey goo fence, May 2006](../sources/2006-05-10-linden-grey-goo-fence.md) Widen the audience in steps, from a private copy of the world to everyone. (The steps are this brain's reading.)
-- Go back by rule and not by hand: when a new script fails or overruns, restore the last version that worked. No source here describes this for scripts. It is how careful services treat settings. [Fail small, May 2026](../sources/2026-05-01-cloudflare-fail-small.md) Which actions should wait for a person is on [side effects](side-effects.md).
+- Go back by rule and not by hand (this brain's reading): when a new script fails or overruns, restore the last version that worked. No source here describes this for scripts, but careful services treat their settings this way. [Fail small, May 2026](../sources/2026-05-01-cloudflare-fail-small.md) Which actions should wait for a person is on [side effects](side-effects.md).
 
 **When an agent patches the world from players' reports**
 

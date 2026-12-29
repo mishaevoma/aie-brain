@@ -22,7 +22,7 @@ All figures are the vendor's own, on its own models.
 - **Use tools the model knows.** General tools such as a shell and a text editor carry most work.
 - **Let the model steer its tool calls in code.** Results then need not all pass through the context. On the BrowseComp search test, letting Opus 4.6 filter its own tool output raised accuracy from 45.3% to 61.6%.
 - **Let it choose what to keep.** With the same compaction set-up on BrowseComp, Sonnet 4.5 stayed at 43% whatever the budget, Opus 4.5 reached 68% and Opus 4.6 84%. On BrowseComp-Plus a memory folder took Sonnet 4.5 from 60.4% to 67.2%.
-- **A long game shows how note-taking improved.** Playing Pokémon with a memory folder, Sonnet 3.5 wrote down what characters had said. After 14,000 steps it had 31 files, two of them near-duplicates, and was still in the second town. At the same step Opus 4.6 had 10 files in folders, three gym badges and a file of lessons from its own failures.
+- **A long game shows how note-taking improved.** Playing Pokémon with a memory folder, Sonnet 3.5 wrote down what characters had said. By step 14,000 its folder held 31 files, two of them near-duplicates, and was still in the second town. At the same step Opus 4.6 had 10 files in folders, three gym badges and a file of lessons from its own failures.
 - **Dead weight.** Sonnet 4.5 ended long tasks early when its context filled, so the team added context resets. With Opus 4.5 the behaviour was gone and the resets only got in the way.
 - **Keep structure for three reasons.** Cache hits: stable content first, updates as messages, the same model and tool list throughout. Security: a typed tool for actions that are hard to undo. Interface and logging: typed arguments can be shown, checked and replayed.
 

@@ -456,3 +456,12 @@ Fifth batch: code that players or agents run inside a shared world.
 - Mostly narrowed: claims broader than the study behind them, figures without the model or product they were measured on, two-week tests described as shipped products, and this brain's own advice that was not marked as such.
 - Corrected figures or attributions in the notes on JEV-Star, ROAR, the decision index, LlamaWeb, latency optimization, Too fast to doubt, PUBG Ally, AIvilization and others. One note is now marked as read in part.
 - Added: what a director is fed, values that no agent should touch, cost and safety checks for bots, and a longer list of what nobody has shown yet.
+
+## [2026-12-29] edit | Wording after a last read of the corrected pages
+
+- concepts/bot-evaluation.md
+- concepts/live-world-scripting.md
+- concepts/real-time-agents.md
+- concepts/worlds-open-to-agents.md
+- sources/ (10 files)
+- Reworded eleven phrases in source notes that shared eight or more words with their originals, and four sentences on concept pages for precision.

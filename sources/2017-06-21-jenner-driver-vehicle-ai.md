@@ -17,7 +17,7 @@ concepts: [bot-movement-and-sensing]
 
 ## What it says
 
-- **Setting** [shipped]. An open-world driving game at 60 FPS on Xbox 360, PS3 and PC. AI cars used the player's vehicle simulation without extra power or grip and had to corner close to the limits of friction.
+- **Setting** [shipped]. An open-world driving game for Xbox 360, PS3 and PC that ran at 60 FPS. AI cars used the player's vehicle simulation without extra power or grip and had to corner close to the limits of friction.
 - **One shared form.** Every vehicle owns a path for its next couple of seconds. Physics and dead reckoning produce it for the player, looping splines for traffic, and planning for active AI cars. When the player jumps to another car, AI takes over the one left behind.
 - **Rolling updates.** New segments are added about once per second, before the old ones run out, so heavy planning can run in parallel over several frames.
 - **Tier 1, route.** A* on the road network, split into three areas joined by bridges.

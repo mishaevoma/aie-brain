@@ -22,7 +22,7 @@ concepts: [world-perception]
 - **Facts and guesses.** Code finds the objects, follows each one from frame to frame, and computes what can be reached in how many steps, what encloses what, and which shapes match. This takes about 35 ms per frame. The likely role of each object is printed as a guess with one cheap action that would settle it.
 - **Why the line matters.** On 23 games the author had not used, the board was read exactly every time. The guessed roles held in 24% to 50% of checks. A forecast of the next state from a single frame was fully right in one game of 16.
 - **Size.** Printing every cell took about 3,500 tokens per frame and earned 3 of 28 points on the author's comprehension test. The short briefing plus a small map took 370 tokens and earned 25.
-- **Changes alone mislead.** An agent that receives only the cells that changed misses an effect at the far side of the board and concludes that its action did nothing. The author sends the full view at the start of a level, after a context cut and on request, and changes in between.
+- **Changes alone mislead.** An agent that receives only the cells that changed misses an effect at the far side of the board and concludes that its action did nothing. The author sends the full view when a level begins, when the context has been cut and on request, and changes in between.
 - **Predict, then compare.** The agent sends a list of moves with its own forecast. Code reports the first step where the world differed.
 - **Context.** Old turns are dropped by a fixed rule and not summarised by a model. 98.4% of prompt tokens came from cache.
 

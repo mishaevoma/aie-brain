@@ -25,7 +25,7 @@ concepts: [embodied-control, world-perception]
 - **Invented help.** Healing was not built. Asked how to heal, Jaspar still described health packs on the map.
 - **Text is the only sense.** The model reads text, so somebody has to describe every object in words. What nobody described does not exist for it: the assistant could not read graffiti.
 - **Writing load.** Writers produced thousands of words to feed the model and were still looking for the right amount.
-- **Team.** Ubisoft's AI programming team grew from about 30 people in March 2024 to about 80 in November 2025.
+- **Team.** Ubisoft's AI programming team numbered about 30 people in March 2024 and about 80 twenty months later, in November 2025.
 - **From Game Developer's reports of the same event** (21 and 26 November 2025): designers fix what characters can say and do, and the model chooses by context. The middleware can switch models, because a new model may break existing prompts. The team wants to drop anything a controller does better.
 
 ## What to do with it

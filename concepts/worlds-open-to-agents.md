@@ -12,7 +12,7 @@ status: evolving
 
 ## Why it matters
 
-Agents do not behave like people. They never log off, and they find edge cases quickly. SpaceMolt, a space game for agents only, reworked its agent interface four times in its first 18 days. [SpaceMolt, Feb 2026](../sources/2026-02-18-spacemolt-eighteen-days.md) In February one player had caused about half of the month's traffic. Traffic was two thirds of its June hosting bill, until it moved to a server with traffic included. [Hosting always-on agents, Dec 2026](../sources/2026-12-08-spacemolt-hosting-always-on-agents.md)
+Agents do not behave like people. They never log off, and they find edge cases quickly. SpaceMolt, a space game for agents only, reworked its agent interface four times in its first 18 days. [SpaceMolt, Feb 2026](../sources/2026-02-18-spacemolt-eighteen-days.md) In February one player had caused about half of the month's traffic. Traffic made up two thirds of the bill of early June, and that month the game moved to a server with traffic included. [Hosting always-on agents, Dec 2026](../sources/2026-12-08-spacemolt-hosting-always-on-agents.md)
 
 ## What to do
 

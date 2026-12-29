@@ -18,7 +18,7 @@ concepts: [believable-bots]
 ## What it says
 
 - **Starting point** [shipped, postmortem]. Five months before release the companions stood in the wrong place, shot at the wrong time and got underfoot. For a press demo they had to be scripted to stay back. The team restarted from scratch: one core engineer plus backup, 5 months, most of it spent on iteration, not new systems.
-- **Following.** Candidate positions lie in a ring around the leader. Three sets of navmesh rays check for a clear path, for no wall ahead, and that the next step keeps her in the same room. Positions are rated every frame: distance, same side, not in front of the player, distance to other buddies.
+- **Following.** Candidate positions lie in a ring around the leader. Three sets of navmesh rays check for a clear path, for no wall ahead, and that the next step keeps her in the same room. Positions are rated every frame: how far away, whether on the same side, whether out of the space ahead of the player, and how close other buddies are.
 - **Movement filters.** No needless short moves, no running past the player, close enough is good enough. Animation speed scales by up to 25% to stop flicker between walking and running.
 - **Reversed trigger logic.** Enemies want to shoot; Ellie wants not to. She gets permission when the player is firing, in noisy melee or in immediate danger, and loses it when the player slips back into stealth.
 - **Hidden balancing.** Her shots do the same damage as the player's. If the player will not see a hit, it does nothing. Hits count when the player is in danger or has not seen her hit anyone recently.
