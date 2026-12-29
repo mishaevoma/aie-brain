@@ -339,3 +339,20 @@ Fifth batch: code that players or agents run inside a shared world.
 - Recorded side by side: whether speed decides which agent people prefer; whether a speech model will absorb turn timing; whether prompted models talk too much or too little, which depends on who labelled the examples; when unasked remarks are welcome.
 - Two figures on the speech model comparison, a median and a rank correlation, are this brain's calculation from the published table. The 2009 study of turn timing in ten languages is known only through a later paper.
 - Not found: a measurement of several agents and several people who talk by voice in one running world.
+
+## [2026-12-29] ingest | Characters that remember, and teams of agents in one world (20 sources)
+
+- glossary.md
+- index.md
+- concepts/memory.md
+- concepts/multi-agent-systems.md
+- concepts/persistent-characters.md
+- concepts/sandboxing-and-permissions.md
+- concepts/tool-design.md
+- concepts/worlds-open-to-agents.md
+- sources/ (21 files)
+- Ninth batch: memory, personality and running cost of characters, and several agents in one running world. Fourteen notes were drafted by research agents and checked against the originals; six were read and written here (a shipped memory system, finding against applying a memory, leaked secrets, planted memories, memory by scope, townspeople on one computer).
+- New page: Characters that remember. Extended: Memory (re-read in full; a sentence saying that every figure came from Anthropic's models was narrowed, because it no longer holds), Multi-agent systems, Tool design, Permissions and sandboxing, Worlds open to agents.
+- Recorded side by side: written memories against the raw log; whether reflection earns its cost; whether topic or length makes a persona fade.
+- The cost table on the new page mixes units (hour of real time, simulated hour, one match), because no source gives a common one. One source is a sworn court filing.
+- Not found: a study that follows real players and one character over months.

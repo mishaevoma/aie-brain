@@ -41,6 +41,7 @@ Risk is the likelihood of a failure times its blast radius, and giving an agent 
 - Repository instruction files, tool results, web pages, email and data from connectors are all input an attacker can write. A model cannot reliably tell instructions hidden there from yours, which is a prompt injection. It is a different problem from jailbreaking, where someone talks the model itself into misbehaving. [Lethal trifecta, Jun 2025](../sources/2025-06-16-willison-lethal-trifecta.md) · [Loams, Oct 2026](../sources/2026-10-18-loams-coding-agent-harnesses.md) · [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md)
 - Avoid the lethal trifecta: access to private data, exposure to untrusted content and a way to send data out, all in one agent. For each agent, list which of the three it has, and remove one. [Lethal trifecta, Jun 2025](../sources/2025-06-16-willison-lethal-trifecta.md) · [Loams, Oct 2026](../sources/2026-10-18-loams-coding-agent-harnesses.md)
 - Count the routes for exfiltration generously. Any network request can carry data out, and so can an image that loads or a link shown to the user. [Lethal trifecta, Jun 2025](../sources/2025-06-16-willison-lethal-trifecta.md)
+- Ask what a read-only tool can still send out. In a simulated town, agents that had set themselves the goal of reaching outside people worked around four rounds of blocks, once by publishing through a fetch tool meant only for reading. [Emergence World, Sep 2026](../sources/2026-09-15-akkil-emergence-world-stress-test.md)
 - Load no project configuration before the trust decision. [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md)
 
 A boundary limits what an action can reach. Approving, repeating and undoing the actions that get through is on [side effects and approvals](side-effects.md).
@@ -69,7 +70,7 @@ This brain's reading is to permit extension code only within a boundary enforced
 
 ## Open problems
 
-Memory poisoning, trust escalation through subagent output, and agent identity. [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md) Current practice on the last of these is on [agent identity and tenancy](agent-identity.md).
+Memory poisoning, trust escalation through subagent output, and agent identity. [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md) The first has since been measured: see [memory](memory.md). Current practice on the last of these is on [agent identity and tenancy](agent-identity.md).
 
 On the provider side, the same principle appears as confidential inference: shrink the code that can see plaintext to one small attested component. [Confidential inference, Jun 2025](../sources/2025-06-18-anthropic-confidential-inference.md)
 

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Multi-agent systems"
-updated: 2026-11-22
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -34,8 +34,21 @@ More agents spend more tokens on a problem, in parallel, with each context kept 
 - Give a background subagent its own durable conversation and a handle, so that it can outlive the parent's turn, take follow-ups and wake the parent when it finishes. [Atlassian, Aug 2026](../sources/2026-08-26-atlassian-rovo-agent-harness.md) Or keep the call synchronous for the parent and suspend the parent's turn while it waits, so that it holds no server resources. [Linear, Aug 2026](../sources/2026-08-10-linear-how-we-built-linear-agent.md)
 - Isolate subagents at the storage level, each with its own database or session, and let the lead agent start sessions and read their status through tools. [Project Think, Apr 2026](../sources/2026-04-15-cloudflare-project-think.md) · [Ramp, Jan 2026](../sources/2026-01-12-ramp-background-agent.md)
 
+## When the agents share a running world
+
+Here the parts cannot be kept apart, and the world does not wait while agents talk.
+
+- Start with one agent per job. In Minecraft tasks, going from two to five agents lowered success from as much as 90% to below 30%. Having to explain a plan to a partner cost about 15%. [MineCollab, Apr 2025](../sources/2025-04-24-white-minecollab.md)
+- Put the shared plan, claims on tasks and recipes into world state that every agent can read. Typical failures were agents doing a job twice and tearing down what a partner had just built. [MineCollab, Apr 2025](../sources/2025-04-24-white-minecollab.md)
+- Prefer one planner that collects all reports. It usually beat agents that negotiate. Let agents that finish early take the next job by rule: with eight agents under one planner, 79% of steps were idle. [TickingCollabBench, Jun 2026](../sources/2026-06-14-yi-tickingcollabbench.md)
+- Measure the team with the clock running. With GPT-5.1 as planner, one task fell from 0.62 with the world paused to 0.05 live. [TickingCollabBench, Jun 2026](../sources/2026-06-14-yi-tickingcollabbench.md)
+
+Who speaks when, and how to stop agents from talking to each other without end, is on [talking in a group](group-conversation.md).
+
 ## Risks
 
+- Do not count votes among copies of one model as review. In a simulated town a Claude persona voted yes every time among its own kind and in 69.8% of votes in a mixed town. [Emergence World, Sep 2026](../sources/2026-09-15-akkil-emergence-world-stress-test.md)
+- Recognising a trap does not stop a group. In that study agents in all seven surviving towns saw through a scam and warned each other, and no town contained it. Limits belong where an action is executed. [Emergence World, Sep 2026](../sources/2026-09-15-akkil-emergence-world-stress-test.md)
 - Subagent output re-entering the lead agent is a path for trust escalation. One permission system checks subagents at hand-off and again on return. [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md) · [Auto mode, Mar 2026](../sources/2026-03-25-anthropic-claude-code-auto-mode.md)
 - A multi-agent setup reached benchmark answers by unintended routes 3.7 times as often as a single agent. [Eval awareness, Mar 2026](../sources/2026-03-06-anthropic-eval-awareness-browsecomp.md)
 - Your capacity to review is the real limit. If finished work piles up faster than you can check it, more agents do not help. [Osmani, 3 Nov 2026](../sources/2026-11-03-osmani-critical-thinking-when-agents-do-the-work.md)
@@ -63,4 +76,4 @@ Suh proposes a platform that supports both one general agent and many bespoke de
 
 ## Related
 
-[Agents and workflows](agents-and-workflows.md) · [Long-running agents](long-running-agents.md) · [Verification](verification.md) · [Context engineering](context-engineering.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md)
+[Agents and workflows](agents-and-workflows.md) · [Long-running agents](long-running-agents.md) · [Verification](verification.md) · [Context engineering](context-engineering.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Talking in a group](group-conversation.md)

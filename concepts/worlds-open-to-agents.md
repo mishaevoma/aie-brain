@@ -28,6 +28,8 @@ Agents do not behave like people. They never log off, they repeat whatever the i
 - Keep three answers apart: refused now, accepted, failed later. In StarCraft II's interface an order that breaks a rule fails at once, and a building site found blocked on arrival is reported in a later observation. [StarCraft II protocol, Nov 2017](../sources/2017-11-13-blizzard-sc2-api-protocol.md)
 - Refuse with a stable code to branch on, a sentence, and the amount that is missing. [Agentic Kingdoms, Dec 2026](../sources/2026-12-12-agentickingdoms-ai-player-guide.md)
 - Let a call return its real outcome when the wait is short. SpaceMolt's team rates that change as its biggest gain in connectivity. [SpaceMolt, Feb 2026](../sources/2026-02-18-spacemolt-eighteen-days.md)
+- Let a plan be rehearsed. AIvilization, a public game in which players steer agents, plays each action list forward with the same checks that apply at execution and reports the first step that would fail. Its simulator changed at least 90.6% of the lists. [AIvilization, Feb 2026](../sources/2026-02-11-fan-aivilization.md)
+- Decide which of a person's words may cause an action. There, goals enter planning, short orders take a light path, and free chat never moves the agent. [AIvilization, Feb 2026](../sources/2026-02-11-fan-aivilization.md)
 - Offer a *stepped clock*, which waits for the players, next to the running one. Test on the first, play on the second, and say which one a result came from. [StarCraft II protocol, Nov 2017](../sources/2017-11-13-blizzard-sc2-api-protocol.md)
 
 **What keeps it fair**
