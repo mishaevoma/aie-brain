@@ -8,7 +8,7 @@ published: 2026-12-18
 ingested: 2026-12-29
 kind: docs
 read: full
-concepts: [embodied-control]
+concepts: [classical-game-ai, embodied-control]
 ---
 
 # Overview of State Tree in Unreal Engine

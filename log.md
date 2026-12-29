@@ -252,3 +252,18 @@ Second batch on agents in live worlds. All but four notes rest on a full reading
 - New pages: agents in real time, and embodied control.
 - Recorded side by side: whether faster inference closes the gap between paused and live tests, when a language model should be in the loop at all, and whether a planner above the fast layer pays.
 - The table of five speeds and the two closing recommendations are this brain's synthesis and are labelled so.
+
+## [2026-12-29] ingest | Classical and learned game AI (25 sources)
+
+- glossary.md
+- index.md
+- concepts/bot-movement-and-sensing.md
+- concepts/classical-game-ai.md
+- concepts/learned-game-agents.md
+- sources/ (27 files)
+
+Third batch: hand-built and trained game bots.
+
+- New pages: classical game AI, bot movement and sensing, learned game agents.
+- Recorded side by side: fixed order against scores, whether a planner is worth it, adding up steering forces or scoring directions, self-play against people, training in the real game or a fast copy, and whether players are told that an opponent is a bot.
+- Conference talks were read as chapters, slides or developer posts. No recording could be watched, so talks that exist only as video are not cited.

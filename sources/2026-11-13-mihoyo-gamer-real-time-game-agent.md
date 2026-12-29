@@ -8,7 +8,7 @@ published: 2026-11-13
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [real-time-agents]
+concepts: [learned-game-agents, real-time-agents]
 ---
 
 # Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent
