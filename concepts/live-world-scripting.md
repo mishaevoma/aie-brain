@@ -54,6 +54,11 @@ Four questions are separate, and a design has to answer each:
 - Check generated code against the functions that exist, return errors to the model a few times, then give up. Mindcraft allows five attempts. [Mindcraft, Dec 2026](../sources/2026-12-14-mindcraft-code-sandbox.md)
 - Keep switches that stop one script, one family, one owner and everything. Second Life had to turn off all scripts in the world on 18 September 2006. [Grey goo fence, May 2006](../sources/2006-05-10-linden-grey-goo-fence.md) Widen the audience in steps, from a private copy of the world to everyone. (The steps are this brain's reading.)
 
+**When an agent patches the world from players' reports**
+
+- Remove the powers an attacker would ask for. SpaceMolt's repair agent treats every report as hostile, can read the production database, and can neither grant anything nor merge. A person starts it and a person merges. [Bug bot, Oct 2026](../sources/2026-10-06-spacemolt-bug-bot-got-smaller.md)
+- Give each report a worker of its own, cap the size of a change, and ask for a reproduction in today's code. When a fix looks tidy, ask for every path that touches the same state: one "single" fault turned out to have about a dozen causes. [Bug bot, Oct 2026](../sources/2026-10-06-spacemolt-bug-bot-got-smaller.md)
+
 ## Where sources disagree
 
 - **What happens at the limit?** Second Life failed calls at once, for fear that a delayed swarm wakes up later. [Grey goo fence, May 2006](../sources/2006-05-10-linden-grey-goo-fence.md) Battlecode pauses the script and continues next turn. [Battlecode, Jan 2026](../sources/2026-01-29-battlecode-2026-specs.md) StarfallEx ends it. [StarfallEx, Dec 2026](../sources/2026-12-19-starfallex-limits-in-code.md)

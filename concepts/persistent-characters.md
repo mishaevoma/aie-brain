@@ -40,6 +40,7 @@ Without upkeep a character fades, which is called persona drift. In simulated co
 **Pay less**
 
 - Budget per hour of use, and per call site. In one deployed system, 81% of the hosted bill came from the call that carried the longest prompt, and a 12B model handled it well. [Model per call, Oct 2026](../sources/2026-10-06-kasnesis-not-every-call-needs-frontier.md)
+- Skip the calls nobody would notice. One online world calls the model every 5 seconds while something happens around a character, once an hour when nothing does, and never while it sleeps or no player is near. [OpenMMO characters, Nov 2026](../sources/2026-11-02-openmmo-npc-agent-client.md)
 - Ask the model to choose an activity, then stay in it until a check in code ends it. Choosing again at every step cost more and cut conversations to a third of their length. [Lyfe Agents, Oct 2023](../sources/2023-10-03-kaiya-lyfe-agents.md)
 - Save worked-out plans together with the conditions under which they hold. In a town of 25 this brought two game days from 25.41 to 10.86 million tokens. [Affordable agents, Feb 2024](../sources/2024-02-03-yu-affordable-generative-agents.md)
 - Append to the history and leave the top of the prompt unchanged, so that the state already computed can be reused. [Inference at Character.AI, Jun 2024](../sources/2024-06-20-characterai-optimizing-inference.md)

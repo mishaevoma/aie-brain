@@ -1,13 +1,13 @@
 ---
 type: playbook
 title: "Building an agent product"
-updated: 2026-11-22
+updated: 2026-12-29
 reviewed: 2026-11-17
 ---
 
 # Building an agent product
 
-The order of decisions when turning an idea into an AI product that acts. Each step names the concept page with the detail. Stop at the first step that already solves your problem.
+The order of decisions when turning an idea into an AI product that acts. Each step names the concept page with the detail. Stop at the first step that already solves your problem. For agents that act and talk inside a running game or shared space, see [building bots for a live world](building-bots-for-a-live-world.md).
 
 ## 1. Decide how much autonomy the task needs
 

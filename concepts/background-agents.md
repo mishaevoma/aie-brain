@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Background agents"
-updated: 2026-11-22
+updated: 2026-12-29
 reviewed: 2026-11-18
 status: evolving
 ---
@@ -20,6 +20,7 @@ Unattended agents let one engineer run several sessions in parallel, and they mo
 
 - Separate the conversation that clarifies a task from the run that carries it out. One company has an interactive agent gather the details and write the prompt, then hands it to the unattended one. [Spotify, Nov 2025](../sources/2025-11-06-spotify-background-coding-agent-part-1.md)
 - Let isolation carry the safety. Stripe's agent runs with full permissions and no prompts, because its machine has no production access and a mistake stays inside it. [Stripe, Feb 2026](../sources/2026-02-19-stripe-minions-part-2.md) Spotify narrows the agent instead: its container has few permissions, and pushing code and messaging people are done by the platform around it. [Spotify, Dec 2025](../sources/2025-12-09-spotify-feedback-loops-part-3.md)
+- If strangers write the tickets, remove the powers they would ask for. An agent that repairs a live game from players' reports cannot grant credits and cannot merge, and each report gets its own worker, so a poisoned one reaches one job. [Bug bot, Oct 2026](../sources/2026-10-06-spacemolt-bug-bot-got-smaller.md)
 - Wrap the agent in fixed steps and cap its loops: required checks as code, a limit on rounds of fixing, and a hand-back to a person at the limit. [Stripe, Feb 2026](../sources/2026-02-19-stripe-minions-part-2.md) · [Dropbox, May 2026](../sources/2026-05-21-dropbox-introducing-nova.md)
 - End every run in something reviewable, published under the identity of the person who asked. A pull request opened as the app lets people approve their own changes. [Ramp, Jan 2026](../sources/2026-01-12-ramp-background-agent.md)
 

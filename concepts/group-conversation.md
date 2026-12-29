@@ -23,6 +23,7 @@ A good one-to-one agent fails here in two ways. It does not know whose turn it i
 **Decide whether before what**
 
 - Let rules take the clear cases (named, answered, a question left open), and a small trained gate the rest. [Speak or stay silent, Mar 2026](../sources/2026-03-12-bhagtani-speak-or-stay-silent.md)
+- Let a player who uses a character's name go to the head of the queue, and only store what characters say to each other. One online world runs its own characters this way. [OpenMMO characters, Nov 2026](../sources/2026-11-02-openmmo-npc-agent-client.md)
 - Build a speak-or-wait gate: make silence one of its answers and call the writer only when it opens. A tuned 4B gate matched the labels in 83.40% of cases and GPT-4o in 58.02%, for about a third of the input tokens. [GroupGPT, Mar 2026](../sources/2026-03-01-shen-groupgpt.md)
 - Rank the reasons to speak: a person's input first, then replies to others, then ideas of its own. [Bounded autonomy, Apr 2026](../sources/2026-04-06-kotoko-bounded-autonomy.md)
 - Give every event its own setting for speech and for action, from "require" to "do not", and keep it in configuration. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)

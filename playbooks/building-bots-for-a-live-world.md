@@ -20,6 +20,7 @@ Detail: [bots as opponents and companions](../concepts/believable-bots.md), [dir
 ## 2. Make it work with no model at all
 
 - Build a body that can play alone in code. In a shipped teammate a behaviour tree keeps acting while a model call is open. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
+- Let the character's own program call the model, not the other way round, and keep one process alive for all characters. [OpenMMO characters, Nov 2026](../sources/2026-11-02-openmmo-npc-agent-client.md)
 - Put human limits into senses and hands, and keep them as data. Skill levels come out of the same numbers. [Counter-Strike bot, Mar 2004](../sources/2004-03-22-booth-counter-strike-bot.md)
 - Set the time budget first and load-test what is expensive: 45 fighting bots cost far more than 50 walking ones. [Colyseus load test, Jul 2026](../sources/2026-07-25-costanzo-colyseus-load-test.md)
 - Train a network only for one skill that a script does badly. [EA, Jun 2026](../sources/2026-06-18-sestini-augmenting-game-ai-rl.md)
@@ -77,6 +78,7 @@ Detail: [characters that remember](../concepts/persistent-characters.md).
 - **Over values:** a type, bounds and an owner, checked where changes are published. [Configuration at Facebook, Oct 2015](../sources/2015-10-04-facebook-holistic-configuration-management.md)
 - **Over outcomes:** rules settle damage, prizes and scores. The model tells the story. [Hidden Door on consequences, Oct 2026](../sources/2026-10-12-hidden-door-choose-your-own-demise.md)
 - **Over code, last:** copies instead of live objects, a budget for the whole family of scripts, and a switch for each level. [isolated-vm escape, Aug 2026](../sources/2026-08-20-endor-isolated-vm-escape.md) · [Grey goo fence, May 2006](../sources/2006-05-10-linden-grey-goo-fence.md)
+- An agent that changes the product from players' reports gets no power to grant or to merge. [Bug bot, Oct 2026](../sources/2026-10-06-spacemolt-bug-bot-got-smaller.md)
 - Before any of this, time a full restore. Guild Wars 2 needed a snapshot and an ordered log to get a weekend back. [ArenaNet, Jul 2021](../sources/2021-07-15-arenanet-live-game-outage-analysis.md)
 
 Detail: [scripts in a live world](../concepts/live-world-scripting.md), [live parameters](../concepts/live-parameters.md), [side effects and approvals](../concepts/side-effects.md).

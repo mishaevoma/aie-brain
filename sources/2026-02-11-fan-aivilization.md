@@ -8,7 +8,7 @@ published: 2026-02-11
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [worlds-open-to-agents]
+concepts: [side-effects, worlds-open-to-agents]
 ---
 
 # AIvilization v0: Toward Large-Scale Artificial Social Simulation with a Unified Agent Architecture and Adaptive Agent Profiles

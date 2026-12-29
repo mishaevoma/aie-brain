@@ -42,6 +42,7 @@ The split below is this brain's reading. The figures come from the cited systems
 **Make each call shorter**
 
 - Name the wait that users feel: the first word for speech, the first usable action for a body. Then remove round trips, and only then change the model. [Latency optimization, Oct 2026](../sources/2026-10-16-anthropic-latency-optimization.md)
+- Keep the agent's process and session alive between calls. On one hosted agent platform a cold start still took 10.2 seconds after tuning, and a reply in a warm session 1.7. [14 seconds to 2, Feb 2026](../sources/2026-02-07-computer-agents-latency-14s-to-2s.md) In one online world all characters that use a coding agent share one lasting process, with a thread for each. [OpenMMO characters, Nov 2026](../sources/2026-11-02-openmmo-npc-agent-client.md)
 - Let one reply carry several actions. Run the first as soon as it is complete and keep the rest in the client. [Inline editing, Nov 2026](../sources/2026-11-24-microsoft-unified-inline-editing-model.md)
 - Put what changes (position, clock, latest event) at the end of the prompt, so that everything before it can be served from the cache. [Prompt caching, Dec 2026](../sources/2026-12-29-anthropic-prompt-caching.md) On Claude models that saved money before it saved time: at 17,000 tokens cost per task fell by 85% and the waits stayed the same. [Latency optimization, Oct 2026](../sources/2026-10-16-anthropic-latency-optimization.md)
 - Compare models by seconds per finished task. Haiku 5.5 wrote 581 tokens a second against 153 for Opus 5.5, but used 2,492 tokens per task against 856. [Latency optimization, Oct 2026](../sources/2026-10-16-anthropic-latency-optimization.md)
@@ -50,6 +51,7 @@ The split below is this brain's reading. The figures come from the cited systems
 **Plan for the late answer**
 
 - Give every decision a deadline and a harmless default action, because the default will run often. [AgileThinker, Nov 2025](../sources/2025-11-07-wen-agilethinker.md)
+- Queue calls by urgency, and write the prompt only when a call may start. In that online world a player who names, hits or trades with a character goes first, and a routine request is dropped after 60 seconds. [OpenMMO characters, Nov 2026](../sources/2026-11-02-openmmo-npc-agent-client.md)
 - When an answer arrives, check it against the world as it is now. Drop it if it is too old or was made under an earlier plan. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
 - Give each object one owner while a model decides about it. In one shipped game physics ran faster than inference, so things settled before the model had ruled on them, and the studio replaced engine physics with a slower model of its own. [Retail Mage, Mar 2025](../sources/2025-03-13-jamtea-retail-mage.md)
 - If a call is still open after your own 95th percentile, send it again by another route and keep the first answer. Do this only for calls without side effects. [Tail at scale, Feb 2013](../sources/2013-02-01-dean-tail-at-scale.md)

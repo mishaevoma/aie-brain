@@ -8,7 +8,7 @@ published: 2026-10-24
 ingested: 2026-12-29
 kind: paper
 read: partial
-concepts: [embodied-control, eval-validity, learned-game-agents]
+concepts: [agents-and-workflows, embodied-control, eval-validity, learned-game-agents]
 ---
 
 # Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players

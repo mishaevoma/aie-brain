@@ -8,7 +8,7 @@ published: 2026-01-25
 ingested: 2026-12-29
 kind: paper
 read: partial
-concepts: [world-perception]
+concepts: [context-engineering, world-perception]
 ---
 
 # State Design Matters: How Representations Shape Dynamic Reasoning in Large Language Models

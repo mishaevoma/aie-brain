@@ -8,7 +8,7 @@ published: 2025-11-02
 ingested: 2026-12-29
 kind: docs
 read: full
-concepts: [live-parameters]
+concepts: [live-parameters, side-effects]
 ---
 
 # Server guide: Rollbacks

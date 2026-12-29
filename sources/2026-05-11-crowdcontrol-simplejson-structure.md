@@ -8,7 +8,7 @@ published: 2026-05-11
 ingested: 2026-12-29
 kind: docs
 read: full
-concepts: [ai-directors]
+concepts: [ai-directors, side-effects]
 ---
 
 # SimpleJSON Structure Reference

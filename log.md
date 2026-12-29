@@ -423,3 +423,14 @@ Fifth batch: code that players or agents run inside a shared world.
 - playbooks/building-bots-for-a-live-world.md
 - New playbook built from the concept pages on agents in games and live worlds: ten decisions in order, from what the bot is for to how it is measured, and a list of what nobody has shown yet.
 - Every cited line was compared with its source note before the commit. The order of the steps is this brain's reading, and the page says so.
+
+## [2026-12-29] ingest | Running characters and a repair agent in live worlds, and keeping agents warm (3 sources)
+
+- index.md
+- concepts/ (9 files)
+- playbooks/building-an-agent-product.md
+- playbooks/building-bots-for-a-live-world.md
+- sources/ (11 files)
+- Fourteenth batch: a live world's own characters and how their model calls are queued, a repair agent that reads hostile player reports, and what a cold agent process costs. All three were read in full; the first is a Korean document in our own translation.
+- Extended: agents in real time, embodied control, talking in a group, characters that remember, scripts in a live world, background agents, and the playbook for live worlds.
+- Also extended from sources already in the brain: side effects (rehearsed plans that go stale, timed effects, undo in a shared world), context engineering (order of the prompt, state as sentences, the price of dropping history), agents and workflows (code that runs all the time and calls the model on events).

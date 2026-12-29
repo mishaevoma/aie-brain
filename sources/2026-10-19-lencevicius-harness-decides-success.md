@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [harness, long-running-agents, memory]
+concepts: [context-engineering, harness, long-running-agents, memory]
 ---
 
 # When the harness decides success: state that cannot be re-observed
