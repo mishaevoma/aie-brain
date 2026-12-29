@@ -47,7 +47,7 @@ Without evals, a team learns about regressions from complaints and cannot tell w
 - Tools: realistic tasks that take many calls, with a held-out set. [Writing tools for agents, Sep 2025](../sources/2025-09-11-anthropic-writing-tools-for-agents.md)
 - Skills: checks built from your own corrections. [Shipper, Nov 2026](../sources/2026-11-15-shipper-compounding-skills.md)
 - Reviewers: past incidents with a one-sentence answer key, a control set of clean changes, and recall measured at each stage. [Osmani, 17 Nov 2026](../sources/2026-11-17-osmani-claude-code-team-verification.md)
-- Characters and bots in a live world: separate questions for human-likeness, enjoyment, consistency and speed, because results such as win rate hide how something was done. See [evaluating bots](bot-evaluation.md). [When agents play differently, Nov 2026](../sources/2026-11-19-smirnov-human-agent-divergence.md)
+- Characters and bots in a live world: separate questions for human-likeness, enjoyment, consistency and speed (this brain's reading). In one puzzle game an average hid where two test bots stopped playing like people. See [evaluating bots](bot-evaluation.md). [When agents play differently, Nov 2026](../sources/2026-11-19-smirnov-human-agent-divergence.md)
 
 ## Where sources differ
 

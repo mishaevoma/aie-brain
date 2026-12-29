@@ -49,11 +49,11 @@ Start from the question you are facing. Each line names the pages to read, the m
 - Where do I start with a bot or a character for a live world? [Building bots for a live world](playbooks/building-bots-for-a-live-world.md).
 - How do software agents join a world that people play in, and should they be marked? [Worlds open to agents](concepts/worlds-open-to-agents.md).
 - How does an agent in a live world feel fast: which work runs as code every tick, which on a small model, which on a large one, and which beforehand? [Agents in real time](concepts/real-time-agents.md).
-- How should a language model drive a body: goals over ordinary code, programs it writes, or a skill library? [Embodied control](concepts/embodied-control.md), [Skills](concepts/skills.md).
+- How should a language model drive a body: goals over ordinary code, programs it writes, or a skill library? [Embodied control](concepts/embodied-control.md), [Classical game AI](concepts/classical-game-ai.md), [Skills](concepts/skills.md).
 - How should a language model see a 3D world: sentences, structured state, only the changes, or pictures? [Showing a world to a model](concepts/world-perception.md).
 - Which parts of a bot should stay hand-written code, and when is a trained policy worth its upkeep? [Classical game AI](concepts/classical-game-ai.md), [Bot movement and sensing](concepts/bot-movement-and-sensing.md), [Learned game agents](concepts/learned-game-agents.md).
-- What should a director or game master see and control, and how do pacing, consent and refusals work? [Directors and game masters](concepts/ai-directors.md).
-- How do agents write and run code safely in a world that people are using? [Scripts in a live world](concepts/live-world-scripting.md), [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md).
+- What should a director or game master see and control, and how do pacing, consent, refusals and undo work? [Directors and game masters](concepts/ai-directors.md), [Scripts in a live world](concepts/live-world-scripting.md), [Live parameters](concepts/live-parameters.md).
+- How do agents write and run code safely in a world that people are using? [Scripts in a live world](concepts/live-world-scripting.md), [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md), [Side effects and approvals](concepts/side-effects.md).
 - Which rules of a live product may an agent tune, and how is a change released, judged and undone? [Live parameters](concepts/live-parameters.md), [Running agents in production](concepts/production-operations.md).
 - How fast must a talking character answer, and should it be a chain of models or one speech model? [Voice agents](concepts/voice-agents.md), [Agents in real time](concepts/real-time-agents.md).
 - How do several people and agents share one text or voice space without talking over each other? [Talking in a group](concepts/group-conversation.md).
@@ -148,7 +148,7 @@ One page per idea: definition, what to do, where sources disagree.
 - [Worlds open to agents](concepts/worlds-open-to-agents.md) — how agents join a shared world: perception range, commands, limits, whether to mark them, and what operators report.
 - [Agents in real time](concepts/real-time-agents.md) — five speeds of decision, latency figures from shipped and tested systems, and what to do with a late answer.
 - [Embodied control](concepts/embodied-control.md) — what a model decides and what code decides, plans as limits, code as policy, and when to write behaviour beforehand.
-- [Showing a world to a model](concepts/world-perception.md) — words, state, changes, labels and pictures: what a model understands, how old its view is, what each costs.
+- [Showing a world to a model](concepts/world-perception.md) — words, state, changes, labels and pictures: what a model understands, how old its view is, what each costs. *Contested.*
 - [Classical game AI](concepts/classical-game-ai.md) — trees, planners and scoring: how to choose rarely, check often and protect commitment.
 - [Bot movement and sensing](concepts/bot-movement-and-sensing.md) — paths in a changing world, avoidance, limited senses, and budgets for many bots.
 - [Learned game agents](concepts/learned-game-agents.md) — when training a policy pays, what shipped, and what upkeep costs.

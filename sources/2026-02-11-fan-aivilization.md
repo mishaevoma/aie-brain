@@ -21,9 +21,9 @@ concepts: [side-effects, worlds-open-to-agents]
 - **Planner.** A life goal is split into parallel branches such as learning, production, trade and social life, then into sub-tasks and actions. The top split is redone only after a major change. A last step merges the branches.
 - **Action Simulator.** Before execution, the list of actions is played forward with the same checks that the platform applies. The first step that would fail is reported.
 - **Repair ladder.** Fixed rules come first: insert a meal or a sleep, trade a smaller amount, fetch the missing item. Next come recent successes and failures from memory. Full planning runs only after repeated failure.
-- **Audit of 10,149 plans.** The simulator changed 90.6% to 100% of the lists, depending on the task. In the first test task 75.8% of the original actions survived. Problems touched location or access in 85.8% of cases, body state in 79.0%, inventory in 63.8%, budget in 43.4%. Malformed actions were 2.7%.
-- **Plans still go stale.** Only 36.6% to 73.7% of the approved actions ran before the first correction, because the shared world moves on.
-- **Three ways to steer.** A long-term goal enters long-term memory and shapes planning. A short order takes a light planner plus the simulator and is remembered. Free chat affects reflection only and never triggers an action.
+- **Audit of 10,149 plans**, from test runs with 80 agents at 35 times normal speed. The simulator changed 90.6% to 100% of the lists, depending on the task. In the first test task 75.8% of the original actions survived. Problems touched location or access in 85.8% of cases, body state in 79.0%, inventory in 63.8%, budget in 43.4%. Malformed actions were 2.7%.
+- **Plans still go stale.** Only 36.6% to 73.7% of the approved actions ran before the first correction or the next round of planning. The authors' explanation is that the shared world moves on.
+- **Three ways to steer.** A long-term goal enters long-term memory and shapes planning. A short order takes a light planner plus the simulator and is remembered. Free chat starts no action itself, but it can change the memory and the profile that later plans build on.
 - **Ablation (80 agents per variant).** With competing goals, agents under the full planner learned far more: a score of 20.90, compared with 6.39 without branches and 4.10 without goal decomposition. For one narrow goal it brought nothing: 6.14 against 6.15 chips.
 
 ## What to do with it

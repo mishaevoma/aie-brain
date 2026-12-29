@@ -8,7 +8,7 @@ published: 2026-07-21
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [worlds-open-to-agents]
+concepts: [live-world-scripting, worlds-open-to-agents]
 ---
 
 # Operator Spotlight: Scripts Are Cheaper Than Tokens

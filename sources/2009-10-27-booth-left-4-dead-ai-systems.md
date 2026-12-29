@@ -8,12 +8,12 @@ published: 2009-10-27
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [ai-directors]
+concepts: [ai-directors, live-parameters]
 ---
 
 # The AI Systems of Left 4 Dead
 
-**In one line:** Left 4 Dead's AI Director changes when threats arrive, not how strong they are: it estimates each player's stress, lets it peak, then enforces a rest.
+**In one line:** Left 4 Dead's AI Director changes when threats arrive, not how strong they are: it estimates each player's stress, lets it peak, then gives the team a rest.
 
 ## What it says
 
@@ -30,7 +30,7 @@ concepts: [ai-directors]
 ## What to do with it
 
 - Give the system that runs a shared session a crude load estimate per participant, and act on the most loaded person, not the average.
-- Make rest a state with its own minimum length, and start it only when the current activity has ended.
+- Make rest a state of its own, start it only when the current activity has ended, and let people end it by moving on.
 - Let it change timing and quantity first. Leave strength to a setting that players choose.
 - Exempt the few events that carry the experience.
 - Have people author the candidates and let the system pick among them.

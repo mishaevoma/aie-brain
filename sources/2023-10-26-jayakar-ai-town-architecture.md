@@ -8,7 +8,7 @@ published: 2023-10-26
 ingested: 2026-12-29
 kind: docs
 read: full
-concepts: [embodied-control]
+concepts: [embodied-control, group-conversation]
 ---
 
 # AI Town: Architecture

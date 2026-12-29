@@ -18,7 +18,7 @@ concepts: [persistent-characters]
 ## What it says
 
 - **Test (simulation).** 1,200 conversations of 28 messages, half of them by the persona. GPT-5.5, Claude Sonnet 5, DeepSeek V4 Flash and Qwen 3.6 35B play a student with ADHD who tells a friend about school. At each checkpoint four models rate the last four messages on 18 observable behaviours, for a score from 0 to 54.
-- **Untreated,** the average score falls from 27.5 to 7.6.
+- **Untreated,** the average score falls from 27.5 to 7.6. Mild versions of the persona were left out because they hardly drift.
 - **Whole persona repeated** after messages 8, 16 and 24: the later decline is 35% slower, ending at 13.2.
 - **Two-sentence reminder** to stay in character on the same schedule: 22% slower.
 - **Repeating only when drift is measured:** 38% slower with the whole persona and 27% with the reminder. That is no reliable gain over the fixed schedule, and it needed more repeats (median 4 and 5 against 3).

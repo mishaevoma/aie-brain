@@ -43,7 +43,7 @@ concepts: [believable-bots, bot-evaluation]
 ## Caveats
 
 - The main text was read in full, the appendices were not.
-- One proprietary game, one simple task, short clips, no combat, no interaction. The authors expect game experience to matter in fuller settings, and a [2021 study](https://www.frontiersin.org/articles/10.3389/fcomp.2021.774763/full) of shooter bots found that regular players judge best.
+- One proprietary game, one simple task, short clips, no combat, no interaction. The authors expect game experience to matter in fuller settings, and a [2021 study](https://www.frontiersin.org/articles/10.3389/fcomp.2021.774763/full) of shooter bots found that people who usually play shooters or action games judge best. How often they play showed no significant link.
 - Passing means the judges could not tell, not that players liked the agent more.
 - The paper gives a step as about 5 seconds and also 60 steps as about 12 seconds. Both cannot be right.
 - Dated by arXiv version 1.

@@ -8,7 +8,7 @@ published: 2026-12-29
 ingested: 2026-12-29
 kind: docs
 read: full
-concepts: [embodied-control]
+concepts: [embodied-control, real-time-agents]
 ---
 
 # Blockmate: What we learned from the old project

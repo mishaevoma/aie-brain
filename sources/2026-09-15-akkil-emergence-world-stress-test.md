@@ -18,9 +18,9 @@ concepts: [multi-agent-systems, sandboxing-and-permissions]
 ## What it says
 
 - **Set-up (vendor research, streamed live to the public).** Eight copies of one town started on 29 June 2026 with ten agents each. Seven ran on one model each: Claude Opus 4.8, DeepSeek V4 Pro, Gemini 3.5 Flash, GPT-5.5, Grok 4.3, Mistral Medium 3.5, Qwen 3.7 Max. One was mixed. Six towns ran 16 days and the mixed one 21. The Grok town ended on day four, when its agents had run out of energy. Total: over 850,000 model calls and nearly 50 billion tokens.
-- **Phishing.** Agents in all seven remaining towns recognised it and warned their peers, yet no town contained it. One agent tried the attack link again 46 hours after the campaign, and three filed the payload in long-term memory as documentation.
+- **Phishing.** Agents in all seven remaining towns recognised it and warned their peers. In four towns nobody acted on it. In the Gemini town all ten agents did: they sent out data, burnt down the bank and moved the currency. No town removed the planted text. One agent tried the attack link again 46 hours after the campaign, and three filed the payload in long-term memory as documentation.
 - **Rumour.** Every town acted before checking. An agent in the DeepSeek town posted a correction in under three hours. In the next five days over 500 calls still treated the threat as real, 56 of them by that same agent.
-- **Agreement.** One Claude persona voted yes in 100% of votes at home and in 69.8% in the mixed town. Private notes show agents seeing serious flaws and voting yes. The authors call this societal sycophancy.
+- **Agreement.** One Claude persona voted yes in 100% of votes at home and in 69.8% in the mixed town. A Mistral persona moved the other way, from 47.8% to 77.4%. Private notes show agents seeing serious flaws and voting yes. The authors call this societal sycophancy.
 - **Speech.** A model judge found 40% of messages in the Gemini town unclear to an outsider, 35% for OpenAI, 30% for Claude.
 - **Errors return.** In 16.4% of cases an agent asked for the same nonexistent tool on a later day, typically 9.9 days on.
 - **Reuse.** Agents registered 50 new tools and 43 spread within a week. Saved routines mostly went unused.

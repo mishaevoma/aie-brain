@@ -443,3 +443,16 @@ Fifth batch: code that players or agents run inside a shared world.
 - Overview: a section on products that keep running while the model thinks, four more points of agreement, four live debates, a short history of agents in games, recounted gaps.
 - Watchlist: feeds for this area, talks and papers that could not be read in full, and seven questions without a published answer.
 - Considered: 163 sources that were opened during the research and left out, each with the reason.
+
+## [2026-12-29] edit | Corrections to the pages on games and live worlds after an independent review
+
+- glossary.md
+- index.md
+- overview.md
+- concepts/ (29 files)
+- playbooks/building-bots-for-a-live-world.md
+- sources/ (55 files)
+- Method: ten reviewers with no part in the writing compared the new pages and a sample of the notes with the original texts. Their findings were checked before they were applied.
+- Mostly narrowed: claims broader than the study behind them, figures without the model or product they were measured on, two-week tests described as shipped products, and this brain's own advice that was not marked as such.
+- Corrected figures or attributions in the notes on JEV-Star, ROAR, the decision index, LlamaWeb, latency optimization, Too fast to doubt, PUBG Ally, AIvilization and others. One note is now marked as read in part.
+- Added: what a director is fed, values that no agent should touch, cost and safety checks for bots, and a longer list of what nobody has shown yet.

@@ -18,7 +18,7 @@ concepts: [public-character-safety]
 ## What it says
 
 - **Test.** 20 configurations of guard models sorted the same 7,232 text prompts from three public sets (WildGuardTest, ToxicChat, XSTest). Only prompts were judged, never replies.
-- **Catch rate.** Qwen3Guard 8B 94%, WildGuard 89%, Llama Guard 4 12B 63%, OpenAI's hosted moderation 53%, ShieldGemma 9B 39%.
+- **Catch rate.** Qwen3Guard 8B 94%, WildGuard 89%, Llama Guard 3 8B 66% (an F1 score of 0.813), Llama Guard 4 12B 63%, OpenAI's hosted moderation 53%, ShieldGemma 9B 39%.
 - **False alarms** on safe prompts: 3% to 18%. Models that catch more tend to block more. WildGuard was the exception, with 4%.
 - **Delay.** Small models answered in 18 to 69 ms on average on a B200-class GPU, one request at a time. Letting a guard model reason first raised it to between 230 and 1,314 ms.
 - **Reasoning did not help.** Within the same model family the versions that think first scored about the same or lower.

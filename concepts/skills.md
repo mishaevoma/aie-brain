@@ -45,12 +45,12 @@ Three levels of progressive disclosure [Agent Skills, Oct 2025](../sources/2025-
 
 ## When the agent writes its own skills
 
-In games and robotics a skill is usually a stored program with parameters, not a folder of instructions. What has been learned about such libraries applies wherever an agent may add to its own.
+In games and robotics a skill is usually a stored program with parameters, not a folder of instructions. This brain's reading: what has been learned about such libraries applies wherever an agent may add to its own.
 
 - Expect *create and forget*. In one phase of a Pokémon test with Gemini 3 models, 99 skills were written, 17 were ever used and 5 ever worked. Carry over the proven ones and delete those never used. [Continual Harness, May 2026](../sources/2026-05-11-karten-continual-harness.md)
-- Maintain the library while it grows: repair the skill that caused a failure, leave proven ones alone, merge overlaps in small steps that can be undone, and rerun older tasks after each change. With GPT-5-mini a maintained library reached the last goal in all six Minecraft runs, a library that only grew in two of six. It cost about 107K tokens per task against 30K. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md)
+- Maintain the library while it grows: repair the skill that caused a failure, leave proven ones alone, merge overlaps in small steps that can be undone, and rerun older tasks after each change. With GPT-5-mini a maintained library reached diamond tools in all six Minecraft runs, a library that only grew in two of six. It cost about 107K tokens per task against 30K. The authors compared their own system with their rerun of an older one. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md)
 - Store with each skill what it needs, what it guarantees and how often it has worked. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md)
-- Ask first whether the agent has to learn at all. In the same tests 183 hand-written skills worked at the first attempt every time. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md) A small model in particular does better with tools that you wrote. [Continual Harness, May 2026](../sources/2026-05-11-karten-continual-harness.md)
+- Ask first whether the agent has to learn at all. In the same tests 183 hand-written skills worked at the first attempt every time, on six goals. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md) Gemini 3 Flash-Lite did worse with tools it had written itself than with none. [Continual Harness, May 2026](../sources/2026-05-11-karten-continual-harness.md) This brain's reading: write the tools yourself for a small model.
 
 How a stored program is checked before it is saved is on [embodied control](embodied-control.md).
 

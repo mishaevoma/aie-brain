@@ -21,6 +21,7 @@ concepts: [learned-game-agents, real-time-agents]
 - **Paused against live.** The authors ran four public benchmarks twice, once freezing the game while the model thinks and once in real time. Averages in real time, with the change from paused:
   - GPT-5.6-Sol 17.6 (down 34.5) and Claude-Opus-5.0 17.3 (down 26.4)
   - Gamer 8B 29.5 (down 4.4) and Gamer 35B 31.5 (up 3.4)
+  - Qwen3.5-9B, a general model of similar size, 9.6 (down 0.5)
 - **Latency work.** Serving the 35B model on four H200 GPUs with custom kernels cut a request from about 1.31 s to 65 ms. In multi-turn play the 8B model took 107 ms on one H200 and 261 ms on one A800.
 - **Training.** About 2,400 hours of play for pre-training, 1,000 curated hours with written instructions, reasoning and memory notes, then online reinforcement learning. That last stage used 32 live game clients served by 64 H200 GPUs, with success checked by rules inside the engine.
 - **Long tasks.** On two held-out side quests in the studio's own Honkai: Star Rail, the final agent passed 80.0% and 83.6% of milestones. The best general models reached 23.3% and 45.5%.

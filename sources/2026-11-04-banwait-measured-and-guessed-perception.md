@@ -20,7 +20,7 @@ concepts: [world-perception]
 - **Test (research).** Puzzle games without instructions, on a 64×64 board of 16 colours. The games wait for the player.
 - **Same board, four forms.** Gemini 3.1 Pro, one run on one level. As a table of numbers: 200 to 300 actions and a lost game. As a picture: 12 to 24 actions. With the board explained as well: 12. With code to plan in: 6. A person needs about 10.
 - **Facts and guesses.** Code finds the objects, follows each one from frame to frame, and computes what can be reached in how many steps, what encloses what, and which shapes match. This takes about 35 ms per frame. The likely role of each object is printed as a guess with one cheap action that would settle it.
-- **Why the line matters.** On 23 games the author had not used, the board was read exactly every time. The guessed roles held in 6% to 50% of checks.
+- **Why the line matters.** On 23 games the author had not used, the board was read exactly every time. The guessed roles held in 24% to 50% of checks. A forecast of the next state from a single frame was fully right in one game of 16.
 - **Size.** Printing every cell took about 3,500 tokens per frame and earned 3 of 28 points on the author's comprehension test. The short briefing plus a small map took 370 tokens and earned 25.
 - **Changes alone mislead.** An agent that receives only the cells that changed misses an effect at the far side of the board and concludes that its action did nothing. The author sends the full view at the start of a level, after a context cut and on request, and changes in between.
 - **Predict, then compare.** The agent sends a list of moves with its own forecast. Code reports the first step where the world differed.

@@ -27,7 +27,7 @@ concepts: [production-operations, worlds-open-to-agents]
 ## What to do with it
 
 - Meter first, then set limits from the measured spread of use.
-- Charge more for errors than for successes. A client that retries a bad request in a loop then stops itself.
+- Charge more for a client's errors than for successes, and nothing for your own server's. A client that retries a bad request in a loop then stops itself.
 - Put the remaining budget in every answer, where a program or an agent can plan with it.
 - Give each actor its own budget, and introduce limits route by route.
 

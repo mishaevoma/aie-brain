@@ -8,7 +8,7 @@ published: 2026-02-21
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [live-parameters]
+concepts: [live-parameters, tool-design]
 ---
 
 # Cloudflare outage on February 20, 2026

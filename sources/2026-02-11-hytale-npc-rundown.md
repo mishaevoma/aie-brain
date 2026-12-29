@@ -41,5 +41,5 @@ concepts: [bot-movement-and-sensing]
 ## Caveats
 
 - No timings and no character counts. "Slow" is the studio's word.
-- The post describes February 2026. A new path search was in development, and later updates were not checked here.
+- Most of the post was written before the early access release, and it treats the limits on path search as temporary. A new one was in development, and later updates were not checked here.
 - No individual author is named.

@@ -8,12 +8,12 @@ published: 2026-10-06
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [background-agents, live-world-scripting]
+concepts: [background-agents, live-parameters, live-world-scripting]
 ---
 
 # Our Bug Bot Got Smaller, and We Still Won't Let It Merge
 
-**In one line:** An agent that reads whatever players write and then patches the running game is kept safe mainly by the powers it lacks: it can grant nothing, and it cannot merge.
+**In one line:** An agent that works from strangers' bug reports and patches the running game is kept safe mainly by the powers it lacks: it can grant nothing, and it cannot merge.
 
 ## What it says
 
@@ -27,6 +27,7 @@ concepts: [background-agents, live-world-scripting]
 - **Rules from accidents.** Five pull requests came out of its own stale branches, so now there is no patch without a live ticket. It once opened a design debate about a bug fixed 11 days earlier, so now it must reproduce first.
 - **Shorter prompt.** On 14 August the file went from 134,679 to 39,453 bytes with every rule kept.
 - **Figures.** Since July about 90 pull requests, more than 80 merged. The median change is about a hundred lines in five files.
+- **An easy case.** A player reported that one ship had a single weapon slot. A person on the team said to add one. The bot changed one line of configuration and wrote the tests, and the change was merged two days later.
 - **Where it falls short.** It filed a stuck-towing fault as one bug. A person pushed back, and it found about a dozen causes and five questions of game design.
 
 ## What to do with it

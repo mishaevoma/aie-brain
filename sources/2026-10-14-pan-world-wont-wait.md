@@ -23,7 +23,7 @@ concepts: [real-time-agents]
 - **The method.** Jev plays practice tasks live. The strong model reads the logs, tries other moves from saved states, and has Jev try the draft rules at its real speed. It then writes guidance: general advice, advice per action, and if-then rules on what can be observed.
 - **A gate.** New guidance replaces the old only if the score on separate validation tasks is strictly higher. Test tasks never decide.
 - **Result.** Two rounds took Jev from 13.51 to 24.19, better in all six games, for $24.39 of model fees. The second round's guidance was rejected in two games.
-- **Both kinds of practice were needed.** Guidance from reading failures alone scored 13.08. Practice by the strong model alone gave 14.14, by the fast one alone 13.07, by both 19.35 after one round.
+- **Both kinds of practice together did best,** though their budgets were not matched. Guidance from reading failures alone scored 13.08. Practice by the strong model alone gave 14.14, by the fast one alone 13.07, by both 19.35 after one round.
 - **It carries over in part.** The same text raised three other models. One of them got worse in two games.
 
 ## What to do with it

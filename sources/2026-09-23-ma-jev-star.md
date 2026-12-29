@@ -44,6 +44,6 @@ concepts: [embodied-control, real-time-agents]
 
 - Ten games per condition, one map, one matchup, a built-in opponent. No difference in wins is significant after correction (smallest adjusted p = 0.078).
 - The advice version also differed in prompts, checks and transport. Seven against three is the cleaner test of enforcement.
-- A follow-up on replanning, other opponents and other maps stopped after 23 of 130 games. In four of those with the same opening plan, the version that could replan won twice and the frozen one lost twice. The system won neither of its two games against an early rush.
-- JEV cost USD 1.40 for ten games; the cost of GPT-6 is unknown. JEV belongs to a vendor, so repeating the work depends on that service.
+- A follow-up on replanning, other opponents and other maps stopped after 23 of 130 games. In four of those with the same opening plan, the version that could replan won twice and the frozen one lost twice. The system won neither of its two games against an early rush. The authors do not take the ten wins of the fixed schedule as proof that replanning is unnecessary: a single plan kept for the whole game lost both times.
+- JEV cost USD 1.40 for ten games. The cost of GPT-6 is not given; the abstract on the arXiv page still names USD 3.56 a game from the first version. JEV belongs to a vendor, so repeating the work depends on that service.
 - Figures are from version 2 (10 December 2026). The arXiv listing keeps the first title, "JEV-Star: Fast, Low-Cost StarCraft II Control with Language-Model Planning". Dated by version 1.

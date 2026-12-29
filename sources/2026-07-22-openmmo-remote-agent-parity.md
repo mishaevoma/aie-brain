@@ -8,7 +8,7 @@ published: 2026-07-22
 ingested: 2026-12-29
 kind: docs
 read: full
-concepts: [worlds-open-to-agents]
+concepts: [embodied-control, worlds-open-to-agents]
 ---
 
 # 원격 Agent Client (사용자 운용 LLM 에이전트) [Remote agent client: LLM agents run by users]

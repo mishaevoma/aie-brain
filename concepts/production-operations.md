@@ -49,7 +49,7 @@ Quality can fall while the model stays the same, and pre-release evals will not 
 
 - Put admission control in front of agent work before scripts and other agents can start it from a command line. The queue, the limits and the cut-offs are on [background agents](background-agents.md). [Harvey talk, Nov 2026](../sources/2026-11-11-harvey-harness-has-to-finish-the-job.md)
 - Know what waiting costs. A sandbox held for a session sits idle for most of it. A workflow engine charges little for the wait, and bills the steps and often the retries. [Google, Nov 2026](../sources/2026-11-16-google-agents-are-sessions.md) · [Diagrid pricing, Sep 2026](../sources/2026-09-17-diagrid-durable-execution-pricing.md)
-- Choose rate limits from measured use, and charge more for errors than for successes. One game operator sets them between what 99% and 99.9% of applications need, and returns the remaining budget with every answer. [Rate limiting, Oct 2025](../sources/2025-10-07-ccp-esi-rate-limiting.md)
+- Choose rate limits from measured use, and charge more for a caller's faulty requests than for successes, but nothing for your own server's errors. One game operator sets the limits between what 99% and 99.9% of applications use, and returns the remaining budget with every answer. [Rate limiting, Oct 2025](../sources/2025-10-07-ccp-esi-rate-limiting.md)
 - Account for cost and usage per run, and cap it with a budget that the runtime enforces. [Harvey, Apr 2026](../sources/2026-04-07-harvey-building-spectre.md) · [Managed Agents docs, Nov 2026](../sources/2026-11-17-anthropic-managed-agents-overview.md) · [Meta, Mar 2026](../sources/2026-03-17-meta-ranking-engineer-agent.md)
 
 **Stay observable**

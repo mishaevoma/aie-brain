@@ -20,7 +20,7 @@ concepts: [public-character-safety]
 - **The product (shipped).** Where Winds Meet by Everstone Studio and NetEase, released in November 2025. Some characters hold free conversation, ask a favour, and then befriend the player and send occasional gifts.
 - **Trick one: echo.** The player repeats the character's last words as a question. After a while the character thanks them and ends the talk as if the task were done.
 - **Trick two: stage directions.** Characters write their own actions in brackets. Players do the same and describe something they never did. The character accepts it.
-- **Stakes.** Small gifts. The reporter finds the tricks funny, not harmful.
+- **Stakes.** Occasional gifts, and quests marked as done. The reporter finds the tricks funny, not harmful.
 - **Found by players.** Both methods were on Reddit less than two weeks after launch.
 
 Later reports add detail. One player typed that the lost brothers had suddenly appeared, and the quest was marked complete ([Outlook Respawn](https://respawn.outlookindia.com/gaming/gaming-news/where-winds-meet-ai-exploit-lets-players-skip-quests), December 2025). An [analysis by Arcanum](https://arcanumrpgs.com/blog/where-winds-meet-ai/) (September 2026) reads this as one model playing the character and judging success, with no separate record of what the player did. NetEase has not published how it works.

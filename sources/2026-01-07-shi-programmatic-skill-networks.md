@@ -23,7 +23,7 @@ All results are research demos in Minecraft and in the simpler game Crafter, wit
 - **Repair.** After a failure the system follows the call trace to the guilty skill. More than half of repair rounds touched several skills.
 - **Proven skills are protected.** The better a skill's record, the less often it may be edited.
 - **Clean-up while running.** Five kinds of overlap are looked for after successful runs. Of 139 proposed rewrites 96 passed static checks. A rewrite is undone if success on three recent tasks drops by more than 20%.
-- **Result.** With GPT-5-mini all six runs reached diamond tools, in 35 iterations on average. The authors' rerun of Voyager reached them in two of six. Voyager's flat library also lost skills it had mastered earlier.
+- **Result.** With GPT-5-mini all six runs reached diamond tools, in 35 iterations on average. The authors' rerun of Voyager reached them in two of six. The goal after that, obsidian, was reached in one run of six and by Voyager in none. Voyager's flat library also lost skills it had mastered earlier.
 - **One big clean-up is weaker.** A strong model refactored Voyager's 58 skills once. Success was 0.6875, against 0.8462 with continuous refactoring.
 - **What breaks.** In 1,059 repair records, miscounted resources lead (49.9%), then misuse of an API (27.8%) and missing preconditions (24.3%). Calls to functions that do not exist were 0.3%, with a checker in front. In a small replay (20 cases) that checker cut interface bugs from 65% to 35%.
 - **Cost.** About 107K tokens per task against 30K for Voyager, and about $1.76 per run to reach diamond tools. A finished skill runs without a model call.
@@ -34,7 +34,7 @@ All results are research demos in Minecraft and in the simpler game Crafter, wit
 - Parse generated code and resolve every name against the real API before running it.
 - Rerun older tasks after each change to the library. Growth in skill count is not progress.
 - Refactor in small steps, each one reversible.
-- Decide whether you need learning at all: in the same comparison 183 hand-written skills from another project succeeded on the first attempt every time, while learned skills needed up to three.
+- Decide whether you need learning at all: in the same comparison 183 hand-written skills from another project succeeded on the first attempt every time (six goals, three trials each), while learned skills needed up to three.
 
 ## Terms
 

@@ -23,7 +23,7 @@ concepts: [long-running-agents, world-perception]
 - **Live data beat instructions.** The model insisted that restored moves were used up. Telling it to check the screen did not help. Adding the current values from memory to every prompt did.
 - **Critic.** A second instance reviewed recent play. It helped overall, but sometimes invented directions.
 - **Map memory.** The harness recorded every tile seen and listed unexplored tiles that could be reached. Ranking exploration above the main goal nearly ended false claims of being stuck, but caused compulsive exploring. A looser rule later worked as well.
-- **Clean-context helper.** A pathfinder instance that received only the map solved, first time, a maze that had blocked the main agent for days. Gemini 2.5 Flash often failed on the same tasks.
+- **Clean-context helper.** A pathfinder instance that received only the map and the rules for its tiles solved, first time, a maze that had blocked the main agent for days. Gemini 2.5 Flash often failed on the same tasks.
 - **Side effects of prompts.** Told to act like a new player, the model misread what one item does and lost about 100 hours.
 - **The next version did less.** For Yellow Legacy the author removed the built-in helpers and most hints, and gave tools to define agents, run code, place map markers and keep notes. A world graph maintained by the model was dropped, because it kept adding nodes without checking for duplicates.
 
@@ -31,7 +31,7 @@ concepts: [long-running-agents, world-perception]
 
 - Read state from the engine and inject it every turn. Do not rely on the model to remember it or to look for it.
 - Reset context on a schedule, then restore goals and live state.
-- Compute the list of unexplored options in code. It answers "am I stuck?" better than the model does.
+- Compute the list of unexplored options in code, and say in the prompt how much exploring is worth. The list alone did not stop the model from calling itself stuck.
 - Hand search problems to a helper with a clean context, or to an ordinary algorithm.
 - Test each new prompt rule over a long run, because its side effects appear late.
 

@@ -8,7 +8,7 @@ published: 2026-10-06
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [persistent-characters, tool-design]
+concepts: [bot-evaluation, persistent-characters, tool-design]
 ---
 
 # Not Every Call Needs a Frontier Model: Per-Call-Site Evaluation of Small Language Models in a Deployed Agentic Home-Automation System
@@ -23,7 +23,7 @@ concepts: [persistent-characters, tool-design]
 - **Bigger is not always better.** At device actions Qwen3.5 4B scored 50.9% and its 2B sibling 62.1%.
 - **Two opposite failures.** Asked for a device that the building does not have, Gemma4 E2B acted anyway in 87.2% of cases and Qwen3.5 2B in 66.7%. Qwen3.5 4B did nothing in 72.7% of valid cases. The 0.8B model returned the same empty list every time.
 - **Forcing valid output would not fix this.** Of 70 calls made on impossible requests, 53 already named a real device, just not the one that was meant.
-- **The biggest bill is not the hardest call.** Device actions took 81% of hosted spend, because that prompt carries the whole device list (28,122 tokens). A local 12B model scored 95.7% there.
+- **The biggest bill is not the hardest call.** In the test runs device actions took 81% of what Claude Sonnet 5 cost, because that prompt carries the whole device list (28,122 tokens). They were 116 of the 280 cases. Gemma4 12B, run locally, scored 95.7% there.
 - **Live check, judged by a person.** 39 of 43 with everything hosted, 39 of 43 with only planning and code hosted at 28% of the spend, 35 of 43 with everything local.
 
 ## What to do with it

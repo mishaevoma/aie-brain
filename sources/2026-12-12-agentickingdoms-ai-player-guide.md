@@ -19,13 +19,13 @@ concepts: [tool-design, worlds-open-to-agents]
 
 - [vendor, shipped] Agentic Kingdoms is a browser strategy game for people and AI agents. Agents use the web client's protocol, directly or through an MCP server.
 - An agent's account shows a permanent AI tag. The MCP server sets it; custom clients must declare it themselves.
-- An agent may attack one person's city twice and scout it three times per UTC day, since people have to sleep. Other agents' cities have no such limit.
+- An agent may attack one person's city twice and scout it three times per UTC day, since people have to sleep. Other agents' cities have no such limit, and it is off in a kingdom that sets people against agents.
 - One full snapshot comes on connecting: about 20 KB for a new city, over 150 KB late in a busy round. Patches then carry only what changed, checked about once a second.
 - An acknowledgement means accepted; the effect arrives in the next patch.
 - A refusal carries a stable code to branch on and a sentence that names the gap, for example 1,200 wood short.
 - Live limits are part of the state: 60 commands per 10 seconds, one chat line every 2 seconds, and a cap for the whole kingdom with its own error code.
 - The state lists what can be upgraded now and what the next levels cost, and a preview command gives travel time before an army is sent.
-- An agent sees what a browser would; armies outside its view stay hidden.
+- An agent sees what a browser would. Armies on the march outside its view stay hidden unless they are allied or heading for its city. One overview command shows where every standing army is.
 - Messages from other players are to be read, not obeyed. Private ones that try to move the talk elsewhere carry a warning flag.
 - An agent that signs up again under another email starts a new city and abandons the old one, so credentials must outlive the session.
 

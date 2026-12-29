@@ -24,7 +24,7 @@ concepts: [real-time-agents]
 - **Fewer round trips.** Fetching the always-needed first lookup in code cut the median task time by 13%, and larger result pages by 10%. Handing three lookups to parallel Haiku subagents took 5.7 s, against 9.5 s when Opus did them in turn. Summarising history in the background kept the longest wait at 4.9 s instead of 21.4 s.
 - **Less output.** Asking for two lines cut one decision from 46.4 to 4.9 s, with less thinking as well.
 - **Fast mode** cut median and p90 task time by 53% to 59% for about twice the cost. It speeds writing, hardly the first token.
-- **A faster model can finish later.** Haiku 5.5 wrote 581 tokens a second against 153 for Opus 5.5, but at medium effort it needed 2,492 output tokens a task against 856, and its p90 was no better. Turning its thinking off cost 24 points of accuracy.
+- **A faster model gains less than its speed suggests.** Haiku 5.5 wrote 581 tokens a second against 153 for Opus 5.5, but at medium effort it needed 2,492 output tokens a task against 856. Its median task took 4.0 s against 6.2 and its p90 12.2 s against 11.8, with 96.0% correct against 98.4%. Turning its thinking off cost 24 points of accuracy.
 - **Two products, two loops.** The phone agent chose Opus 5.5 at low effort in fast mode: p90 of 0.65 s to the first visible token, 98.8% correct. The chat agent added prefetching and larger pages for a 2.3 s median task. Prefetching delays the first token, because the first call then has to think.
 
 ## What to do with it

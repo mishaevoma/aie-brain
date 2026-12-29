@@ -13,7 +13,7 @@ concepts: [believable-bots]
 
 # Matchmaking Series: The Role of Skill in Matchmaking
 
-**In one line:** When a publisher loosened skill matching for half of its players for a month, nine in ten came back less, and only the best tenth gained, for a while.
+**In one line:** When a publisher loosened skill matching for half of its players for a month, fewer people came back in nine of ten skill groups, and only the best tenth gained, for a while.
 
 ## What it says
 
@@ -21,7 +21,7 @@ Everything here is a publisher's report on its own live shooter, Call of Duty [v
 
 - **Where skill ranks.** Connection quality comes first, waiting time second. Skill is one of several further factors.
 - **The test.** Early 2024, North America. Half of the players got looser limits on skill differences, the rest kept the normal setting. It ran for about a month, and skill was weakened, not removed.
-- **Return within 14 days** fell for 90% of players and rose for the most skilled 10%.
+- **Return within 14 days** fell in nine of ten skill groups and rose in the most skilled one. The authors say that the effect may look small.
 - **Leaving in mid-match** rose for 80% and fell for the top 10%. Past surveys tie leaving to lower reported fun.
 - **One-sided matches**, won by more than 30 points, became more common for everyone.
 - **Protecting only the weakest fails too.** An earlier test shielded the bottom 25% and loosened the rest. More people quit, and fewer were playing after two weeks.

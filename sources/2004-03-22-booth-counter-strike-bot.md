@@ -13,7 +13,7 @@ concepts: [believable-bots]
 
 # The Making of the Official Counter-Strike Bot
 
-**In one line:** A believable, fair shooter bot perceives, turns, hears and reacts under human-like limits, and those limits double as its difficulty settings and its personality.
+**In one line:** A believable, fair shooter bot perceives, turns, hears and reacts under human-like limits, and some of those limits double as its difficulty settings.
 
 ## What it says
 
@@ -34,7 +34,7 @@ All of this describes a shipped product.
 ## What to do with it
 
 - Put human limits into perception and control, not only into the choice of action. Otherwise every decision arrives too fast and too precisely.
-- Expose reaction time, extra attack delay, aim offset and turn stiffness as data, and build skill levels and personalities from them.
+- Expose reaction time, extra attack delay and aim offset as data, and build skill levels from them. Personality adds traits of its own: aggression, teamwork, morale, favourite weapons.
 - Let recent events change the costs in planning. It is a cheap source of variety that makes sense to players.
 - Give speech its own budget and repetition rules.
 - Detect being stuck from outside, by measuring progress.

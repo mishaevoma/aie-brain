@@ -19,7 +19,7 @@ concepts: [group-conversation]
 
 - **The question.** A commentator is mid-sentence and something decisive happens. Finishing makes the reaction late. Cutting at once sounds like a fault.
 - **What people do.** In a corpus of human commentary, speakers dropped the sentence at a word or phrase boundary and often added a short interjection.
-- **Five ways compared**, on 40 moments from a fast fighting game, judged by two people. Time from event to reaction, with synthesis included:
+- **Five ways compared**, on 40 moments from a fast fighting game, judged by two people. The new line was already written. Time from the detected event to its first sound:
 
 | Way | Delay | Overall quality (of 5) | With an interjection |
 |---|---|---|---|

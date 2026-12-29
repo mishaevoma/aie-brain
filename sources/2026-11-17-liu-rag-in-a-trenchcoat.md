@@ -26,8 +26,8 @@ concepts: [memory, persistent-characters]
 | Follow a rule said once in passing | 35% | 40% | 80% | 70% |
 | Follow a procedure shown but never stated | 88% | 50% | 55% | 49% |
 
-- **Why the notes fail on rules.** The rule was retrieved in all 20 cases. The model saw it among many other remarks and ignored it.
-- **The repair.** One more call picks standing instructions out of what was retrieved and lists them at the top. Success rose from 52.6% to 94.7%, and on the hardest version from 42.1% to 78.9%. A generic extra summary helped only on the hardest version.
+- **Why the notes fail on rules.** The rule was retrieved in all 20 cases. In 13 of them the model saw it among many other remarks and ignored it.
+- **The repair.** One more call picks standing instructions out of what was retrieved and lists them at the top. In a separate run with GPT-4.1 mini, success rose from 10 to 18 of 19 cases (52.6% to 94.7%), and on the hardest version from 42.1% to 78.9%. A generic extra summary helped only on the hardest version.
 - **Similar rules compete.** Storing each fact on its own row stopped helping once the history held rules on close topics.
 
 ## What to do with it

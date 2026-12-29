@@ -47,6 +47,6 @@ concepts: [learned-game-agents]
 ## Caveats
 
 - The authors work for the owner of both games. The paper calls them testbeds and does not claim that the Battlefield policy shipped. EA says [elsewhere](https://www.ea.com/news/fc-26-goalkeepers) that the goalkeeper went into FC 26.
-- It does not say whether the 10% is relative or in points. The [companion paper](https://arxiv.org/abs/2510.23216) gives detailed measurements.
+- It does not say whether the 10% is relative or in points. In the [companion paper](https://arxiv.org/abs/2510.23216) the save rate was 54.12% against 48.27%, over 400 games played by one experienced person.
 - Twenty episodes is a small test. No cost is given.
 - It argues for training in the real game, not a simplified simulator. RLGym bot makers do the opposite.

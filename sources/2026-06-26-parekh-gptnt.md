@@ -20,9 +20,9 @@ concepts: [tool-design, world-perception]
 - **Test (research).** A commercial game for two. One player sees the bomb, the other holds the manual, and only messages connect them. Five models: Claude Sonnet 4.6, Gemini 3 Flash, GPT-5.2, InternVL 3.5 (38B) and Qwen3.5 (27B). Extended thinking was off, because it used about a minute per turn.
 - **Live result.** No model finished any of ten missions. Nine of ten human pairs finished at least one.
 - **The clock is not the only cause.** With the clock stopped while models answer, Sonnet and GPT finished one mission each. With a single puzzle and no time pressure, the best model solved 39.1%.
-- **Pointing.** Told what to click, the three hosted models chose the right letter label in 76.8% to 83.9% of cases. Asked for pixel coordinates, the same models hit 4.5% to 68.6%.
+- **Pointing.** Told what to click in a picture of the bomb, the three hosted models chose the right letter label in 80.4% to 83.9% of cases, and Qwen3.5 (27B) in 76.8%. Asked for pixel coordinates, GPT-5.2 hit 4.5%, Claude Sonnet 4.6 44.6% and Gemini 3 Flash 68.8%.
 - **Seeing.** Reading text on the bomb worked in 88.9% of cases, colours in 77.7%, counting in 46.0%.
-- **Unclear requests.** When a question fitted several objects, models noticed in only 7.3% of cases.
+- **Unclear requests.** When a question about a picture fitted several objects, the five models noticed in only 7.3% of cases on average. With the manual in words they noticed in 46.6%.
 - **Mistakes repeat.** After one strike the most common next event was another strike.
 - **State over time.** They failed most often where a sequence, a count or a map has to be built up over several turns.
 

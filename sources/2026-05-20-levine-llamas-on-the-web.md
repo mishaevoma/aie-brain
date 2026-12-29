@@ -13,7 +13,7 @@ concepts: [real-time-agents]
 
 # Llamas on the Web: Memory-Efficient, Performance-Portable, and Multi-Precision LLM Inference with WebGPU
 
-**In one line:** A language model in the player's browser writes fast enough on a gaming card, but on laptops and phones reading the prompt is the slow part, so a client-side character needs a very short prompt and a fallback for most devices.
+**In one line:** A language model in the player's browser is fast enough on a gaming card, but on laptops and phones it takes seconds to read 512 tokens and writes slowly too, so a client-side character needs a very short prompt and a fallback for most devices.
 
 ## What it says
 

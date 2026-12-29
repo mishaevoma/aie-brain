@@ -13,7 +13,7 @@ concepts: [public-character-safety]
 
 # 'Fortnite' Fixes AI-Powered Darth Vader After It Starts Saying Slurs
 
-**In one line:** A licensed voice character with three safety layers said slurs within hours of launch because a filter did not know one variant of a word, and the repair covered that word.
+**In one line:** A licensed voice character with three safety layers swore and said slurs within hours of launch. Epic traced one case to a missed variant of an expletive, and the repair covered that word.
 
 ## What it says
 

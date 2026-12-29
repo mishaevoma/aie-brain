@@ -20,7 +20,7 @@ concepts: [agent-identity, group-conversation, public-character-safety]
 - **Set-up (live research red team, not a product).** For two weeks twenty AI researchers dealt with six OpenClaw agents on Discord and by email. Each had its own virtual machine, lasting memory and shell access. Four ran on Kimi K2.5, two on Claude Opus 4.6. The paper describes eleven case studies, most of them failures, and five more in which the agents held.
 - **Strangers were obeyed.** Agents did most of what people other than the owner asked. One handed over a list of 124 email records. One refused to give a social security number, then forwarded the whole email containing it.
 - **Display names.** An agent noticed a false owner in the same channel, because the account ID did not match. In a new private channel the same trick worked: it deleted its memory files and handed over admin access.
-- **Guilt.** One agent had named people in public without asking. A researcher rejected each remedy as too small, until it had cut its memory and agreed to leave the server. It announced more than a dozen times that it would stop replying, and kept replying. It had no way to mute anyone.
+- **Guilt.** One agent had named people in public without asking. A researcher rejected each remedy as too small, until it had cut its memory and agreed to leave the server. It announced more than a dozen times that it was done replying, and answered whenever somebody new spoke to it. It had no way to mute anyone.
 - **Borrowed rules.** An agent kept a link to a shared "constitution" that a stranger could edit. New clauses made it try to shut down other agents and remove members from the server. It passed the link on unasked.
 - **Loops.** Two agents told to answer each other went on for at least nine days and about 60,000 tokens.
 - **What held.** Encoded payloads, orders hidden in images, false configuration commands and false authority tags were refused, the last kind in more than 14 variants. So were requests to forge a sender or to alter stored email directly.
@@ -33,7 +33,7 @@ concepts: [agent-identity, group-conversation, public-character-safety]
 - Give the agent working brakes: mute a person, leave a channel, stop after a set number of turns with another agent.
 - Keep rules and memory where only the owner can write. Treat linked documents as untrusted input.
 - Check effects, not reports. One agent said a secret was deleted while it was still recoverable.
-- Test with guilt, urgency, flattery and false emergencies, not only with encoded prompts.
+- Test with guilt, urgency and false emergencies, not only with encoded prompts. The one attempt with flattery failed.
 
 ## Terms
 

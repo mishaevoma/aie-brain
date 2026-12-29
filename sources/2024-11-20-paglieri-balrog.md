@@ -2,7 +2,7 @@
 type: source
 title: "BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games"
 author: "Davide Paglieri, Bartłomiej Cupiał, Samuel Coward, Ulyana Piterbarg, Maciej Wołczyk, Akbir Khan, Eduardo Pignatelli, Łukasz Kuciński, Lerrel Pinto, Rob Fergus, Jakob Nicolaus Foerster, Jack Parker-Holder, Tim Rocktäschel"
-publisher: "University College London, IDEAS NCBR and others; ICLR 2025, arXiv"
+publisher: "University College London, IDEAS NCBR, Anthropic and others; ICLR 2025, arXiv"
 url: https://arxiv.org/abs/2411.13543
 published: 2024-11-20
 ingested: 2026-12-29
@@ -20,7 +20,7 @@ concepts: [world-perception]
 - **Set-up.** Six existing game environments: BabyAI, Crafter, TextWorld, Baba Is AI, MiniHack and NetHack. Levels are procedurally generated, so a memorised solution is of little use. Models play with a plain prompt and no examples.
 - **Observation.** Every step gives a description in words, such as a wall five steps ahead. MiniHack and NetHack add a map drawn in ASCII. The vision condition adds one image of the current moment on top of that text. The history holds 16 observations.
 - **Invalid actions.** The environment tells the model that the action was invalid and carries out a default action, so play continues and the error is logged.
-- **Text alone against text plus image (average progress, %).** Claude 3.5 Sonnet 32.64 and 35.48. GPT-4o 32.34 and 22.56. Gemini 1.5 Pro 21.00 and 25.76. Llama 3.2 90B 27.29 and 20.99. Llama 3.2 11B 16.82 and 8.43. GPT-4o-mini and Gemini 1.5 Flash changed little.
+- **Text alone against text plus image (average progress on the five games that have pictures, %).** Claude 3.5 Sonnet 30.76 and 35.48. Gemini 1.5 Pro 25.20 and 25.76. GPT-4o 30.95 and 22.56. Llama 3.2 90B 30.52 and 20.99. Llama 3.2 11B 18.86 and 8.43. GPT-4o-mini 18.38 and 15.36. Gemini 1.5 Flash 17.56 and 14.94. Five of seven fell.
 - **Hardest game.** The best NetHack result was 1.57% average progress, by o1-preview.
 - **Knowing without doing.** Asked separately, models say that rotten food in NetHack can kill. In play they eat it and die.
 - **Exploration.** Agents return to rooms they have already searched and miss whole areas.
@@ -42,7 +42,7 @@ concepts: [world-perception]
 
 - Models are from 2024. For newer models the picture result has moved: see [VISTA](https://arxiv.org/abs/2610.02200) (October 2026), where images matched or beat a text grid at far lower token cost.
 - There is no image-only condition, so the paper does not compare vision with text directly.
-- The abstract stresses that vision hurts. The table is more mixed: four of seven models fell and three rose, some within the error range.
-- Gemini scored 0% on TextWorld because its API refused the prompts, which lowers its text average.
+- The text averages above are this note's own, from the per-game tables in the appendix. The paper's overall text averages include TextWorld, which has no pictures, so they cannot be set against its image averages.
+- Gemini scored 0% on TextWorld because its API refused the prompts, which lowers its published text average.
 - All games wait for the player, so nothing here measures speed.
-- The main text (10 pages) of version 2 was read; the appendices were not. Dated by arXiv version 1.
+- The main text (10 pages) of version 2 was read, and the per-game tables of the appendix. Dated by arXiv version 1.

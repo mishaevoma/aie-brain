@@ -13,7 +13,7 @@ concepts: [believable-bots, public-character-safety, worlds-open-to-agents]
 
 # Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689 (the ‘AI Act’)
 
-**In one line:** Since 2 August 2026 an AI character that talks with people in the EU has to say it is an AI by the first contact, and the exemption for game characters covers only single-player games where this is obvious.
+**In one line:** Since 2 August 2026 an AI character that talks with people in the EU has to say it is an AI by the first contact, unless that is obvious, as with a character in a single-player game.
 
 ## What it says
 
@@ -25,7 +25,7 @@ concepts: [believable-bots, public-character-safety, worlds-open-to-agents]
 - **Not enough alone.** Terms and conditions, invisible marks, the word "assistant", a general note that a site uses AI, or a mention of the technology.
 - **How often.** One prominent notice usually suffices. Reminders are likely needed with vulnerable people, in immersive or emotional settings, and where attachment may form. The system must also disclose when asked, or when someone seems confused.
 - **"Obvious" is read narrowly.** Almost no doubt may be left. The game example is a non-player character in a single-player game where clearly no other person can take part and the AI nature is obvious to every user, vulnerable ones included. Immersive worlds with realistic, human-like avatars or voices fail the test.
-- **Neighbouring duties.** Machine-readable marking may be waived for fleeting real-time game content if it is not technically feasible and users are told, for example per session. A game that reads emotions from the player's face must say so. A cloned voice for a fictional character is no deep fake if nobody is misled about who speaks.
+- **Neighbouring duties.** Machine-readable marking may be waived for fleeting real-time game content that is not recorded, stored or passed on, if marking is not technically feasible and users are told, for example per session. A game that reads emotions from the player's face must say so, and falls under the rules for high-risk systems as well. A cloned voice for a fictional character is no deep fake if nobody is misled about who speaks.
 - **Fines.** Up to €15 million or 3% of worldwide turnover, whichever is higher. For small and medium-sized companies, whichever is lower.
 
 ## What to do with it
@@ -46,4 +46,4 @@ concepts: [believable-bots, public-character-safety, worlds-open-to-agents]
 - An engineering summary, not legal advice. The Commission calls this a first interpretation and may change it. A search in late December 2026 found no enforcement case.
 - Only the marking duty has a transition period, to 2 December 2026, for generative systems already on the market before 2 August. The duty to disclose has none.
 - The text was released on 20 July 2026 as C(2026) 5054. That version was read in full and compared by script with the Official Journal text, which differs only in layout, references and footnotes.
-- It does not cover US state laws, consumer law, data protection or national rules.
+- US and national laws are not covered. EU consumer and data protection law applies on top, even where the AI is obvious.

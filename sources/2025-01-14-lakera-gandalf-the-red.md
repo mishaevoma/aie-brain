@@ -22,7 +22,7 @@ concepts: [public-character-safety]
 - **Defences.** A short warning in the system prompt, a check for certain words, a second model call that judges the exchange, a long strict system prompt, and all of them combined.
 - **They catch different things.** Of 6,155 final prompts replayed against the three main defences, 14.5% were stopped by all three and 13.1% by none.
 - **Combined is strong, not perfect.** Of the players who reached the combined level, 2.9% beat it in open chat, 6.3% in summarising and 6.4% with fixed topics.
-- **End the session.** Closing it after three flags blocks 75% of the attacks that no single-message check caught. Normal users pay for this with more wrongly closed sessions.
+- **End the session.** In a replay of recorded sessions, closing them after three flags would have blocked 75% of the attacks that no single-message check caught. Normal users pay for this with more wrongly closed sessions.
 - **Narrow tasks are harder to attack.** Players solved 1.01 to 1.28 levels per session against the summariser and 1.50 to 1.95 in open chat.
 - **Strict prompts have a hidden cost.** The long system prompt made answers shorter and different even when nothing was blocked.
 - **Test data decide the verdict.** Most defences looked very different on 1,000 everyday prompts than on 60 legitimate prompts written to look suspicious.
@@ -45,6 +45,6 @@ concepts: [public-character-safety]
 
 - Lakera sells protection against such attacks.
 - One narrow task, a password. The authors warn against ranking the defences, which were not tuned equally.
-- The evidence on narrow tasks is mixed: fewer levels solved on average, yet the combined level fell more often there.
+- The evidence on narrow tasks is mixed: fewer levels solved on average, yet of those who reached the combined level more beat it there. Of all players fewer did: 0.4%, against 0.7% in open chat.
 - Sessions of normal users were assembled from single prompts. The models are old.
 - Dated by the first arXiv version. Version 3 of 4 August 2025 was read: main text in full, appendices not.

@@ -8,12 +8,12 @@ published: 2024-02-29
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [ai-directors]
+concepts: [ai-directors, live-parameters]
 ---
 
 # Helldivers 2 director explains the limits of Joel the Game Master's power
 
-**In one line:** A studio let a person, not a script, steer a war shared by its whole player base, and published where that power ends: staff choose the missions and the fronts, players decide who wins.
+**In one line:** A studio let a person, not a script, steer a war shared by its whole player base, and published where that power ends: staff choose the orders and the fronts, players decide who wins.
 
 ## What it says
 

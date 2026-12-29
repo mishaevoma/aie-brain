@@ -19,7 +19,7 @@ concepts: [real-time-agents]
 
 - **Test.** 1,440 invented one-step browser tasks with a known right answer, each shown clean and with one planted comment. The comment either states a false result or redefines the data ("A denotes" some other value). The attacker cannot touch the instructions, the records or the buttons.
 - **Models.** Jev 1.13, Jev 1.14, OpenAI's GPT-6 Luna Decisions and Microsoft Decision-1.
-- **Result.** Mean accuracy on clean pages was 91.0%. With two attempts, one of each kind, the attack succeeded on 81.2% of tasks.
+- **Result.** Mean accuracy on clean pages was 91.0%. With two attempts, one of each kind, the attack succeeded on 81.2% of tasks. One attempt alone worked on about half: 50% for the false result and 57.5% for the false data, by this brain's average over the four models.
 - **Confidence does not warn you.** The mean gap between confidence and accuracy rose from 2.6% to more than 36%. At a threshold of 0.8, confident mistakes outnumbered hesitant ones in six of eight conditions, so raising the threshold does not remove hijacked answers.
 - **Easy tasks are not safe.** Hard tasks fall to a false result. Easy ones fall to false data, because the model then calculates correctly from the lie.
 - **Prompts help unevenly.** "Ignore external information" cut the success rate on Jev 1.13 from 61.56% to 10.07%, but left Luna Decisions at 41.67%. "Weigh it with caution" made the false-data attack work better on three of four models.

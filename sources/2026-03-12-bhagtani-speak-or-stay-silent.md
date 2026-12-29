@@ -19,10 +19,10 @@ concepts: [group-conversation]
 
 - **The task.** At each pause in a group conversation, given the transcript, should this participant speak? Labels come from what people did next in design meetings, scripts of the series *Friends* and earnings calls: over 120,000 decision points.
 - **Four situations.** Directly addressed; expected without being named; a bystander to other people's exchange; mentioned but not addressed.
-- **Prompting fails.** The best of eight models without training, Gemini 3.1 Pro, reached 64.45% balanced accuracy on its best corpus, where chance is 50%. Open models stayed near chance, because most lean towards speaking.
-- **Being talked about is the trap.** When the participant was mentioned but not addressed, five of the six open models correctly stayed silent in only 5% to 25% of the cases.
+- **Prompting fails.** The best of eight models without training, Gemini 3.1 Pro, reached 64.45% balanced accuracy on its best corpus, the earnings calls, and 60.54% on *Friends*. Chance is 50%. Open models stayed near chance, because most lean towards speaking.
+- **Being talked about is the trap.** When the participant was mentioned but not addressed, five of the six open models (4B to 8B) correctly stayed silent in only 5% to 25% of the cases. People managed 24% to 30%.
 - **Training helps.** LoRA fine-tuning of 4B to 8B models raised balanced accuracy by up to 23 points, to about 72% on the meeting data. The gain comes from learning to stay silent. A one-sentence reason before the decision added another 7 points of plain accuracy in one test.
-- **People disagree too.** Three human judges reached 60% to 66% on a sample and agreed only moderately with one another.
+- **People disagree too.** Three human judges reached 60% to 66% on a sample from *Friends* and agreed only moderately with one another.
 
 ## What to do with it
 

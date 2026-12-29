@@ -12,9 +12,9 @@ status: evolving
 
 ## Why it matters
 
-Skill at winning and quality as company are different things. In a test by Electronic Arts researchers the bots with the best aim won the fewest games. A team led by Gemma 3 did not win significantly more or less than a hand-written one, yet nine of 15 players found it the most human. [Planner and skills, Jun 2026](../sources/2026-06-18-hosch-llm-planner-rl-skills.md)
+Shooting well, winning and seeming human are different things. In a test by Electronic Arts researchers the team with the best ratio of kills to deaths won the fewest games. A team led by Gemma 3 27B did about as well as a hand-written one against bots, and better against people (25.6% of rounds against 13.3%). Nine of 15 players found it the most human of three, though it scored only 2.8 of 5 for that. [LLM planner over skills, Jun 2026](../sources/2026-06-18-hosch-llm-planner-rl-skills.md)
 
-Unfair matches drive people away. When Activision loosened skill matching in Call of Duty for a month, 90% of players came back less often. [Skill in matchmaking, Jul 2024](../sources/2024-07-25-activision-role-of-skill-in-matchmaking.md)
+Unfair matches drive people away. When Activision loosened skill matching in Call of Duty for half of its players in North America, fewer of them came back in nine of ten skill groups. Only the most skilled group gained. [Skill in matchmaking, Jul 2024](../sources/2024-07-25-activision-role-of-skill-in-matchmaking.md)
 
 ## What to do
 
@@ -25,11 +25,11 @@ Unfair matches drive people away. When Activision loosened skill matching in Cal
 
 **Give it human limits**
 
-- Put the limits into the senses and the hands: a field of view, imprecise hearing, a reaction time, a delay before firing, a view that turns like a spring. Keep them as data, and skill levels and personalities come out of the same few numbers. [Counter-Strike bot, Mar 2004](../sources/2004-03-22-booth-counter-strike-bot.md)
+- Put the limits into the senses and the hands: a field of view, imprecise hearing, a reaction time, a delay before firing, a view that turns like a spring. Keep reaction time, aim and firing delay as data and build the skill levels from them. Give personalities traits of their own, such as aggression. [Counter-Strike bot, Mar 2004](../sources/2004-03-22-booth-counter-strike-bot.md)
 - Build one strong bot and derive the weaker ones by later decisions and missed actions. [Shūkai, Jun 2024](../sources/2024-06-03-zhang-shukai-fighting-game-agents.md)
-- Work on movement first. Judges picked the person over a walking bot with an accuracy of 0.83. After smoother turns and fewer wall hits it was 0.50, which is chance. [Navigates like me, Mar 2023](../sources/2023-03-02-milani-navigates-like-me.md)
-- Break the patterns that give a bot away: knowing the goal from the first second, fleeing at a fixed health, standing still, one tactic every round. [Planner and skills, Jun 2026](../sources/2026-06-18-hosch-llm-planner-rl-skills.md)
-- Look at what you already record. Street Fighter 6 cuts online matches into short clips of input and replays the one that fits the situation best, slips included. Over 50,000 combinations of character, controls and rank are refreshed about once a week. [V-Rival, Aug 2025](../sources/2025-08-05-capcom-sf6-v-rival.md)
+- Work on movement first (this brain's reading). In one study, on short clips of walking with no fight, judges told the person from the bot with an accuracy of 0.83. After smoother turns and fewer wall hits it was 0.50, which is chance. [Navigates like me, Mar 2023](../sources/2023-03-02-milani-navigates-like-me.md)
+- Break the patterns that give a bot away. In one test with 15 players they were knowing the goal from the first second, fleeing at a fixed health, standing still and using one tactic every round. [LLM planner over skills, Jun 2026](../sources/2026-06-18-hosch-llm-planner-rl-skills.md)
+- Look at what you already record. Street Fighter 6 cuts online matches into short clips of input and replays the one that fits the situation best, slips included. Over 50,000 combinations of character, opposing character, controls and rank are refreshed about once a week. Players can also fight a *ghost*, a bot that copies one person: themselves or somebody known. [V-Rival, Aug 2025](../sources/2025-08-05-capcom-sf6-v-rival.md)
 
 **Make a companion that people trust**
 
@@ -43,7 +43,7 @@ Both companions belong to games with one player. This brain's reading is that th
 
 **Match fairly and say so**
 
-- Match by skill for everyone. Shielding only the weakest quarter still made more people quit. [Skill in matchmaking, Jul 2024](../sources/2024-07-25-activision-role-of-skill-in-matchmaking.md)
+- Match by skill for everyone, after connection and waiting time. Protecting the weakest quarter while loosening the rest still made more people quit. [Skill in matchmaking, Jul 2024](../sources/2024-07-25-activision-role-of-skill-in-matchmaking.md)
 - Use *bot fill* where the bots can keep up. Respawn found a few bots good for low-skill lobbies at quiet hours and harmful above. It keeps them out of ranked play and out of the player's own squad. [Apex tests, Jun 2026](../sources/2026-06-08-respawn-apex-matchmaking-tests.md)
 - Give bots an account type of their own, and decide what they may enter. [Lichess, May 2018](../sources/2018-05-08-lichess-welcome-bots.md)
 - Treat "player" and "fair match" on your product page as claims about who is on the other side. In a United States case about cash tournaments, unannounced bots had filled seats, and some were scored to fix the result. [Papaya ruling, Oct 2025](../sources/2025-10-27-sdny-skillz-v-papaya-bots.md)
@@ -52,10 +52,10 @@ Both companions belong to games with one player. This brain's reading is that th
 
 **Must people be told?**
 
-- **It works without.** Shūkai's agent played over 500 million matches in Naruto Mobile, return visits rose by 4% on average, and its makers tried to keep players from noticing. [Shūkai, Jun 2024](../sources/2024-06-03-zhang-shukai-fighting-game-agents.md)
-- **Hiding has a price.** In the cash-game case, customers had been told over 200 times that there were no bots. After a jury verdict the judge ordered the company to pay $719 million. It has appealed. [Papaya ruling, Oct 2025](../sources/2025-10-27-sdny-skillz-v-papaya-bots.md)
-- **Telling costs little in solo play.** Players who knew that a game adapts to them were more immersed. They had reservations about the same help among rivals. [Told or not told, Dec 2018](../sources/2018-12-05-denisova-deceptive-expectations-adaptation.md)
-- **The law may ask for it.** In the EU an AI system that answers people by text, voice or action must be recognisable as one by first contact. For games the exemption covers only single-player ones where it is obvious. The text does not name opponents in a match, so take advice on silent bots. [EU guidelines, Nov 2026](../sources/2026-11-12-commission-article-50-guidelines.md)
+- **It may work without.** Tencent's agent Shūkai played over 500 million matches in Naruto Mobile, and in the studio's own test return visits rose by 4% on average. Its makers tried to keep players from noticing. The paper does not say what players were told. [Shūkai, Jun 2024](../sources/2024-06-03-zhang-shukai-fighting-game-agents.md)
+- **Hiding has a price.** In the cash-game case, customers had been told over 200 times that there were no bots. In April 2026 a jury found for the competitor, and in July the judge ordered the company to pay it $719 million. It has appealed. The later reports are listed in the note. [Papaya ruling, Oct 2025](../sources/2025-10-27-sdny-skillz-v-papaya-bots.md)
+- **Telling cost nothing in two short lab games.** Players who were told that the difficulty adapts to them were more immersed, whether or not it was true. Bots were not tested, and players had reservations about adaptation in multiplayer games. [Told or not told, Dec 2018](../sources/2018-12-05-denisova-deceptive-expectations-adaptation.md)
+- **The law may ask for it.** In the EU an AI system that answers people by text, voice or action must tell them so by first contact, unless that is obvious. The Commission's example of obvious, which does not bind, is a character in a single-player game. Rule-based quick replies are not covered, so hand-written bots may fall outside. The text does not name opponents in a match, so take advice on silent bots. [EU guidelines, Nov 2026](../sources/2026-11-12-commission-article-50-guidelines.md)
 
 **May a companion cheat its way back to the player?** Ellie is never teleported to keep up. [Ellie, Apr 2015](../sources/2015-04-17-dyckhoff-ellie-buddy-ai.md) Elizabeth is, out of sight. [Elizabeth, Mar 2014](../sources/2014-03-20-gamesbeat-elizabeth-companion.md)
 

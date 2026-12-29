@@ -8,7 +8,7 @@ published: 2026-05-01
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [live-parameters]
+concepts: [live-parameters, live-world-scripting]
 ---
 
 # Code Orange: Fail Small

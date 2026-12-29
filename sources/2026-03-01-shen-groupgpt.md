@@ -24,6 +24,7 @@ concepts: [group-conversation]
 - **Why to speak** is the easy half. There GPT-4o reached 87.16% against 88.59% for people.
 - **Bigger was not better.** The tuned 8B version of the same model fell to 53.80%.
 - **Cost.** For a chat with 1,500 messages a day the authors project 0.66 billion input tokens a year, against about 2 billion when the large model reads everything.
+- **Reply time.** The full design took 4.36 s from a message to the answer, the large model alone 1.42 s.
 - **What people noticed.** Without the judge, 30 participants rated its timing 3.11 of 5, and 4.38 with it. Rewriting personal details lowered the average rating slightly, 4.57 against 4.64.
 
 ## What to do with it
@@ -41,6 +42,6 @@ concepts: [group-conversation]
 
 - The labels favour speaking up on purpose, so that chances are not missed. A large model that holds back is therefore marked wrong. A [study from the same month](https://arxiv.org/abs/2603.11409) with other labels finds that prompted models talk too much.
 - The text says that no large model exceeded 67% on timing. The table shows 73.66% for one of them.
-- Text chat only. No reply time is reported, and several agents in one chat were not tried.
+- Text chat only. Several agents in one chat were not tried.
 - Reply quality (4.72 of 5) was scored by GPT-4.
 - Dated by arXiv version 1; version 3 (9 April 2026) was read.

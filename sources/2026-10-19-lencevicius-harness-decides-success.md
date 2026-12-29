@@ -43,6 +43,6 @@ concepts: [context-engineering, harness, long-running-agents, memory]
 
 - One counted run per set-up and game, four games chosen because the gap was known to be large. One repeated set-up scored 58.17 and 18.11. The author calls the shares not very firm.
 - The replay result hinges on which of two runs counts.
-- The probe is artificial. Losing the fact is built in; the finding is the contrast with the recoverable case.
+- The probe is artificial. It is built so that the fact gets lost. What it shows is the gap to the version in which the fact could be looked up again.
 - The games wait for the player.
 - One author. Everything was read except the reference list. Dated by arXiv version 1.

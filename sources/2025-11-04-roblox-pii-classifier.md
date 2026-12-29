@@ -21,7 +21,7 @@ A company's report on a filter it has run since late 2024 [shipped, own figures]
 
 - **The task.** Find chat in which someone asks for or gives personal contact details, so that nobody is lured to another platform.
 - **Why name detectors fail.** Players spell around them, swap letters or hint at an app without naming it. The signal is the intent of the conversation, not a phone number in one line.
-- **Result.** F1 of 94.34% on more than 47,000 English samples from Roblox chat. Llama Guard 3 8B reached 27.73%, Llama Guard 4 12B 26.55%, NemoGuard 8B 26.29%, a detector for names and numbers 13.88%. Recall was 98% at 1% false positives.
+- **Result.** F1 of 94.34% on more than 47,000 English samples from Roblox chat, at the best threshold for that test set. Llama Guard 3 8B reached 27.73%, Llama Guard 4 12B 26.55%, NemoGuard 8B 26.29%, a detector for names and numbers 13.88%. Recall was 98% at 1% false positives.
 - **It does not travel either.** On a public data set the same model scored 45.48%, still best of the group.
 - **Training data.** Hand-labelled chat first. Then two ways to choose more: lines the model was unsure about, and lines sent right after a blocked one, where people look for a way round.
 - **Made-up data** filled rare cases, such as less common apps.

@@ -8,7 +8,7 @@ published: 2026-11-08
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [persistent-characters]
+concepts: [group-conversation, persistent-characters]
 ---
 
 # GARP: Real-Time Generative Agents on Local Hardware in a Game Engine
@@ -45,4 +45,4 @@ concepts: [persistent-characters]
 
 - No human raters, no test of each part alone, no comparison of model sizes. The authors sell this technology.
 - The largest scene has about 20 characters, and its frame rate was not measured. No player takes part in the reported tests.
-- The cost table compares different set-ups and is an estimate: about $0.04 per character and simulated hour with a small cloud model.
+- The cost table compares different set-ups and is an estimate: about $0.04 per character and simulated hour with GPT-4.1 nano in the cloud. At the default speed, 300 times real time, a simulated hour lasts 12 real seconds. A real hour would then cost about $12 (this note's arithmetic).

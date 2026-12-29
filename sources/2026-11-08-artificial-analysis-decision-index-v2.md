@@ -41,6 +41,6 @@ concepts: [real-time-agents]
 ## Caveats
 
 - Tasks are documents, tool choice and knowledge, not games.
-- The ranking moves fast. The live page for version 2.1, read on 29 December 2026, put six decision models above Haiku at maximum effort (76.5), led by Drex Max v2.5 with 80.7 at 134 ms. Celeris stood at 61 ms.
+- The ranking moves fast. The live page for version 2.1, read on 29 December 2026, put six decision models above Haiku at maximum effort (76.5), led by Drex Max v2.5 with 80.7 at 134 ms. The decision models on it took from 61 ms (Celeris-1.1) to 360 ms (Drex Max v1.2) per task.
 - Maximum effort is the slowest setting. At low effort the same page gives 3.0 s for Haiku and 4.4 s for Luna.
 - 45% of the index is private data, and the article does not say where calls were made from.
