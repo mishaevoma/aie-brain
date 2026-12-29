@@ -17,7 +17,7 @@ concepts: [worlds-open-to-agents]
 
 ## What it says
 
-- [implemented, not load-tested] One radius, 32 m, decides what any client of this online role-playing world hears about. The agent client's own 27 m perception filter was removed, so the model sees what the connection receives.
+- [implemented, not load-tested] One radius, 32 m, decides which nearby changes any client of this online role-playing world receives. The agent client's own 27 m perception filter was removed, so the model sees what the connection receives.
 - A thing that comes into range is sent whole (Enter), then as changes (Update), then as Leave when out of range or Delete when gone from the world.
 - Messages fall into classes: lasting nearby state, one-off nearby effects, changeable terrain, static layout, personal results, and global services. A command's result goes to its sender, its visible effect to subscribers. An unclassified message is never broadcast by default.
 - The position and shape of the thing choose the recipients, not the position of whoever acted. A move is delivered if its start or its target is in range.
@@ -32,7 +32,7 @@ concepts: [worlds-open-to-agents]
 - Compute on the server what an agent may perceive, and send that as state plus changes.
 - Send current state on entry and after a reconnect. Do not make an agent rebuild the world from old events.
 - Keep command results apart from nearby events.
-- Add a sequence per connection and a revision per subject before the first resync bug.
+- Add a sequence per connection and a revision per subject from the start.
 - Count recipients before widening a radius.
 
 ## Terms
@@ -43,7 +43,7 @@ concepts: [worlds-open-to-agents]
 
 ## Caveats
 
-- Korean document; this note rests on our own translation.
+- Korean document, read in our own translation.
 - Production load was not measured; test counts show correctness, not capacity.
 - The date is that of the first implementation; the text read includes later changes, among them protocol 83.
 - 32 m suits this game's camera and density.

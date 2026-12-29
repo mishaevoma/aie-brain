@@ -267,3 +267,17 @@ Third batch: hand-built and trained game bots.
 - New pages: classical game AI, bot movement and sensing, learned game agents.
 - Recorded side by side: fixed order against scores, whether a planner is worth it, adding up steering forces or scoring directions, self-play against people, training in the real game or a fast copy, and whether players are told that an opponent is a bot.
 - Conference talks were read as chapters, slides or developer posts. No recording could be watched, so talks that exist only as video are not cited.
+
+## [2026-12-29] ingest | Directors and game masters (16 sources)
+
+- glossary.md
+- index.md
+- concepts/ai-directors.md
+- concepts/classical-game-ai.md
+- sources/ (26 files)
+
+Fourth batch: who arranges a live session.
+
+- New page: directors and game masters. Ten source notes from earlier batches were tightened or corrected after their researchers re-checked them, and two lines on the classical game AI page now say how often shipped games choose and that a win-rate gap was not significant.
+- Recorded side by side: hiding or announcing help, changing pace or strength, and the missing comparison between a model and a rule-based director.
+- One talk was read only from its session page and a university record and is marked summary-only.

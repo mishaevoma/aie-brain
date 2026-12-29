@@ -1,6 +1,6 @@
 ---
 type: source
-title: "Protocol (StarCraft II Client API, s2client-proto)"
+title: "Protocol [StarCraft II client API]"
 author: "Blizzard Entertainment"
 publisher: "s2client-proto repository, GitHub"
 url: https://github.com/Blizzard/s2client-proto/blob/master/docs/protocol.md
@@ -11,7 +11,7 @@ read: full
 concepts: [tool-design, worlds-open-to-agents]
 ---
 
-# Protocol (StarCraft II Client API, s2client-proto)
+# Protocol [StarCraft II client API]
 
 **In one line:** One game state with three interchangeable ways to see it and act on it, and a choice between a clock that waits for the players and one that does not.
 

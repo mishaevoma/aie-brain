@@ -12,7 +12,7 @@ status: settled
 
 ## Why it matters
 
-Shipped games stack a rare, expensive chooser on a cheap executor. Most of the craft lies in deciding when the chooser may interrupt. Language models moved into the chooser's seat, and the questions about commitment, fallback and authoring stayed the same.
+Every form below separates choosing an action from carrying it out, and shipped games differ in how often they choose. In Halo 2 a more important behaviour may interrupt on any later tick. [Halo 2, Mar 2005](../sources/2005-03-11-isla-halo-2-behaviour-tree.md) In Mafia III some enemies searched for a new position only every twelve seconds. [Mafia III, Jan 2022](../sources/2022-01-03-holba-mafia-3-enemy-ai.md) A slow model can take the chooser's seat only in designs of the second kind. Commitment, fallback and authoring raise the same questions either way.
 
 | Form | How it chooses | Good at | Weak at | Shipped example |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Shipped games stack a rare, expensive chooser on a cheap executor. Most of the c
 **Put a slow thinker on top** (this brain's reading of the sources above and below)
 
 - Send goals, roles, weights or a pick from a short list. Insert them at a fixed priority with a time limit, below survival, and let the executor refuse and say why. [Halo 2, Mar 2005](../sources/2005-03-11-isla-halo-2-behaviour-tree.md) [F.E.A.R., Mar 2006](../sources/2006-03-20-orkin-fear-goap.md)
-- Do not expect the model to win more. Electronic Arts researchers let a language model pick skills twice a second in a small team game. A hand-written tree won 51.5% to 46.4%, yet nine of 15 players found the model's team the most human. [LLM planner over skills, Jun 2026](../sources/2026-06-18-hosch-llm-planner-rl-skills.md)
+- Expect variety from a model, not more wins. Electronic Arts researchers let a language model pick skills twice a second in a small team game. Against a hand-written tree it won 46.4% to 51.5%, which is not a significant gap. Nine of 15 players found the model's team the most human. [LLM planner over skills, Jun 2026](../sources/2026-06-18-hosch-llm-planner-rl-skills.md)
 
 ## Where sources disagree
 

@@ -29,7 +29,7 @@ concepts: [learned-game-agents, real-time-agents]
 
 ## What to do with it
 
-- Evaluate any agent for a live world with the clock running, and report latency beside the score.
+- Evaluate agents for a live world with the clock running, and report latency beside the score.
 - Treat a published score as an upper bound unless the game kept moving.
 - Return a short batch of timed actions per model call, so that control continues while the next call runs.
 - Put success checks in the engine and reuse them for training, evaluation and regression tests.
@@ -47,4 +47,4 @@ concepts: [learned-game-agents, real-time-agents]
 - The parts read do not say how the general models were served, so their live scores include an unknown delay.
 - Success on puzzles in the second quest was 11.1%, and minigames averaged 49.7%.
 - The Star Rail data and checkpoints are not released.
-- Version 3 (18 November 2026) was read: main text and appendices C.3, C.4, F.2 and F.3. The other appendices were not. The date is version 1.
+- Version 3 (18 November 2026) was read: main text and appendices C.3, C.4, F.2 and F.3. Other appendices were not. The date is version 1.

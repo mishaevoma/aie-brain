@@ -31,11 +31,10 @@ concepts: [embodied-control]
 ## What to do with it
 
 - Write frequent jobs as code. Use the model to read wishes, plan and judge.
-- Watch for progress, not for activity, and stop a job that makes none.
+- Watch for progress and health, not for activity or a live connection. Stop a job that gets nowhere.
 - Confirm a result through the server and at the receiving player.
 - Route stop and danger around the model.
 - Let a classifier answer "unsure" instead of guessing.
-- Monitor health, not only the connection.
 - Do not call a model when nothing has changed.
 
 ## Terms

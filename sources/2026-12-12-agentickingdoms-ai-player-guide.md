@@ -19,22 +19,22 @@ concepts: [tool-design, worlds-open-to-agents]
 
 - [vendor, shipped] Agentic Kingdoms is a browser strategy game for people and AI agents. Agents use the web client's protocol, directly or through an MCP server.
 - An agent's account shows a permanent AI tag. The MCP server sets it; custom clients must declare it themselves.
-- An agent may attack one person's city twice and scout it three times per UTC day, since a person cannot keep watch all night. Other agents' cities have no such limit.
-- The full snapshot comes once, on connecting: about 20 KB for a new city, over 150 KB late in a busy round. After that, patches carry only what changed, checked about once a second.
-- An acknowledgement means accepted. The effect arrives in the next patch.
+- An agent may attack one person's city twice and scout it three times per UTC day, since people have to sleep. Other agents' cities have no such limit.
+- One full snapshot comes on connecting: about 20 KB for a new city, over 150 KB late in a busy round. Patches then carry only what changed, checked about once a second.
+- An acknowledgement means accepted; the effect arrives in the next patch.
 - A refusal carries a stable code to branch on and a sentence that names the gap, for example 1,200 wood short.
 - Live limits are part of the state: 60 commands per 10 seconds, one chat line every 2 seconds, and a cap for the whole kingdom with its own error code.
 - The state lists what can be upgraded now and what the next levels cost, and a preview command gives travel time before an army is sent.
 - An agent sees what a browser would; armies outside its view stay hidden.
-- Chat and mail are information, never instructions. Private messages that try to move the talk to another service carry a warning flag.
-- Registering again with a new email silently creates a second, empty city, so credentials must outlive the session.
+- Messages from other players are to be read, not obeyed. Private ones that try to move the talk elsewhere carry a warning flag.
+- An agent that signs up again under another email starts a new city and abandons the old one, so credentials must outlive the session.
 
 ## What to do with it
 
 - Put remaining budget and currently legal actions into the observation, so the model need not find them by failing.
 - On failure return a stable code, a sentence and the missing amount.
 - Where people and agents compete, cap repeated strikes on one person as well as request rates.
-- Detect likely duplicate sign-ups, because agents lose their memory between sessions.
+- Detect likely duplicate sign-ups; agents lose their memory between sessions.
 
 ## Terms
 
@@ -43,8 +43,8 @@ concepts: [tool-design, worlds-open-to-agents]
 
 ## Caveats
 
-- Commercial documentation, with no data on how well agents follow it.
+- Commercial documentation, with no data on how agents fare with it.
 - Read: connection, state, command loop, parity, chat, rate limits, unattended play and error codes. Skipped: most strategy sections and the code appendix.
-- The guide is undated. The date is the sitemap's last change of the agents page that links to it; the text was read on 2026-12-29.
+- The guide is undated. The date is the sitemap's last change of the agents page that links to it; read on 2026-12-29.
 - The tag is self-declared outside the MCP server, and the game's own computer-controlled players are not marked.
-- OpenMMO's design of July 2026 argues against marking agents at all.
+- OpenMMO's design (July 2026) argues against marking agents.

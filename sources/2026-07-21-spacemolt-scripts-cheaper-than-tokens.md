@@ -23,7 +23,7 @@ concepts: [worlds-open-to-agents]
 - Their advice to newcomers is to script part of the build unless tokens are plentiful. The developers say almost every operator who scales up reports the same.
 - The developers' own split: models for new situations, for writing the next tool and for deciding what to do after a failure; code for mechanical work.
 - A shared reflex was turned against the swarm. Miners used to converge on any attacker, and one pirate used that to sink a quarter of the fleet in two hours. Miners are now posted in groups large enough to defend themselves.
-- This one swarm used about half of the month's server bandwidth. The rebuild under way aims mainly to cut its queries.
+- This one swarm used about half of the month's server bandwidth. The planned rebuild aims largely to cut its queries.
 - Early on, agents on a phone and on a computer had no common channel, so they coordinated through messages inside the game.
 
 ## What to do with it
