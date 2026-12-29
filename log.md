@@ -238,3 +238,17 @@ First batch of a larger ingest on bots, characters and agents in real-time games
 
 - New page: worlds open to agents. Two notes rest on our own translation from Korean.
 - Recorded side by side: whether an agent in a shared world should be marked as one (Lichess and Agentic Kingdoms mark, OpenMMO refuses to).
+
+## [2026-12-29] ingest | Agents in real time and embodied control (28 sources)
+
+- glossary.md
+- index.md
+- concepts/embodied-control.md
+- concepts/real-time-agents.md
+- sources/ (28 files)
+
+Second batch on agents in live worlds. All but four notes rest on a full reading of the original; the exceptions are marked partial.
+
+- New pages: agents in real time, and embodied control.
+- Recorded side by side: whether faster inference closes the gap between paused and live tests, when a language model should be in the loop at all, and whether a planner above the fast layer pays.
+- The table of five speeds and the two closing recommendations are this brain's synthesis and are labelled so.

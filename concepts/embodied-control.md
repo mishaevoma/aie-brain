@@ -1,0 +1,59 @@
+---
+type: concept
+title: "Embodied control"
+updated: 2026-12-29
+reviewed: 2026-12-29
+status: evolving
+---
+
+# Embodied control
+
+**Definition:** A language model decides what a body in a running world should do, and ordinary code decides how, on every tick. The contract between them is the design: what the model may set, how long it holds, and what may overrule it.
+
+## Why it matters
+
+Either half alone does badly. In StarCraft II, ten games each, a fast model alone won none, a slow model choosing every action won none, and a slow plan given as advice won two. The same plan enforced by code won nine. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
+
+A model at every step is also expensive. In one hobby project fetching ten wood took 28,000 tokens with the model steering each step, and none once finished code did it. [Blockmate, Dec 2026](../sources/2026-12-29-kaiffeetasse-blockmate-lessons.md)
+
+## What to do
+
+**Draw the line between model and code**
+
+- Build the code layer so that it can play alone, then let the model steer it. A late or missing answer should cost quality, never control. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
+- Give the model two handles: a one-off action that ends by itself, and a standing mode that opens or closes whole branches. Keep survival reflexes above both. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
+- Treat the *plan as a commitment*: turn it into limits that code enforces (allowed options, budgets, thresholds), not into advice for the fast layer. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
+- Keep "stop" and danger away from the model. A network call takes as long as a hit. [Blockmate, Dec 2026](../sources/2026-12-29-kaiffeetasse-blockmate-lessons.md)
+
+**Keep the two halves in step**
+
+- Give each plan a version, an expiry and a list of events that cancel it. Leave the last valid plan in force while the next one is written. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
+- Declare what may interrupt a state. Unreal's StateTree chooses again only when a transition fires, so staying with a decision is the default. [StateTree, Dec 2026](../sources/2026-12-18-epic-statetree-overview.md)
+- Hand over the newest value, not a queue, and let the fast layer read the world itself. A humanoid robot study found that splitting slow and fast control gained nothing until both held: fresh input for the controller, and practice with late input from above. [DASH, Nov 2026](../sources/2026-11-09-xpeng-dash-decoupled-fast-slow-control.md)
+- List the requests for which the fast part has to wait, such as an explicit plan or a tool result. Everything else proceeds on what is known. [Talker-Reasoner, Oct 2024](../sources/2024-10-10-deepmind-talker-reasoner.md)
+- Run model calls outside the world loop. Let the answer come back as the same kind of input a person sends, and check it on arrival. [AI Town, Oct 2023](../sources/2023-10-26-jayakar-ai-town-architecture.md)
+- Let one component decide and let speech report that decision. [Project Sid, Oct 2024](../sources/2024-10-31-altera-project-sid.md) The commonest complaint about a shipped teammate was that it said "okay" and did nothing. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
+- Watch for progress in code. If inventory, position and goal stay the same three times, stop and report. [Blockmate, Dec 2026](../sources/2026-12-29-kaiffeetasse-blockmate-lessons.md)
+
+**Let the model write behaviour, not only choose it**
+
+- Prefer behaviour written ahead of time. A model writes a behaviour tree in a small language, a parser checks it, trial matches rank the candidates, and nothing in the match waits for a model. [PORTAL, Mar 2025](../sources/2025-03-17-tencent-portal-behavior-trees.md)
+- When a model writes the control program itself (*code as policy*), spend the effort on the functions it may call. On robot arms no model matched human programs (88.5%) in a single attempt. One went from 24% to 68% with text feedback, a library of helpers and several drafts merged into one. [CaP-X, Mar 2026](../sources/2026-03-23-fu-cap-x-coding-agents.md)
+- Send errors and changes back as text. In the same study raw camera images lowered success, and a written description of what had changed raised it. [CaP-X, Mar 2026](../sources/2026-03-23-fu-cap-x-coding-agents.md)
+- Save a program as a skill only after a separate check of its outcome. Without that check one Minecraft agent found 73% fewer items. [Voyager, May 2023](../sources/2023-05-25-wang-voyager.md) What happens to such a library as it grows is on [skills](skills.md).
+
+## Where sources disagree
+
+**When should a model be in the loop at all?**
+
+- **Between matches.** Live calls are too slow, so the model is the author of behaviour and not the player. [PORTAL, Mar 2025](../sources/2025-03-17-tencent-portal-behavior-trees.md)
+- **On events.** A small model on the player's machine is woken by events and sets intent. Players rated the talk above the play. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
+- **All the time, at two speeds.** This won most games, yet seven plans saved from earlier games and enforced in the same way won all ten. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
+
+**Does a planner above the fast layer pay?** It did in StarCraft II, where plans stay valid for a minute. In a shooter that stepped every 40 ms it did not: Gemini 3.1 Pro scored 0.03 with a planning wrapper and 0.04 without. [ROAR, Oct 2026](../sources/2026-10-16-wang-roar.md)
+
+This brain's reading, which is a synthesis: start with behaviour that code or a model wrote in advance. Add live choice among approved options next. Add live planning last, and only where a plan outlives the time it takes to write.
+
+## Related
+
+[Agents in real time](real-time-agents.md) · [Skills](skills.md) · [Agents and workflows](agents-and-workflows.md) · [Tool design](tool-design.md) · [Harness](harness.md)
