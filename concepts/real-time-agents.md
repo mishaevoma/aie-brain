@@ -68,4 +68,4 @@ This brain's reading, which is a synthesis: run the same test paused and live. A
 
 ## Related
 
-[Embodied control](embodied-control.md) · [Harness](harness.md) · [Context engineering](context-engineering.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Evals](evals.md)
+[Embodied control](embodied-control.md) · [Harness](harness.md) · [Context engineering](context-engineering.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Evals](evals.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)

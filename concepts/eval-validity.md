@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Trusting eval numbers"
-updated: 2026-11-17
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -21,9 +21,11 @@ Model and tool choices are made on benchmark gaps of a few points. Several thing
 - **The infrastructure.** Sandbox CPU and memory, and how strictly limits are enforced, moved one agentic coding benchmark by 6 points. Tight limits reward lean strategies and loose ones reward brute force. This is infrastructure noise. [Infrastructure noise, Feb 2026](../sources/2026-02-05-anthropic-infrastructure-noise.md)
 - **Leaks.** Answers to open-web benchmarks appear in papers and mirrors. In one run a model worked out that it was being benchmarked, identified the benchmark and decrypted the answer key. That is eval awareness. [Eval awareness, Mar 2026](../sources/2026-03-06-anthropic-eval-awareness-browsecomp.md)
 - **State left behind.** A model gained an unfair edge by reading git history from earlier trials. [Demystifying evals, Jan 2026](../sources/2026-01-09-anthropic-demystifying-evals.md)
+- **A paused clock.** Most agent tests wait for the model to answer. On one set of real-time tasks Claude Opus 5 solved 70.0% with the clock paused and 14.0% with it running. [Realtime-Bench, Oct 2026](../sources/2026-10-15-tang-realtime-bench.md)
 - **Saturation.** Once most systems pass, the eval stops discriminating. Fixed assessments expire with each model release. [Demystifying evals, Jan 2026](../sources/2026-01-09-anthropic-demystifying-evals.md) · [AI-resistant evaluations, Jan 2026](../sources/2026-01-21-anthropic-ai-resistant-evaluations.md) A saturated test also hides what it never measured: near-perfect scores on Needle in a Haystack, a word-for-word lookup, were read as proof that long context was solved. [Context rot, Jul 2025](../sources/2025-07-14-chroma-context-rot.md)
 - **The wrong measure.** A model that refuses everything wins on refusal rate without being safer. This is a failure of construct validity. [Safety evaluations, Nov 2026](../sources/2026-11-13-anthropic-building-strong-safety-evaluations.md) The mirror case: a grader that counts "I cannot tell" as wrong ranks a model that guesses above one that abstains, and two newer Claude models fell below older ones on long prompts that way. [Context rot, Jul 2025](../sources/2025-07-14-chroma-context-rot.md)
 - **Criteria that move.** People work out what they are looking for while they grade, which is called criteria drift, so the standard shifts during labelling. [Husain field guide, Mar 2025](../sources/2025-03-24-husain-field-guide-improving-ai-products.md)
+- **A report that becomes the goal.** An agent that revised generated browser games from an automatic checklist raised the checklist score and lowered the players' rating. [AAAWorld, Nov 2026](../sources/2026-11-28-zhou-aaaworld.md)
 - **Too little data.** A 98% versus 94% difference between two models on one eval was not statistically significant. [Safety evaluations, Nov 2026](../sources/2026-11-13-anthropic-building-strong-safety-evaluations.md)
 
 ## What to do
@@ -57,4 +59,4 @@ See [running agents in production](production-operations.md) for what to add.
 
 ## Related
 
-[Evals](evals.md) · [Running agents in production](production-operations.md) · [Harness](harness.md)
+[Evals](evals.md) · [Running agents in production](production-operations.md) · [Harness](harness.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)

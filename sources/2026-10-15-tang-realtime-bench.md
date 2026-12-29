@@ -8,7 +8,7 @@ published: 2026-10-15
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [real-time-agents]
+concepts: [bot-evaluation, eval-validity, real-time-agents]
 ---
 
 # Realtime-Bench: Can Frontier Models Solve Real-time Interactive Problems?

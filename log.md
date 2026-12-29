@@ -309,3 +309,18 @@ Fifth batch: code that players or agents run inside a shared world.
 - New page: Live parameters. It joins release engineering (configuration at Facebook, canaries at Google, three outages) with games (settings on a platform, a rule-changing fighting game, a rollback guide, a balance search).
 - Recorded side by side: swapping code live or restarting, by one author nine years apart; blocking a bad change or notifying its owner; whether an agent may publish a setting.
 - Not found: a published case of a language model that tunes a live game's rules in production. The guard against peeking was tested on simulated experiments only.
+
+## [2026-12-29] ingest | Evaluating bots, and bots as testers (13 sources)
+
+- glossary.md
+- index.md
+- concepts/bot-evaluation.md
+- concepts/eval-validity.md
+- concepts/evals.md
+- concepts/real-time-agents.md
+- concepts/verification.md
+- sources/ (14 files)
+- Seventh batch: how to judge a bot in a live world, and how to use bots to test one. Twelve notes were drafted by research agents and checked against the papers here; the narrator benchmark was read and written here.
+- New page: Evaluating bots, and bots as testers. Extended: Verification (state injection, actor tests, one paid run saved as a script), Trusting eval numbers (a paused clock, a report that becomes the goal), Evals (bots need separate questions).
+- Recorded side by side: 30% against at most 10.7% false reports from language-model testers; a copying bot used on 1,000 levels against a later study of where it differs from players; machines or people as bug finders.
+- The studio account of automated testing was read from slides and speaker notes, not from the recording. No study found covers bots and several people together in one running world.
