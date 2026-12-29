@@ -65,4 +65,4 @@ No source found follows real players and one character over months.
 
 ## Related
 
-[Memory](memory.md) · [Talking in a group](group-conversation.md) · [Agents in real time](real-time-agents.md) · [Directors and game masters](ai-directors.md) · [Multi-agent systems](multi-agent-systems.md)
+[Bots as opponents and companions](believable-bots.md) · [Memory](memory.md) · [Talking in a group](group-conversation.md) · [Agents in real time](real-time-agents.md) · [Directors and game masters](ai-directors.md) · [Multi-agent systems](multi-agent-systems.md)

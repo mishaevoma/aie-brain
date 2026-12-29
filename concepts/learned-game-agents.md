@@ -52,4 +52,4 @@ This brain's reading for a small team: write the scripted bot, log where it fail
 
 ## Related
 
-[Classical game AI](classical-game-ai.md) · [Embodied control](embodied-control.md) · [Bot movement and sensing](bot-movement-and-sensing.md) · [Evals](evals.md)
+[Bots as opponents and companions](believable-bots.md) · [Classical game AI](classical-game-ai.md) · [Embodied control](embodied-control.md) · [Bot movement and sensing](bot-movement-and-sensing.md) · [Evals](evals.md)

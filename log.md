@@ -368,3 +368,19 @@ Fifth batch: code that players or agents run inside a shared world.
 - Recorded side by side: whether a picture helps or hurts, which changed between the models of 2024 and 2026; whether state must come from the engine; whether scheduled context resets are needed.
 - Two papers claim more than their own runs show, and the notes say so: the study of measured facts (59.4 to 63.5 in full runs) and the scene-graph paper, whose text and table give different savings.
 - Not found: a comparison of text, state and pictures in a 3D world that keeps running, other than one shooter.
+
+## [2026-12-29] ingest | Bots as fair opponents and trusted companions (8 sources)
+
+- glossary.md
+- index.md
+- concepts/believable-bots.md
+- concepts/bot-evaluation.md
+- concepts/classical-game-ai.md
+- concepts/learned-game-agents.md
+- concepts/persistent-characters.md
+- sources/ (13 files)
+- Eleventh batch: bots that people play against or beside. Six notes were drafted by research agents and checked; two were written here (a publisher's test of skill matching and a studio's test of bots as fill).
+- New page: Bots as opponents and companions. It draws on earlier notes as well (trained fighting-game agents, movement judged as human, a model choosing skills, bot accounts on a chess site, telling players about adaptation).
+- Recorded side by side: whether people must be told, with one studio that hid its bots and a court case over hidden ones; whether a companion may be moved unseen.
+- The court opinion was read in full; the jury verdict, the July 2026 order and the appeal are known from later reports. One companion talk is known only through two press reports.
+- Not found: a study of a companion shared by several players, and any evidence that announcing bots in a rivalry changes who stays.

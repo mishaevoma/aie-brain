@@ -56,4 +56,4 @@ Every form below separates choosing an action from carrying it out, and shipped 
 
 ## Related
 
-[Bot movement and sensing](bot-movement-and-sensing.md) · [Embodied control](embodied-control.md) · [Learned game agents](learned-game-agents.md) · [Agents and workflows](agents-and-workflows.md)
+[Bots as opponents and companions](believable-bots.md) · [Bot movement and sensing](bot-movement-and-sensing.md) · [Embodied control](embodied-control.md) · [Learned game agents](learned-game-agents.md) · [Agents and workflows](agents-and-workflows.md)

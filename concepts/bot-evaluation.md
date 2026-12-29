@@ -51,4 +51,4 @@ None of these studies covers bots and several people together in one running wor
 
 ## Related
 
-[Evals](evals.md) · [Verification](verification.md) · [Trusting eval numbers](eval-validity.md) · [Agents in real time](real-time-agents.md) · [Learned game agents](learned-game-agents.md) · [Embodied control](embodied-control.md) · [Talking in a group](group-conversation.md)
+[Bots as opponents and companions](believable-bots.md) · [Evals](evals.md) · [Verification](verification.md) · [Trusting eval numbers](eval-validity.md) · [Agents in real time](real-time-agents.md) · [Learned game agents](learned-game-agents.md) · [Embodied control](embodied-control.md) · [Talking in a group](group-conversation.md)

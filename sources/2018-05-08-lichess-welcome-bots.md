@@ -8,7 +8,7 @@ published: 2018-05-08
 ingested: 2026-12-29
 kind: article
 read: full
-concepts: [worlds-open-to-agents]
+concepts: [believable-bots, worlds-open-to-agents]
 ---
 
 # Welcome Lichess Bots

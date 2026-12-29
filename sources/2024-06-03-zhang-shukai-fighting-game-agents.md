@@ -8,7 +8,7 @@ published: 2024-06-03
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [learned-game-agents]
+concepts: [believable-bots, learned-game-agents]
 ---
 
 # Advancing DRL Agents in Commercial Fighting Games

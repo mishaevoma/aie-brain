@@ -8,7 +8,7 @@ published: 2026-06-18
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [classical-game-ai]
+concepts: [believable-bots, classical-game-ai]
 ---
 
 # Hierarchical Control in Multi-Agent Games: LLM-based Planning and RL Execution

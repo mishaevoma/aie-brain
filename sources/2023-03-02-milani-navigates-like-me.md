@@ -8,7 +8,7 @@ published: 2023-03-02
 ingested: 2026-12-29
 kind: paper
 read: partial
-concepts: [bot-evaluation]
+concepts: [believable-bots, bot-evaluation]
 ---
 
 # Navigates Like Me: Understanding How People Evaluate Human-Like AI in Video Games

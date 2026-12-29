@@ -8,7 +8,7 @@ published: 2018-12-05
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [ai-directors]
+concepts: [ai-directors, believable-bots]
 ---
 
 # Player Experience and Deceptive Expectations of Difficulty Adaptation in Digital Games
