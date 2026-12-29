@@ -36,6 +36,7 @@ An agent may call a tool, skip it or misuse it, and it decides from the descript
 - Check the arguments yourself. A function-calling API can guarantee that the function exists, not that the parameter values are right. [Huyen, Jan 2025](../sources/2025-01-07-huyen-agents.md)
 - Keep "none of these" as a legal answer and test it. In a home-automation system Gemma4 E2B acted on 87.2% of requests for a device that did not exist, while Qwen3.5 4B did nothing on 72.7% of valid ones. Report both failures, over-actuation and needless refusal, as a pair, and check the target in code. [Model per call, Oct 2026](../sources/2026-10-06-kasnesis-not-every-call-needs-frontier.md)
 - Do not take a valid call for a right one. A 1.5B model got 91.5% of calendar calls right when the format was only requested and 48.0% when it was enforced, and every call was valid. Give small models few fields, and let code supply ids, durations and positions. [Constraint tax, May 2026](../sources/2026-05-20-ray-constraint-tax.md)
+- Let the model name a target by its label, not by its position. Three hosted models chose the right label in 76.8% to 83.9% of cases and the right pixel in 4.5% to 68.6%. When a request fits several targets, have the tool ask which one is meant. [GPTNT, Jun 2026](../sources/2026-06-26-parekh-gptnt.md)
 - Add one to five realistic example calls for conventions a schema cannot express. In Anthropic's internal tests this raised accuracy on complex parameters from 72% to 90%. [Advanced tool use, Nov 2025](../sources/2025-11-24-anthropic-advanced-tool-use.md)
 
 **Outputs**
@@ -43,7 +44,7 @@ An agent may call a tool, skip it or misuse it, and it decides from the descript
 - Return what the model can use: readable names over opaque identifiers, and a concise or detailed mode. [Writing tools for agents, Sep 2025](../sources/2025-09-11-anthropic-writing-tools-for-agents.md)
 - Paginate, filter and truncate by default, and say how to narrow the request when output is cut. [Writing tools for agents, Sep 2025](../sources/2025-09-11-anthropic-writing-tools-for-agents.md)
 - Make errors and denials say what to do next. A refusal the model can read lets it find another route. [Writing tools for agents, Sep 2025](../sources/2025-09-11-anthropic-writing-tools-for-agents.md) · [Loams, Oct 2026](../sources/2026-10-18-loams-coding-agent-harnesses.md) · [Auto mode, Mar 2026](../sources/2026-03-25-anthropic-claude-code-auto-mode.md)
-
+- Fail loudly on a malformed call, and stop repeats in code. An agent sent the same broken call 842 times, about 3.5 hours, because the harness ignored it without an error. [Continual Harness, May 2026](../sources/2026-05-11-karten-continual-harness.md)
 - When an action takes effect later, answer that it was accepted and report the outcome as its own event, tied to the request. Agents in live worlds otherwise take "sent" for "done". [StarCraft II protocol, Nov 2017](../sources/2017-11-13-blizzard-sc2-api-protocol.md) · [Agentic Kingdoms, Dec 2026](../sources/2026-12-12-agentickingdoms-ai-player-guide.md)
 - Give a refusal a stable code, a sentence and the amount that is missing, so that code can branch on it and a model can plan with it. [Agentic Kingdoms, Dec 2026](../sources/2026-12-12-agentickingdoms-ai-player-guide.md)
 
@@ -69,4 +70,4 @@ A dedicated no-op "think" tool helped in policy-heavy tool use in early 2025. Si
 
 ## Related
 
-[MCP](mcp.md) · [Context engineering](context-engineering.md) · [Evals](evals.md) · [Agents and workflows](agents-and-workflows.md) · [Worlds open to agents](worlds-open-to-agents.md)
+[MCP](mcp.md) · [Context engineering](context-engineering.md) · [Evals](evals.md) · [Agents and workflows](agents-and-workflows.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Showing a world to a model](world-perception.md)

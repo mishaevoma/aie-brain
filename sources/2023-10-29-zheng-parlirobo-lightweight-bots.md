@@ -8,7 +8,7 @@ published: 2023-10-29
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [learned-game-agents]
+concepts: [learned-game-agents, world-perception]
 ---
 
 # ParliRobo: Participant Lightweight AI Robots for MMOGs

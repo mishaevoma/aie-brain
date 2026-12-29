@@ -59,4 +59,4 @@ This brain's reading, which is a synthesis and not a source claim: mark where st
 
 ## Related
 
-[Tool design](tool-design.md) · [Agent interfaces](agent-interfaces.md) · [Multi-agent systems](multi-agent-systems.md) · [Running agents in production](production-operations.md)
+[Showing a world to a model](world-perception.md) · [Tool design](tool-design.md) · [Agent interfaces](agent-interfaces.md) · [Multi-agent systems](multi-agent-systems.md) · [Running agents in production](production-operations.md)

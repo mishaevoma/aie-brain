@@ -8,7 +8,7 @@ published: 2026-03-23
 ingested: 2026-12-29
 kind: paper
 read: partial
-concepts: [embodied-control]
+concepts: [embodied-control, world-perception]
 ---
 
 # CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation

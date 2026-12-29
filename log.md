@@ -356,3 +356,15 @@ Fifth batch: code that players or agents run inside a shared world.
 - Recorded side by side: written memories against the raw log; whether reflection earns its cost; whether topic or length makes a persona fade.
 - The cost table on the new page mixes units (hour of real time, simulated hour, one match), because no source gives a common one. One source is a sworn court filing.
 - Not found: a study that follows real players and one character over months.
+
+## [2026-12-29] ingest | Showing a world to a model, and lessons of long games (13 sources)
+
+- glossary.md
+- index.md
+- concepts/ (9 files)
+- sources/ (17 files)
+- Tenth batch: how a language model sees a running world, and what agents that played long games taught about context, notes and tools. Seven notes were drafted by research agents and checked; six were read and written here (forms of state in small models, scene graphs, labels against coordinates, measured and guessed facts, context policy, a vendor's harness patterns).
+- New page: Showing a world to a model. Extended after a full re-read: Long-running agents (a section of lessons from games) and Harness (how much it matters in unknown games). Also extended: Skills (libraries that an agent writes itself), Memory, Tool design.
+- Recorded side by side: whether a picture helps or hurts, which changed between the models of 2024 and 2026; whether state must come from the engine; whether scheduled context resets are needed.
+- Two papers claim more than their own runs show, and the notes say so: the study of measured facts (59.4 to 63.5 in full runs) and the scene-graph paper, whose text and table give different savings.
+- Not found: a comparison of text, state and pictures in a 3D world that keeps running, other than one shooter.

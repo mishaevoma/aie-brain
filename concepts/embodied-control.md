@@ -56,4 +56,4 @@ This brain's reading, which is a synthesis: start with behaviour that code or a 
 
 ## Related
 
-[Agents in real time](real-time-agents.md) · [Skills](skills.md) · [Agents and workflows](agents-and-workflows.md) · [Tool design](tool-design.md) · [Harness](harness.md)
+[Agents in real time](real-time-agents.md) · [Showing a world to a model](world-perception.md) · [Skills](skills.md) · [Agents and workflows](agents-and-workflows.md) · [Tool design](tool-design.md) · [Harness](harness.md)

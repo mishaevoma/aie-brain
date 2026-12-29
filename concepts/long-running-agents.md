@@ -1,8 +1,8 @@
 ---
 type: concept
 title: "Long-running agents"
-updated: 2026-11-18
-reviewed: 2026-11-17
+updated: 2026-12-29
+reviewed: 2026-12-29
 status: evolving
 ---
 
@@ -37,11 +37,24 @@ Given only a high-level goal, a strong model fails in predictable ways over long
 - Do not keep a process alive through a long wait. Start the outside job, store its id, release the compute and resume when the result or the person's answer arrives. [Project Think, Apr 2026](../sources/2026-04-15-cloudflare-project-think.md) · [Building LangGraph, Sep 2025](../sources/2025-09-04-langchain-building-langgraph.md)
 - Cap loops: stop after repeated identical calls, and hand back to a person after a set number of denials. [Loams, Oct 2026](../sources/2026-10-18-loams-coding-agent-harnesses.md) · [Auto mode, Mar 2026](../sources/2026-03-25-anthropic-claude-code-auto-mode.md)
 
+**Lessons from games played for days**
+
+These come from agents that play video games over thousands of steps. Most of the games wait while the model thinks, so they teach what a harness should keep, not how fast it must be.
+
+- Ask of every fact whether it can be looked up again. With old turns cut off, gpt-6-luna was right in 15 of 200 episodes when a fact was gone for good, and in all 200 when it could look it up. Write down at once what will not be shown twice. [Harness decides success, Oct 2026](../sources/2026-10-19-lencevicius-harness-decides-success.md)
+- Summarise old turns, do not drop them, and compare the two in money. Dropping used fewer tokens and cost 2.9 to 4.0 times as much, because it broke the prompt cache. [Harness decides success, Oct 2026](../sources/2026-10-19-lencevicius-harness-decides-success.md)
+- Keep the raw record outside the context, with a tool to look again. On puzzle games without instructions this step took GPT-5.6 Sol from 70.05 to 94.10. [VISTA, Oct 2026](../sources/2026-10-01-han-vista-visual-harness.md)
+- Tell the agent that its own notes are claims to test. A small local model wrote that all movement failed and believed it for more than 1,800 turns. [Vision-only Pokémon, Jul 2026](../sources/2026-07-25-hu-vision-only-pokemon-replication.md)
+- Let code list what is unexplored and can be reached. That answers "am I stuck?" better than the model does. [Gemini Plays Pokémon, Aug 2025](../sources/2025-08-13-zhang-making-of-gemini-plays-pokemon.md)
+- Give a search problem to a helper with a clean context, or to an ordinary algorithm. A helper that saw only the map solved a maze at the first attempt that had held up the main agent for days. [Gemini Plays Pokémon, Aug 2025](../sources/2025-08-13-zhang-making-of-gemini-plays-pokemon.md)
+- Expect errors and plan for recovery. In successful runs of a factory game 56% of steps raised an error, and typed messages let the agent carry on. [Factorio, Mar 2025](../sources/2025-03-06-hopkins-factorio-learning-environment.md)
+
 How a run is recorded and resumed, and what each way of doing it costs, is on [durable execution](durable-execution.md). Where the loop and its sandboxes run is on [agent platforms](agent-platforms.md).
 
 ## Scaffolding expires
 
 - Per-feature chunking and context resets (a fresh agent plus a written handoff) were needed for one model generation, partly to counter context anxiety, and were removed for the next. A planner and a final evaluation pass stayed. [Long-running harnesses, Nov 2025](../sources/2025-11-26-anthropic-harnesses-long-running-agents.md) · [Harness design, Mar 2026](../sources/2026-03-24-anthropic-harness-design-long-running-apps.md) · [Managed Agents, Apr 2026](../sources/2026-04-08-anthropic-managed-agents.md)
+- Games show the same. A summary and a fresh context every 100 turns ended the loops of Gemini 2.5 Pro, which set in above roughly 100,000 tokens. [Gemini Plays Pokémon, Aug 2025](../sources/2025-08-13-zhang-making-of-gemini-plays-pokemon.md) In one of Anthropic's own agents such resets had become dead weight by Opus 4.5. [Harness patterns, Apr 2026](../sources/2026-04-02-anthropic-harnessing-claudes-intelligence.md)
 - An evaluator earns its cost only when the task is beyond what the model does reliably alone. [Harness design, Mar 2026](../sources/2026-03-24-anthropic-harness-design-long-running-apps.md)
 - So at each model release, remove one piece of scaffolding at a time and keep what still carries load. [Harness design, Mar 2026](../sources/2026-03-24-anthropic-harness-design-long-running-apps.md)
 
@@ -52,4 +65,4 @@ How a run is recorded and resumed, and what each way of doing it costs, is on [d
 
 ## Related
 
-[Harness](harness.md) · [Verification](verification.md) · [Context engineering](context-engineering.md) · [Multi-agent systems](multi-agent-systems.md) · [Durable execution](durable-execution.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Running agents in production](production-operations.md)
+[Harness](harness.md) · [Showing a world to a model](world-perception.md) · [Verification](verification.md) · [Context engineering](context-engineering.md) · [Multi-agent systems](multi-agent-systems.md) · [Durable execution](durable-execution.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Running agents in production](production-operations.md)

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Skills"
-updated: 2026-11-22
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -43,6 +43,17 @@ Three levels of progressive disclosure [Agent Skills, Oct 2025](../sources/2025-
 - An agent can save code it wrote as a skill for next time. [Code execution with MCP, Nov 2025](../sources/2025-11-04-anthropic-code-execution-with-mcp.md)
 - Sharing across repositories goes through plug-ins and marketplaces, and the mechanics differ per tool. [Red Hat, Jul 2026](../sources/2026-07-27-redhat-agents-md-and-agent-skills.md)
 
+## When the agent writes its own skills
+
+In games and robotics a skill is usually a stored program with parameters, not a folder of instructions. What has been learned about such libraries applies wherever an agent may add to its own.
+
+- Expect *create and forget*. In one phase of a Pokémon test with Gemini 3 models, 99 skills were written, 17 were ever used and 5 ever worked. Carry over the proven ones and delete those never used. [Continual Harness, May 2026](../sources/2026-05-11-karten-continual-harness.md)
+- Maintain the library while it grows: repair the skill that caused a failure, leave proven ones alone, merge overlaps in small steps that can be undone, and rerun older tasks after each change. With GPT-5-mini a maintained library reached the last goal in all six Minecraft runs, a library that only grew in two of six. It cost about 107K tokens per task against 30K. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md)
+- Store with each skill what it needs, what it guarantees and how often it has worked. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md)
+- Ask first whether the agent has to learn at all. In the same tests 183 hand-written skills worked at the first attempt every time. [Skill networks, Jan 2026](../sources/2026-01-07-shi-programmatic-skill-networks.md) A small model in particular does better with tools that you wrote. [Continual Harness, May 2026](../sources/2026-05-11-karten-continual-harness.md)
+
+How a stored program is checked before it is saved is on [embodied control](embodied-control.md).
+
 ## What is changing
 
 - Agent Skills became an open standard in December 2025, and the discovery location is converging on `.agents/skills/`, though not every tool reads it. [Agent Skills, Oct 2025](../sources/2025-10-16-anthropic-agent-skills.md) · [Red Hat, Jul 2026](../sources/2026-07-27-redhat-agents-md-and-agent-skills.md)
@@ -51,4 +62,4 @@ Three levels of progressive disclosure [Agent Skills, Oct 2025](../sources/2025-
 
 ## Related
 
-[Context layer](context-layer.md) · [Instruction files](instruction-files.md) · [MCP](mcp.md) · [Verification](verification.md) · [Compounding](compounding.md) · [Knowledge factory](knowledge-factory.md)
+[Context layer](context-layer.md) · [Instruction files](instruction-files.md) · [MCP](mcp.md) · [Verification](verification.md) · [Embodied control](embodied-control.md) · [Compounding](compounding.md) · [Knowledge factory](knowledge-factory.md)
