@@ -416,3 +416,10 @@ Fifth batch: code that players or agents run inside a shared world.
 - Extended: agents in real time, embodied control, learned game agents, trusting eval numbers, worlds open to agents, bots as opponents and companions.
 - The EU disclosure duty now stands next to the two older disagreements about marking agents and telling players.
 - Three papers on language-model directors were checked by abstract. None compares a model director with a rule-based one, so that sentence on the directors page stands.
+
+## [2026-12-29] edit | Playbook for building bots for a live world
+
+- index.md
+- playbooks/building-bots-for-a-live-world.md
+- New playbook built from the concept pages on agents in games and live worlds: ten decisions in order, from what the bot is for to how it is measured, and a list of what nobody has shown yet.
+- Every cited line was compared with its source note before the commit. The order of the steps is this brain's reading, and the page says so.

@@ -46,6 +46,7 @@ Start from the question you are facing. Each line names the pages to read, the m
 
 **Building bots, characters and live worlds**
 
+- Where do I start with a bot or a character for a live world? [Building bots for a live world](playbooks/building-bots-for-a-live-world.md).
 - How do software agents join a world that people play in, and should they be marked? [Worlds open to agents](concepts/worlds-open-to-agents.md).
 - How does an agent in a live world feel fast: which work runs as code every tick, which on a small model, which on a large one, and which beforehand? [Agents in real time](concepts/real-time-agents.md).
 - How should a language model drive a body: goals over ordinary code, programs it writes, or a skill library? [Embodied control](concepts/embodied-control.md), [Skills](concepts/skills.md).
@@ -91,6 +92,7 @@ Task-shaped guides. Use one when the question is "how do I do X".
 - [Upgrading an existing AI app](playbooks/upgrading-an-agent-app.md) — what to look for in code that already calls a model, and what to change first.
 - [Setting up a repository for coding agents](playbooks/setting-up-a-repo-for-coding-agents.md) — instruction file, verify skill, skills, checks, boundaries, pruning.
 - [Reviewing agent work](playbooks/reviewing-agent-work.md) — a checklist for the person, before, during and after.
+- [Building bots for a live world](playbooks/building-bots-for-a-live-world.md) — the order of decisions for agents that act and talk inside a running game or shared space.
 
 ## Concepts
 
