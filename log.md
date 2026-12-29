@@ -295,3 +295,17 @@ Fifth batch: code that players or agents run inside a shared world.
 - New page: scripts in a live world. The page on permissions and sandboxing now covers generated code inside a running product and links to it.
 - Recorded side by side: failing, pausing or ending a script at its limit; whether the person, the world's owner or the developer decides about a person's body; whether a model may write free code in public.
 - Three notes were read in part: release notes and sandbox files of one project, limit files of another, and the staff posts on a long page of interface changes. One reference site refuses automated reading, so its public documentation was used instead.
+
+## [2026-12-29] ingest | Live parameters (10 sources)
+
+- glossary.md
+- index.md
+- concepts/ai-directors.md
+- concepts/live-parameters.md
+- concepts/live-world-scripting.md
+- concepts/production-operations.md
+- sources/ (11 files)
+- Sixth batch: values and rules that change while people are inside the product. Eight notes were drafted by research agents and checked against the originals here; two were written here.
+- New page: Live parameters. It joins release engineering (configuration at Facebook, canaries at Google, three outages) with games (settings on a platform, a rule-changing fighting game, a rollback guide, a balance search).
+- Recorded side by side: swapping code live or restarting, by one author nine years apart; blocking a bad change or notifying its owner; whether an agent may publish a setting.
+- Not found: a published case of a language model that tunes a live game's rules in production. The guard against peeking was tested on simulated experiments only.

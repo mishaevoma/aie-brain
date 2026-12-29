@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-12-29
 kind: paper
 read: full
-concepts: [ai-directors]
+concepts: [ai-directors, live-parameters]
 ---
 
 # Speech-driven game modification with PATCH FIGHTER

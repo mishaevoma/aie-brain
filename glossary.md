@@ -37,6 +37,7 @@ One line per term. The linked page has the detail and the sources.
 - **Blast radius** — The damage an agent could do if it fails. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
 - **Blind-spot pass** — Asking a model what you are missing before you commit to an approach. [Human judgment](concepts/human-judgment.md)
 - **Blueprint** — One company's name for a workflow whose nodes are either fixed code or an agent loop. [Agents and workflows](concepts/agents-and-workflows.md)
+- **Canary** — a change given to a small group first, and spread or withdrawn by a rule fixed beforehand. [Live parameters](concepts/live-parameters.md)
 - **Capability eval / regression eval** — Tasks the system mostly fails, showing what it cannot do yet / tasks it should always pass, catching breakage. [Evals](concepts/evals.md)
 - **Check-in** — A question or approval request that an agent sends a person unprompted. Each one costs attention. [Background agents](concepts/background-agents.md)
 - **Checkpoint** — The saved state of a run at a step boundary, from which it can continue. [Durable execution](concepts/durable-execution.md)
@@ -83,6 +84,7 @@ One line per term. The linked page has the detail and the sources.
 - **Evaluation harness** — The system that runs and scores eval tasks. Different from the agent harness under test. [Evals](concepts/evals.md)
 - **Evaluator** — A separate agent that grades the builder's work against criteria agreed in advance. [Long-running agents](concepts/long-running-agents.md)
 - **Exfiltration** — Sending stolen data out of a system to an attacker. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
+- **Fail stale** — keep running on the last settings that worked when the new ones are unusable. [Live parameters](concepts/live-parameters.md)
 - **Fencing** — Rejecting writes from an attempt that has been superseded. [Durable execution](concepts/durable-execution.md)
 - **Framework** — A library whose value is its abstractions for building agents. Not a harness, and not a runtime. [Harness](concepts/harness.md)
 - **Gate** — Whatever decides whether a proposed action runs: a person, a rule or a classifier. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
@@ -110,6 +112,7 @@ One line per term. The linked page has the detail and the sources.
 - **Known-good oracle** — A trusted implementation used to find where a new one fails. [Verification](concepts/verification.md)
 - **Lethal trifecta** — Access to private data, exposure to untrusted content and a way to send data out, all in one agent. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
 - **Listener / monitor** — A tenant-defined subscription that filters external events into signals for an agent. [Background agents](concepts/background-agents.md)
+- **Live parameter** — a value or rule of a running product that can change without a new build. [Live parameters](concepts/live-parameters.md)
 - **LLM wiki (wiki memory)** — A knowledge base an agent compiles from raw sources and maintains as linked files. [LLM wiki](concepts/llm-wiki.md)
 
 ## M–R

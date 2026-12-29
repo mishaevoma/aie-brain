@@ -62,4 +62,4 @@ Four questions are separate, and a design has to answer each:
 
 ## Related
 
-[Permissions, sandboxing and containment](sandboxing-and-permissions.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Embodied control](embodied-control.md) · [Directors and game masters](ai-directors.md) · [Skills](skills.md)
+[Permissions, sandboxing and containment](sandboxing-and-permissions.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Embodied control](embodied-control.md) · [Directors and game masters](ai-directors.md) · [Live parameters](live-parameters.md) · [Skills](skills.md)

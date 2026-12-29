@@ -58,4 +58,4 @@ A director sees more than any participant and can touch all of them, so its limi
 
 ## Related
 
-[Embodied control](embodied-control.md) · [Classical game AI](classical-game-ai.md) · [Agents in real time](real-time-agents.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Agents and workflows](agents-and-workflows.md)
+[Embodied control](embodied-control.md) · [Classical game AI](classical-game-ai.md) · [Agents in real time](real-time-agents.md) · [Worlds open to agents](worlds-open-to-agents.md) · [Live parameters](live-parameters.md) · [Agents and workflows](agents-and-workflows.md)
