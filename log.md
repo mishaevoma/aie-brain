@@ -281,3 +281,17 @@ Fourth batch: who arranges a live session.
 - New page: directors and game masters. Ten source notes from earlier batches were tightened or corrected after their researchers re-checked them, and two lines on the classical game AI page now say how often shipped games choose and that a win-rate gap was not significant.
 - Recorded side by side: hiding or announcing help, changing pace or strength, and the missing comparison between a model and a rule-based director.
 - One talk was read only from its session page and a university record and is marked summary-only.
+
+## [2026-12-29] ingest | Scripts in a live world (13 sources)
+
+- glossary.md
+- index.md
+- concepts/live-world-scripting.md
+- concepts/sandboxing-and-permissions.md
+- sources/ (13 files)
+
+Fifth batch: code that players or agents run inside a shared world.
+
+- New page: scripts in a live world. The page on permissions and sandboxing now covers generated code inside a running product and links to it.
+- Recorded side by side: failing, pausing or ending a script at its limit; whether the person, the world's owner or the developer decides about a person's body; whether a model may write free code in public.
+- Three notes were read in part: release notes and sandbox files of one project, limit files of another, and the staff posts on a long page of interface changes. One reference site refuses automated reading, so its public documentation was used instead.

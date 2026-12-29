@@ -148,6 +148,7 @@ One line per term. The linked page has the detail and the sources.
 - **Sandbox as a tool** — The loop runs outside the sandbox and reaches it through tool calls. [Agent platforms](concepts/agent-platforms.md)
 - **Scaffold, scaffolding** — Older words for the code around the model. Here: the harness, or one removable part of it. [Harness](concepts/harness.md)
 - **Schema** — The instruction file that tells an agent how a wiki is organised and maintained. [LLM wiki](concepts/llm-wiki.md)
+- **Script family** — an object or script together with everything created from it, counted as one for limits. [Scripts in a live world](concepts/live-world-scripting.md)
 - **Session** — The agent's execution state and intermediate calls, which may be presented through a separate conversation. [Agent interfaces](concepts/agent-interfaces.md)
 - **Session log** — The durable, append-only record of everything in a run, kept outside the context window. [Long-running agents](concepts/long-running-agents.md)
 - **Side effect** — Anything an agent does that changes the world outside its own run. [Side effects and approvals](concepts/side-effects.md)
