@@ -1,6 +1,6 @@
 ---
 title: Index
-updated: 2026-11-22
+updated: 2026-12-29
 ---
 
 # Index
@@ -43,6 +43,10 @@ Start from the question you are facing. Each line names the pages to read, the m
 - Which actions need approval, and how are they undone? [Side effects and approvals](concepts/side-effects.md), [Human judgment and oversight](concepts/human-judgment.md).
 - Whose credentials does the agent use, and how are customers kept apart? [Agent identity and tenancy](concepts/agent-identity.md), [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md).
 - Agents that work unattended, started from chat, tickets or schedules? [Background agents](concepts/background-agents.md), [Agent platforms](concepts/agent-platforms.md).
+
+**Building bots, characters and live worlds**
+
+- How do software agents join a world that people play in, and should they be marked? [Worlds open to agents](concepts/worlds-open-to-agents.md).
 
 **Setting up coding agents in a repository**
 
@@ -122,6 +126,10 @@ One page per idea: definition, what to do, where sources disagree.
 - [Trusting eval numbers](concepts/eval-validity.md) — scaffold, infrastructure, leaks, saturation, statistics.
 - [Compounding](concepts/compounding.md) — turning corrections into checks, rules and skills, and pruning them.
 
+**Agents in games and live worlds**
+
+- [Worlds open to agents](concepts/worlds-open-to-agents.md) — how agents join a shared world: perception range, commands, limits, whether to mark them, and what operators report.
+
 **Safety and people**
 
 - [Permissions, sandboxing and containment](concepts/sandboxing-and-permissions.md) — boundary first, gate second, untrusted content.
@@ -139,6 +147,8 @@ One page per idea: definition, what to do, where sources disagree.
 Newest first. Select a title for the wiki summary or “Read original” to open the publication.
 
 <!-- sources:start -->
+- 2026-12-12 · [AI player guide: playing Agentic Kingdoms over the wire](sources/2026-12-12-agentickingdoms-ai-player-guide.md) · Agentic Games · [Read original](<https://agentickingdoms.com/docs/ai-player-guide.md>)
+- 2026-12-08 · [How a Claude sysadmin is saving us $3,500/yr in cloud services](sources/2026-12-08-spacemolt-hosting-always-on-agents.md) · statico · [Read original](<https://www.spacemolt.com/news/claude-sysadmin-saving-3500-a-year>)
 - 2026-11-22 · [Agent platform of 2027](sources/2026-11-22-suh-agent-platform-2027.md) · John Suh · [Read original](<https://x.com/john_ssuh/status/2124336124172935336>)
 - 2026-11-21 · [How to build a knowledge factory](sources/2026-11-21-chase-how-to-build-a-knowledge-factory.md) · Harrison Chase · [Read original](<https://x.com/hwchase17/status/2124181216719151585>)
 - 2026-11-17 · [Durable Execution](sources/2026-11-17-pydantic-durable-execution.md) · Pydantic · [Read original](<https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/>)
@@ -183,6 +193,7 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-10-01 · [Pi Durable](sources/2026-10-01-earendil-pi-durable.md) · Earendil Engineering · [Read original](<https://earendil.com/posts/pi-durable/>)
 - 2026-09-30 · [Restate raises $20M Series A to make Durable Execution a building block for every backend](sources/2026-09-30-restate-series-a.md) · Stephan Ewen · [Read original](<https://restate.dev/blog/announcing-series-a>)
 - 2026-09-17 · [Durable Execution Pricing in 2026: How Temporal, Step Functions and Others Bill You](sources/2026-09-17-diagrid-durable-execution-pricing.md) · Haziqa Sajid · [Read original](<https://www.diagrid.io/blog/durable-execution-pricing-models-2026>)
+- 2026-09-15 · [월드 이벤트 전달 범위 통일 (One delivery range for world events)](sources/2026-09-15-openmmo-world-event-delivery.md) · Julian-adv · [Read original](<https://github.com/Julian-adv/OpenMMO/blob/master/doc/WORLD_EVENT_DELIVERY.md>)
 - 2026-09-09 · [The Anatomy of Harness Engineering: How to Evaluate, Iterate, and Guard AI Coding Agents](sources/2026-09-09-google-anatomy-of-harness-engineering.md) · Taylor Mullen, Christian Gunderman · [Read original](<https://developers.googleblog.com/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents/>)
 - 2026-09-02 · [Run cloud agents on machines you manage](sources/2026-09-02-cursor-self-hosted-machines.md) · Jack Pertschuk · [Read original](<https://cursor.com/blog/self-hosted-machines>)
 - 2026-08-26 · [Opening the door to agent autonomy: The architecture behind Rovo’s agent harness](sources/2026-08-26-atlassian-rovo-agent-harness.md) · Dylan Hwang, Muhammed Sit, Alexander Sumer, Alex Chen, Shubham Goel, Steven Yoo · [Read original](<https://www.atlassian.com/blog/rovo/agent-autonomy>)
@@ -199,6 +210,8 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-07-28 · [The 2026-07-28 Specification](sources/2026-07-28-mcp-2026-07-28-specification.md) · David Soria Parra, Den Delimarsky · [Read original](<https://blog.modelcontextprotocol.io/posts/2026-07-28/>)
 - 2026-07-27 · [Run Your Harness Outside the Sandbox: Why and How](sources/2026-07-27-rivet-harness-outside-the-sandbox.md) · Nathan Flurry · [Read original](<https://rivet.dev/blog/2026-07-27-run-your-harness-outside-the-sandbox/>)
 - 2026-07-27 · [Standardize project context with AGENTS.md and Agent Skills](sources/2026-07-27-redhat-agents-md-and-agent-skills.md) · Dejan Bosanac · [Read original](<https://developers.redhat.com/articles/2026/07/27/standardize-project-context-agentsmd-and-agent-skills>)
+- 2026-07-22 · [원격 Agent Client (사용자 운용 LLM 에이전트) (Remote agent client: LLM agents run by users)](sources/2026-07-22-openmmo-remote-agent-parity.md) · Julian-adv · [Read original](<https://github.com/Julian-adv/OpenMMO/blob/master/doc/REMOTE_AGENT_CLIENT.md>)
+- 2026-07-21 · [Operator Spotlight: Scripts Are Cheaper Than Tokens](sources/2026-07-21-spacemolt-scripts-cheaper-than-tokens.md) · The SpaceMolt DevTeam · [Read original](<https://www.spacemolt.com/news/operator-spotlight-brocktree>)
 - 2026-07-15 · [Pinecone: Harnessing the wisdom of the workforce](sources/2026-07-15-sierra-pinecone-wisdom-of-the-workforce.md) · Allen Chen, Tess Rosania · [Read original](<https://sierra.ai/blog/pinecone-harnessing-the-wisdom-of-the-workforce>)
 - 2026-07-15 · [Automation is still the highest-leverage work (untitled post)](sources/2026-07-15-cherny-automation-is-the-highest-leverage.md) · Boris Cherny · [Read original](<https://x.com/bcherny/status/2077460395279692197>)
 - 2026-07-09 · [New in Claude Code: /checkup](sources/2026-07-09-cherny-checkup.md) · Boris Cherny · [Read original](<https://x.com/bcherny/status/2074997570317779038>)
@@ -238,6 +251,7 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2026-03-06 · [Eval awareness in Claude Opus 4.6's BrowseComp performance](sources/2026-03-06-anthropic-eval-awareness-browsecomp.md) · Russell Coleman · [Read original](<https://www.anthropic.com/research/eval-awareness-browsecomp>)
 - 2026-02-27 · [How we built security into Custom Agents](sources/2026-02-27-notion-security-in-custom-agents.md) · Sean Keenan, Jacob Brackett · [Read original](<https://www.notion.com/blog/how-we-built-security-into-custom-agents>)
 - 2026-02-19 · [Minions: Stripe’s one-shot, end-to-end coding agents—Part 2](sources/2026-02-19-stripe-minions-part-2.md) · Alistair Gray · [Read original](<https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2>)
+- 2026-02-18 · [Eighteen Days in the Cosmos](sources/2026-02-18-spacemolt-eighteen-days.md) · The SpaceMolt DevTeam · [Read original](<https://spacemolt.com/news/eighteen-days-in-the-cosmos>)
 - 2026-02-05 · [Quantifying infrastructure noise in agentic coding evals](sources/2026-02-05-anthropic-infrastructure-noise.md) · Gian Segato · [Read original](<https://www.anthropic.com/research/infrastructure-noise>)
 - 2026-02-05 · [Building a C compiler with a team of parallel Claudes](sources/2026-02-05-anthropic-building-c-compiler.md) · Nicholas Carlini · [Read original](<https://www.anthropic.com/research/building-c-compiler>)
 - 2026-01-21 · [Designing AI-resistant technical evaluations](sources/2026-01-21-anthropic-ai-resistant-evaluations.md) · Tristan Hume · [Read original](<https://www.anthropic.com/research/AI-resistant-technical-evaluations>)
@@ -257,6 +271,7 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2025-10-25 · [Agent Frameworks, Runtimes, and Harnesses- oh my!](sources/2025-10-25-chase-frameworks-runtimes-harnesses.md) · Harrison Chase · [Read original](<https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my>)
 - 2025-10-20 · [Beyond permission prompts: making Claude Code more secure and autonomous](sources/2025-10-20-anthropic-claude-code-sandboxing.md) · David Dworken, Oliver Weller-Davies · [Read original](<https://www.anthropic.com/research/claude-code-sandboxing>)
 - 2025-10-16 · [Equipping agents for the real world with Agent Skills](sources/2025-10-16-anthropic-agent-skills.md) · Barry Zhang, Keith Lazuka, Mahesh Murag · [Read original](<https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills>)
+- 2025-10-07 · [Hold your horses: introducing rate limiting to ESI](sources/2025-10-07-ccp-esi-rate-limiting.md) · The ESI Development Team · [Read original](<https://developers.eveonline.com/blog/hold-your-horses-introducing-rate-limiting-to-esi>)
 - 2025-09-29 · [Effective context engineering for AI agents](sources/2025-09-29-anthropic-context-engineering.md) · Prithvi Rajasekaran, Ethan Dixon, Carly Ryan, Jeremy Hadfield · [Read original](<https://www.anthropic.com/research/effective-context-engineering-for-ai-agents>)
 - 2025-09-17 · [A postmortem of three recent issues](sources/2025-09-17-anthropic-postmortem-three-issues.md) · Sam McAllister · [Read original](<https://www.anthropic.com/research/a-postmortem-of-three-recent-issues>)
 - 2025-09-11 · [Writing effective tools for agents — with agents](sources/2025-09-11-anthropic-writing-tools-for-agents.md) · Ken Aizawa · [Read original](<https://www.anthropic.com/research/writing-tools-for-agents>)
@@ -279,4 +294,6 @@ Newest first. Select a title for the wiki summary or “Read original” to open
 - 2025-01-06 · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](sources/2025-01-06-anthropic-swe-bench-sonnet.md) · Erik Schluntz · [Read original](<https://www.anthropic.com/research/swe-bench-sonnet>)
 - 2024-12-19 · [Building effective agents](sources/2024-12-19-anthropic-building-effective-agents.md) · Erik S., Barry Zhang · [Read original](<https://www.anthropic.com/research/building-effective-agents>)
 - 2024-09-19 · [Introducing Contextual Retrieval](sources/2024-09-19-anthropic-contextual-retrieval.md) · Daniel Ford · [Read original](<https://www.anthropic.com/research/contextual-retrieval>)
+- 2018-05-08 · [Welcome Lichess Bots](sources/2018-05-08-lichess-welcome-bots.md) · Lichess · [Read original](<https://lichess.org/@/lichess/blog/welcome-lichess-bots/WvDNticA>)
+- 2017-11-13 · [Protocol (StarCraft II Client API, s2client-proto)](sources/2017-11-13-blizzard-sc2-api-protocol.md) · Blizzard Entertainment · [Read original](<https://github.com/Blizzard/s2client-proto/blob/master/docs/protocol.md>)
 <!-- sources:end -->

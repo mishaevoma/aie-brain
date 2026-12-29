@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Tool design"
-updated: 2026-11-17
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: settled
 ---
@@ -42,6 +42,9 @@ An agent may call a tool, skip it or misuse it, and it decides from the descript
 - Paginate, filter and truncate by default, and say how to narrow the request when output is cut. [Writing tools for agents, Sep 2025](../sources/2025-09-11-anthropic-writing-tools-for-agents.md)
 - Make errors and denials say what to do next. A refusal the model can read lets it find another route. [Writing tools for agents, Sep 2025](../sources/2025-09-11-anthropic-writing-tools-for-agents.md) · [Loams, Oct 2026](../sources/2026-10-18-loams-coding-agent-harnesses.md) · [Auto mode, Mar 2026](../sources/2026-03-25-anthropic-claude-code-auto-mode.md)
 
+- When an action takes effect later, answer that it was accepted and report the outcome as its own event, tied to the request. Agents in live worlds otherwise take "sent" for "done". [StarCraft II protocol, Nov 2017](../sources/2017-11-13-blizzard-sc2-api-protocol.md) · [Agentic Kingdoms, Dec 2026](../sources/2026-12-12-agentickingdoms-ai-player-guide.md)
+- Give a refusal a stable code, a sentence and the amount that is missing, so that code can branch on it and a model can plan with it. [Agentic Kingdoms, Dec 2026](../sources/2026-12-12-agentickingdoms-ai-player-guide.md)
+
 **File edits**
 
 - Use exact string replacement that must match once, with enough surrounding context to anchor it. Avoid line numbers. Return a readable failure so the model can retry. [SWE-bench scaffold, Jan 2025](../sources/2025-01-06-anthropic-swe-bench-sonnet.md) · [Loams, Oct 2026](../sources/2026-10-18-loams-coding-agent-harnesses.md)
@@ -64,4 +67,4 @@ A dedicated no-op "think" tool helped in policy-heavy tool use in early 2025. Si
 
 ## Related
 
-[MCP](mcp.md) · [Context engineering](context-engineering.md) · [Evals](evals.md) · [Agents and workflows](agents-and-workflows.md)
+[MCP](mcp.md) · [Context engineering](context-engineering.md) · [Evals](evals.md) · [Agents and workflows](agents-and-workflows.md) · [Worlds open to agents](worlds-open-to-agents.md)

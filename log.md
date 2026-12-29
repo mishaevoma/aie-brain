@@ -224,3 +224,17 @@ Research into how agents run in production, as of November 2026: durable executi
 - sources/2026-11-12-openai-securing-persistent-agents.md
 - sources/2026-11-17-langchain-proactive-agents.md
 - sources/2026-11-22-suh-agent-platform-2027.md
+
+## [2026-12-29] ingest | Worlds open to agents (9 sources)
+
+- glossary.md
+- index.md
+- concepts/production-operations.md
+- concepts/tool-design.md
+- concepts/worlds-open-to-agents.md
+- sources/ (9 files)
+
+First batch of a larger ingest on bots, characters and agents in real-time games and shared worlds. How the batches are made: one reader agent per area gathers and reads the originals, a second pass checks each note against a saved copy of its original, figure by figure, before it goes in.
+
+- New page: worlds open to agents. Two notes rest on our own translation from Korean.
+- Recorded side by side: whether an agent in a shared world should be marked as one (Lichess and Agentic Kingdoms mark, OpenMMO refuses to).

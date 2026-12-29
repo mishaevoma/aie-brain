@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-29
 ---
 
 # Glossary
@@ -25,6 +25,7 @@ One line per term. The linked page has the detail and the sources.
 - **App (artifact)** — In Suh's platform proposal, a customizable interface whose code lives in the user's filesystem. [Agent interfaces](concepts/agent-interfaces.md)
 - **Appropriate response rate** — Share of conversations judged acceptable at every turn against an expert rubric. Used instead of refusal rate. [Trusting eval numbers](concepts/eval-validity.md)
 - **Approval fatigue** — People approve so many prompts that they stop reading them. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
+- **Area of interest (AOI)** — The part of a shared world that one connection hears about. Set on the server and best kept equal for people and agents. [Worlds open to agents](concepts/worlds-open-to-agents.md)
 - **Attention budget** — Each token added to the context spends some of a limited capacity to attend. [Context engineering](concepts/context-engineering.md)
 - **Augmented LLM** — A model with retrieval, tools and memory. The base unit before any workflow or agent. [Agents and workflows](concepts/agents-and-workflows.md)
 - **Auto mode** — A Claude Code permission mode in which classifiers stand in for the human approver. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
@@ -147,6 +148,7 @@ One line per term. The linked page has the detail and the sources.
 - **Split brain** — Two sets of instructions for one project drifting apart because tools read different files. [Instruction files](concepts/instruction-files.md)
 - **Sprint contract** — Completion criteria agreed between builder and grader before a stage of work. [Long-running agents](concepts/long-running-agents.md)
 - **Steering** — A message that changes an agent's course while it works. [Agent platforms](concepts/agent-platforms.md)
+- **Stepped clock** — A simulation that advances only when the players ask it to, so slow thinking costs nothing. Good for tests, misleading as a forecast of live play. [Worlds open to agents](concepts/worlds-open-to-agents.md)
 - **Subagent** — An agent started by another agent, with its own context window. [Multi-agent systems](concepts/multi-agent-systems.md)
 - **Task / trial** — A test case with inputs and success criteria / one attempt at it. [Evals](concepts/evals.md)
 - **Tasks extension (MCP)** — An official MCP extension for slow calls: the server may return a task handle, and the client polls, answers and cancels by id. [MCP](concepts/mcp.md)
