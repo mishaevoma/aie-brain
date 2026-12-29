@@ -434,3 +434,12 @@ Fifth batch: code that players or agents run inside a shared world.
 - Fourteenth batch: a live world's own characters and how their model calls are queued, a repair agent that reads hostile player reports, and what a cold agent process costs. All three were read in full; the first is a Korean document in our own translation.
 - Extended: agents in real time, embodied control, talking in a group, characters that remember, scripts in a live world, background agents, and the playbook for live worlds.
 - Also extended from sources already in the brain: side effects (rehearsed plans that go stale, timed effects, undo in a shared world), context engineering (order of the prompt, state as sentences, the price of dropping history), agents and workflows (code that runs all the time and calls the model on events).
+
+## [2026-12-29] edit | Overview, watchlist and considered list for agents in games and live worlds
+
+- considered.md
+- overview.md
+- watchlist.md
+- Overview: a section on products that keep running while the model thinks, four more points of agreement, four live debates, a short history of agents in games, recounted gaps.
+- Watchlist: feeds for this area, talks and papers that could not be read in full, and seven questions without a published answer.
+- Considered: 163 sources that were opened during the research and left out, each with the reason.

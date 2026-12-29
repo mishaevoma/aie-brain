@@ -1,10 +1,10 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-29
 ---
 
 # Overview
 
-The mental model this brain works from, as of 22 November 2026. It is a synthesis of the pages it links to. When a concept page changes the picture, update this page too.
+The mental model this brain works from, as of 29 December 2026. It is a synthesis of the pages it links to. When a concept page changes the picture, update this page too.
 
 ## The stack
 
@@ -25,6 +25,16 @@ Across all of them:
 - **Containment**: [permissions and sandboxing](concepts/sandboxing-and-permissions.md), [agent identity and tenancy](concepts/agent-identity.md), and [side effects and approvals](concepts/side-effects.md) for the actions that get through.
 - **People**: [human judgment](concepts/human-judgment.md).
 
+## When the product is a live world
+
+Agents in games, shared spaces and other products that keep running while the model thinks need the same layers and one more: code that acts on every tick. [Building bots for a live world](playbooks/building-bots-for-a-live-world.md) gives the order of decisions. The pages behind it:
+
+- **Acting**: [agents in real time](concepts/real-time-agents.md), [embodied control](concepts/embodied-control.md), [classical game AI](concepts/classical-game-ai.md), [movement and sensing](concepts/bot-movement-and-sensing.md), [learned game agents](concepts/learned-game-agents.md).
+- **Perceiving**: [showing a world to a model](concepts/world-perception.md).
+- **Talking and remembering**: [voice agents](concepts/voice-agents.md), [talking in a group](concepts/group-conversation.md), [characters that remember](concepts/persistent-characters.md).
+- **Changing the world**: [directors and game masters](concepts/ai-directors.md), [scripts in a live world](concepts/live-world-scripting.md), [live parameters](concepts/live-parameters.md).
+- **Living with people**: [worlds open to agents](concepts/worlds-open-to-agents.md), [bots as opponents and companions](concepts/believable-bots.md), [characters that talk to strangers](concepts/public-character-safety.md), [evaluating bots](concepts/bot-evaluation.md).
+
 ## What the sources agree on
 
 1. **Start simple.** One good model call before a workflow, and a workflow before an agent. [Agents and workflows](concepts/agents-and-workflows.md)
@@ -40,6 +50,13 @@ Across all of them:
 11. **Intent and accountability stay with a person.** [Human judgment](concepts/human-judgment.md)
 12. **A long run must survive a crash or a deploy without starting over, and an action that changes the world needs a plan for running twice.** How to record the run is contested. [Durable execution](concepts/durable-execution.md), [Side effects and approvals](concepts/side-effects.md)
 13. **Credentials are scoped to one run and short-lived.** Whether they stay outside the sandbox, attached at a proxy, or are injected into it is still argued. [Agent identity and tenancy](concepts/agent-identity.md), [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
+
+For products that do not wait for the model, the newer sources agree on four more:
+
+14. **Code acts, the model sets the goal.** The body must be able to go on alone, because the answer comes late or not at all. [Agents in real time](concepts/real-time-agents.md), [Embodied control](concepts/embodied-control.md)
+15. **Rules decide outcomes, the model picks among them or tells the story.** Prices, damage, quests and rights live in code, because players will talk the model round. [Directors and game masters](concepts/ai-directors.md), [Characters that talk to strangers](concepts/public-character-safety.md)
+16. **A changed value is a deployment.** It needs a type, bounds, a small first audience and a way back. [Live parameters](concepts/live-parameters.md)
+17. **A test that pauses the world measures something else.** Scores fall by half or more once the clock runs. [Evaluating bots](concepts/bot-evaluation.md), [Agents in real time](concepts/real-time-agents.md)
 
 ## Live debates
 
@@ -59,6 +76,11 @@ Across all of them:
 - **How much of the platform can agents rewrite?** Suh proposes editable harness extensions, tenant workflows and apps. OpenAI protects agent configuration outside the agent's reach. The scope of editable code and the authority of the host need an explicit boundary. [Suh, Nov 2026](sources/2026-11-22-suh-agent-platform-2027.md) · [OpenAI, Nov 2026](sources/2026-11-12-openai-securing-persistent-agents.md). See [Harness](concepts/harness.md) and [Permissions and sandboxing](concepts/sandboxing-and-permissions.md).
 - **Is shared memory solved?** Suh says dreaming over permissioned files largely solves it, with company-specific dreaming still potentially hard. Chase describes ongoing curation problems, and Anthropic leaves verification and representation costs open. [Suh, Nov 2026](sources/2026-11-22-suh-agent-platform-2027.md) · [Knowledge factory, Nov 2026](sources/2026-11-21-chase-how-to-build-a-knowledge-factory.md) · [Agent memory, Nov 2026](sources/2026-11-06-anthropic-components-of-agent-memory.md). See [Memory](concepts/memory.md).
 
+- **Should a language model play, or build the player?** Build it: agents wrote a simulator and trained a small bot that beat every model asked directly [Build, don't play, Oct 2026](sources/2026-10-24-ma-build-dont-play.md). Play, with a small model that sets intent above ordinary code, as in a shipped teammate [PUBG Ally, Sep 2026](sources/2026-09-24-krafton-pubg-ally.md). See [Embodied control](concepts/embodied-control.md).
+- **A chain of models or one speech model?** A chain tied for first place in blind calls and lets text be checked before it is spoken [Speech model comparison, Dec 2026](sources/2026-12-03-artificial-analysis-speech-to-speech.md). One full-duplex model listens while it talks, for one person at a time [Gemini Live Duplex, Dec 2026](sources/2026-12-21-google-gemini-live-duplex.md). See [Voice agents](concepts/voice-agents.md).
+- **Written memories or the raw log?** The log won a controlled test [Raw history, Oct 2026](sources/2026-10-17-zhou-explicit-memory-vs-raw-history.md). Shipped products write summaries [AI Dungeon memory, Dec 2026](sources/2026-12-23-latitude-ai-dungeon-memory-system.md). See [Characters that remember](concepts/persistent-characters.md).
+- **Should an agent among people be marked?** Lichess gives bots a separate standing [Lichess, May 2018](sources/2018-05-08-lichess-welcome-bots.md). OpenMMO refuses any mark, because it would reward lying [Agent parity, Jul 2026](sources/2026-07-22-openmmo-remote-agent-parity.md). In the EU, agents that deal directly with people have to be recognisable since August 2026 [EU guidelines, Nov 2026](sources/2026-11-12-commission-article-50-guidelines.md). See [Worlds open to agents](concepts/worlds-open-to-agents.md) and [Bots as opponents and companions](concepts/believable-bots.md).
+
 ## How the picture moved
 
 - **Late 2024.** Simple patterns over frameworks; workflows versus agents. Retrieval as a pipeline built in advance. [Building effective agents, Dec 2024](sources/2024-12-19-anthropic-building-effective-agents.md) · [Contextual Retrieval, Sep 2024](sources/2024-09-19-anthropic-contextual-retrieval.md)
@@ -69,18 +91,20 @@ Across all of them:
 - **Autumn 2026.** Agents write most of the code at some companies, and the limits move to source control and review. "Harness" gets precise definitions and an argument about whether it still matters. Memory gets layers and an offline pass. Verification is described as a system of its own. [Source control, Oct 2026](sources/2026-10-13-anthropic-redesigning-source-control.md) · [Theo, 22 Oct 2026](sources/2026-10-22-theo-what-is-a-harness.md) · [Loams, Oct 2026](sources/2026-10-18-loams-coding-agent-harnesses.md) · [Agent memory, Nov 2026](sources/2026-11-06-anthropic-components-of-agent-memory.md) · [Osmani, 17 Nov 2026](sources/2026-11-17-osmani-claude-code-team-verification.md) · [Osmani, 3 Nov 2026](sources/2026-11-03-osmani-critical-thinking-when-agents-do-the-work.md) Durability moves into and around the harness. Agents start work by themselves, and their platforms meet queueing problems. A managed runtime can now run inside the customer's network, in private beta. [Pi Durable, Oct 2026](sources/2026-10-01-earendil-pi-durable.md) · [Durable harness, Oct 2026](sources/2026-10-19-vercel-making-every-harness-durable.md) · [Proactive agents, Nov 2026](sources/2026-11-17-langchain-proactive-agents.md) · [Harvey talk, Nov 2026](sources/2026-11-11-harvey-harness-has-to-finish-the-job.md) · [Self-hosted Managed Agents, Nov 2026](sources/2026-11-12-anthropic-self-hosted-managed-agents.md) Keeping company knowledge current for agents is named as a system of its own, the knowledge factory. [Knowledge factory, Nov 2026](sources/2026-11-21-chase-how-to-build-a-knowledge-factory.md)
 - **22 November 2026.** Suh proposes a platform whose agents can customize their harnesses, listeners, workflows and apps, with conversations separate from execution sessions. This adds a product vision and design questions to the production infrastructure already documented here. The forecasts have no measured outcomes. [Suh, Nov 2026](sources/2026-11-22-suh-agent-platform-2027.md)
 
+- **Agents in games and live worlds, 2005 to 2026.** Shipped games had separated choosing an action from moving a body by 2005 [Halo 2, Mar 2005](sources/2005-03-11-isla-halo-2-behaviour-tree.md), and paced play with a director by 2009 [Left 4 Dead, Oct 2009](sources/2009-10-27-booth-left-4-dead-ai-systems.md). Trained players beat the Dota 2 world champions [OpenAI Five, Dec 2019](sources/2019-12-13-openai-dota-2-large-scale-rl.md) and top human drivers in Gran Turismo [Gran Turismo Sophy, Feb 2022](sources/2022-02-09-sony-gran-turismo-sophy.md). In 2023 language models gave characters memories and wrote their own skills [Generative Agents, Apr 2023](sources/2023-04-07-park-generative-agents.md) · [Voyager, May 2023](sources/2023-05-25-wang-voyager.md). In 2025 and 2026 such characters reached large games, with public accidents [Fortnite's Vader, May 2025](sources/2025-05-16-decrypt-fortnite-ai-vader.md) and first engineering reports [PUBG Ally, Sep 2026](sources/2026-09-24-krafton-pubg-ally.md) · [Fortnite conversations, Dec 2026](sources/2026-12-07-epic-fortnite-llm-conversations.md). In October 2026 three benchmarks let the clock run, and strong models lost most of their lead [Realtime-Bench, Oct 2026](sources/2026-10-15-tang-realtime-bench.md) · [ROAR, Oct 2026](sources/2026-10-16-wang-roar.md) · [The world won't wait, Oct 2026](sources/2026-10-14-pan-world-wont-wait.md). By December models that listen and speak at once were on sale [Gemini Live Duplex, Dec 2026](sources/2026-12-21-google-gemini-live-duplex.md).
+
 ## What this brain does not cover yet
 
-- Anthropic published 32 of the 140 sources. The nine added after the seed are from independent practitioners, and the 79 on agent runtimes come from more than forty other publishers, many of which sell what they describe. The pages on models, context and evals still rest mostly on Anthropic and on people who build on Claude, and guidance from other labs is still nearly absent.
-- Most figures were measured on Anthropic's models and products: memory gains, approval rates, classifier miss rates, retrieval failure rates. Read them as a direction, and measure again on the model you run. The exceptions so far are context rot, whose direction was measured on 18 models from four vendors ([context engineering](concepts/context-engineering.md)), and the tool counts at which selection breaks down, measured on DeepSeek and Llama models ([tool design](concepts/tool-design.md)).
-- Nothing on fine-tuning, voice or multimodal products, or product cost and pricing. [Agent interfaces](concepts/agent-interfaces.md) now covers conversations, review and proposed editable apps, with comparative usability and production outcomes still missing.
-- Coding agents dominate. Other verticals appear only as examples.
+- Anthropic published or co-wrote 40 of the 334 sources. The 79 on agent runtimes come from more than forty other publishers, many of which sell what they describe. The 194 on games and live worlds come from studios, universities, labs and independent developers, and nearly half are papers. The pages on models, context and evals still rest mostly on Anthropic and on people who build on Claude.
+- On those pages most figures were measured on Anthropic's models and products: memory gains, approval rates, classifier miss rates, retrieval failure rates. Read them as a direction, and measure again on the model you run. The exceptions so far are context rot, whose direction was measured on 18 models from four vendors ([context engineering](concepts/context-engineering.md)), and the tool counts at which selection breaks down, measured on DeepSeek and Llama models ([tool design](concepts/tool-design.md)).
+- Nothing on fine-tuning as a practice, or on pricing a product. Voice is covered for characters and calls ([voice agents](concepts/voice-agents.md)), and cost for an hour of play ([characters that remember](concepts/persistent-characters.md)). [Agent interfaces](concepts/agent-interfaces.md) now covers conversations, review and proposed editable apps, with comparative usability and production outcomes still missing.
+- Coding agents and agents in live worlds dominate. Other verticals appear only as examples.
 
 A review of a product design against this brain on 17 November 2026 found four more gaps. The research of 18 November filled one and part of another:
 
 - Filled: durable execution for tasks that wait on a person or must survive a restart. See [Durable execution](concepts/durable-execution.md) and [Side effects and approvals](concepts/side-effects.md).
 - Partly filled: serving many customers from one product. [Agent identity and tenancy](concepts/agent-identity.md) rests on one production case of keeping tenants apart. Data residency, noisy neighbours and limits per customer beyond a spend cap are still missing.
-- Open: model gateways: routing, falling back to another model, and what a silent fallback does to eval results.
+- Open: model gateways: routing, falling back to another model, and what a silent fallback does to eval results. One public case shows the risk: a streamed show was suspended after its backup model ran without the content filter. [Nothing, Forever, Feb 2023](sources/2023-02-06-techcrunch-nothing-forever-fallback.md)
 - Open: agents that operate an existing application through its interface: browser and computer use, and tools a page declares for the agent.
 
 The runtime pages have gaps of their own:
@@ -89,5 +113,12 @@ The runtime pages have gaps of their own:
 - Nothing measured on how well a model resolves a tool call whose outcome is unknown, and nothing on approvals that go stale while they wait.
 - Calls between agents (A2A) appear mostly as documentation. One company uses an A2A client in production, but only to pass identity, with nothing on tasks or their delivery.
 - Most sources on durable execution are written by vendors of an engine or a runtime.
+
+The pages on games and live worlds have gaps of their own:
+
+- No published case was found of a model director compared with a rule-based one, of a model tuning a live game's rules in production, or of free model-written code in a large public world. The [playbook](playbooks/building-bots-for-a-live-world.md) keeps the full list.
+- Much of the craft was told in conference talks that exist only as video. Where only slides, a report or an abstract could be read, the source note says so.
+- Many of the newest results are research on one small game. Shipped games report features more often than figures.
+- Rules on disclosure, minors and companion characters change monthly. The brain covers the EU guidelines of November 2026 and leaves the rest to the watchlist.
 
 Leads for filling these gaps are in the [watchlist](watchlist.md).
