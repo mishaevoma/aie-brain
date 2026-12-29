@@ -47,4 +47,4 @@ concepts: [learned-game-agents]
 - The main text says surgery lost no performance, yet Rerun ended stronger and was still improving.
 - Rerun's end date differs inside the paper: 12 June in section 4.2, 12 July in appendix A.
 - Read: the whole main text and appendices A, B, F.1, G, K, L, P and Q. Skimmed or skipped: D, E, H, I, J, M, N and part of O.
-- Date is arXiv version 1. The GT Sophy authors (2022) report that plain self-play was not enough against humans.
+- Date is arXiv version 1. The [GT Sophy authors](2022-02-09-sony-gran-turismo-sophy.md) (2022) report that plain self-play was not enough against humans.

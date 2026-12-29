@@ -41,3 +41,4 @@ concepts: [real-time-agents]
 
 - Vendor engineering post. The 0.5% figure is the only number; there is no cost, no reply time and no quality measurement.
 - The game is text and turn-based, so there is always reading time to hide work in. A world that moves on its own gives less.
+- What the same company does with memory is in [Fractal memory](2026-11-25-hidden-door-fractal-memory.md).

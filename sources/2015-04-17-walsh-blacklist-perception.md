@@ -43,5 +43,5 @@ concepts: [bot-movement-and-sensing]
 - Tuned by playtesting one stealth game. Timer lengths and costs are not given.
 - "Off screen" assumes one player. With several, it must be decided per player.
 - Level designers tagged the areas by hand, which is harder outdoors.
-- Another chapter in the book starts from human reaction times, about 0.2 to 0.4 seconds.
+- [Another chapter](http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter05_Agent_Reaction_Time_How_Fast_Should_An_AI_React.pdf) in the book starts from human reaction times, about 0.2 to 0.4 seconds.
 - Dated by the book's Crossref record. The PDF on the site was made in 2017.

@@ -40,7 +40,7 @@ concepts: [bot-evaluation, public-character-safety]
 
 ## Caveats
 
-- The search covered ACM, IEEE Xplore and Scopus up to February 2026. Studio reports, preprints and workshop papers without proceedings are left out, so systems such as PUBG Ally do not appear, and those already answer in about a second and a half.
+- The search covered ACM, IEEE Xplore and Scopus up to February 2026. Studio reports, preprints and workshop papers without proceedings are left out, so systems such as [PUBG Ally](2026-09-24-krafton-pubg-ally.md) do not appear, and those already answer in about a second and a half.
 - The abstract calls 60% and 69% "near-universal".
 - No reviewed paper gives cost at scale. The example of one million daily players and 50 million calls a day is the authors' own illustration.
 - Latency figures come from different tasks and model generations and cannot be ranked.

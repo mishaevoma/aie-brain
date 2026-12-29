@@ -44,7 +44,7 @@ concepts: [embodied-control]
 
 - Progress is counted in prompting iterations. The paper gives no run time and no dollar total; it says that GPT-4 cost 15 times as much as GPT-3.5.
 - Easier than live play: text state instead of vision, and the inventory survives death.
-- Nothing describes how a skill is corrected or removed later. [Programmatic Skill Networks](https://arxiv.org/abs/2601.03509) (January 2026) reports that a flat library like this one loses earlier skills as it grows.
+- Nothing describes how a skill is corrected or removed later. [Programmatic Skill Networks](2026-01-07-shi-programmatic-skill-networks.md) (January 2026) reports that a flat library like this one loses earlier skills as it grows.
 - In the tool-progress table the library made little difference up to iron tools (21 against 29 iterations, with wide spread).
 - Generated code runs with the rights of the process. The paper does not discuss sandboxing in its main text.
 - Main text of version 2 (October 2023) read in full, appendices sampled. Dated by arXiv version 1.

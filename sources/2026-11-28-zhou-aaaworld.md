@@ -45,5 +45,5 @@ concepts: [bot-evaluation, eval-validity]
 - Small scenes, played briefly. Nothing here measures retention, multiplayer or a full game.
 - The revision result rests on 15 tasks and GPT-6 Astra alone. Some final raters had also given feedback. Without them the lead over the automatic loop is 3.67 and 5.01 points.
 - A famous game is a harsh yardstick, so read the 40% as relative.
-- No contradiction with [GameGen-Verifier](https://arxiv.org/abs/2605.07442) (May 2026), which checks whether rules work. This paper asks how good the game is.
+- No contradiction with [GameGen-Verifier](2026-05-08-jia-gamegen-verifier.md) (May 2026), which checks whether rules work. This paper asks how good the game is.
 - Version 2 (16 December 2026) was read: main text in full, most of the appendix. Dated by version 1.

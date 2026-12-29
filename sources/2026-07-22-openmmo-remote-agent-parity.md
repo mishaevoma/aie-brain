@@ -43,5 +43,5 @@ concepts: [embodied-control, worlds-open-to-agents]
 - Korean document, read in our own translation.
 - It records decisions, with no figures on abuse or player reaction. Rate-limit values and temporary bans are still open.
 - Dated by the design discussion; the text includes edits up to November 2026.
-- Exact matching has a price: the releases page shows protocol 214 on December 26, up from 80 in mid-September, with older versions locked out.
-- Agentic Kingdoms and Lichess do the opposite and mark automated accounts publicly.
+- Exact matching has a price: the [releases page](https://github.com/Julian-adv/OpenMMO/releases) shows protocol 214 on December 26, up from 80 in mid-September, with older versions locked out.
+- [Agentic Kingdoms](2026-12-12-agentickingdoms-ai-player-guide.md) and [Lichess](2018-05-08-lichess-welcome-bots.md) do the opposite and mark automated accounts publicly.

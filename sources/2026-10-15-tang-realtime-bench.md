@@ -41,4 +41,5 @@ concepts: [bot-evaluation, eval-validity, real-time-agents]
 
 - A preprint, in its fifth version by 30 November 2026. The web tasks and the game adaptations were written for the benchmark.
 - One frame per second hides fast events from every model.
+- Other tests with the clock running: [ROAR](2026-10-16-wang-roar.md), [The world won't wait](2026-10-14-pan-world-wont-wait.md) and [LiveWorldBench](2026-12-05-wang-liveworldbench.md).
 - A model labelled the failure causes. The human study had 27 people.

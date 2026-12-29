@@ -44,5 +44,5 @@ concepts: [ai-directors]
 - An early GPT-4, simulated players, one light rule set, and functions written by hand for this game.
 - Against dice alone no gain is significant, so the dice tool may bring most of the benefit.
 - The authors doubt their own measure of rule-keeping: plain chat corrects players often, rightly or wrongly, and raters reward it.
-- The gap has not closed by itself. [NCP-Bench](https://arxiv.org/abs/2608.08160) (August 2026) finds that newer models still contradict recorded facts in long stories.
+- The gap has not closed by itself. [NCP-Bench](2026-08-08-ma-ncp-bench.md) (August 2026) finds that newer models still contradict recorded facts in long stories.
 - Date is arXiv version 1. Main text read in full, appendices in part.

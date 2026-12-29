@@ -44,5 +44,5 @@ concepts: [learned-game-agents]
 - The company evaluates its own closed model. The paper gives no latency, serving cost or amount of training data.
 - The authors list long tasks, short memory, precise control and visual understanding as open problems.
 - Dated by arXiv version 1; the announcement was on 13 November 2025. Main text read in full, appendices sampled.
-- A rival [November 2026 paper](https://arxiv.org/abs/2611.18397) lists SIMA 2 as not real-time, while DeepMind presents it as interactive.
+- A rival [November 2026 paper](2026-11-13-mihoyo-gamer-real-time-game-agent.md) lists SIMA 2 as not real-time, while DeepMind presents it as interactive.
 - In [August 2026](https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/) DeepMind announced research on an offline copy of EVE Online. No shipped product built on SIMA was found.

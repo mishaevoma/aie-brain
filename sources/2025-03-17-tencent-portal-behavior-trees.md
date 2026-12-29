@@ -41,7 +41,7 @@ concepts: [embodied-control, real-time-agents]
 ## Caveats
 
 - Marked as work in progress and written by the platform's owner. The claim of thousands of games rests on internal tests; the paper shows nine.
-- No comparison with hand-built trees or trained agents, no win rate, and no figure for how often a tree failed to parse. For failure rates see robot studies such as BTGenBot-2 (2026).
+- No comparison with hand-built trees or trained agents, no win rate, and no figure for how often a tree failed to parse. For failure rates see robot studies such as [BTGenBot-2](https://arxiv.org/abs/2602.01870) (2026).
 - The tactical ratings come from a vision-language model, which is also the source of the feedback being tested.
 - The paper describes a deployment path. It does not say that players met these bots in live games.
 - Dated by arXiv version 1, the version read, with the prompt template in the appendix.

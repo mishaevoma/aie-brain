@@ -44,6 +44,6 @@ concepts: [classical-game-ai, embodied-control]
 
 - Vendor documentation that claims high performance and gives no figures.
 - Epic's [Behavior Tree page](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine-overview), with the same date, says Unreal's trees are event-driven and do not walk the whole tree every tick, so the contrast is weaker inside Unreal than it sounds.
-- No Epic statement was found that StateTree replaces Behavior Tree. Third-party posts say so. One, from a seller of StateTree templates (StraySpark, April 2026, Unreal 5.7), reports 0.011 ms against 0.042 ms per agent per tick.
+- No Epic statement was found that StateTree replaces Behavior Tree. Third-party posts say so. One, from a seller of StateTree templates ([StraySpark](https://www.strayspark.studio/blog/state-tree-vs-behavior-tree-ue5-7-migration-2026), April 2026, Unreal 5.7), reports 0.011 ms against 0.042 ms per agent per tick.
 - The 5.9 release notes (10 December 2026) add a forced transition that skips enter conditions.
 - The advice on models is this brain's reading. The date is the page's, and the page is updated in place.

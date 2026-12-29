@@ -40,8 +40,8 @@ concepts: [ai-directors]
 ## Caveats
 
 - Read from a session page and a university record. The talk of 10 November 2026 and the promised paper were not found, so detection methods and results after the redesign are unknown.
-- The research was run together with the studio that makes both games, which were still in development in March. Press reports say the money was public.
+- The research was run together with the studio that makes both games, which were still in development in March. [Press reports](https://wccftech.com/genai-study-conducted-by-studio-making-game-with-ai-powered-npcs-claims-96-of-players-enjoy-ai-powered-npcs/) say the money was public.
 - Play lasted 20 minutes per person, and no version without AI is mentioned. It says nothing about how long interest lasts.
-- Press reports give 95% or 96% for enjoyment.
-- A separate University of Southern Denmark study (64 participants, four dialogue versions of one game) found that fully open conversation raised time spent talking and interest in the characters, but not time spent on the rest of the game.
+- Press reports give [95%](https://www.pcgamer.com/software/ai/company-that-makes-generative-ai-powered-npcs-reports-that-95-percent-of-players-enjoy-their-generative-ai-powered-npcs) or [96%](https://wccftech.com/genai-study-conducted-by-studio-making-game-with-ai-powered-npcs-claims-96-of-players-enjoy-ai-powered-npcs/) for enjoyment.
+- A separate [University of Southern Denmark study](https://www.sdu.dk/en/forskning/sdumetaverselab/news/when-npcs-talk-back) (64 participants, four dialogue versions of one game) found that fully open conversation raised time spent talking and interest in the characters, but not time spent on the rest of the game.
 - Dated by the session page.

@@ -45,8 +45,8 @@ concepts: [classical-game-ai]
 
 ## Caveats
 
-- Gives no CPU time, plan length or planning rate. A later chapter (Jacopin, Game AI Pro 2, 2015) puts such planners at under one plan per second per character, with plans of at most four actions.
+- Gives no CPU time, plan length or planning rate. A [later chapter](http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter13_Optimizing_Practical_Planning_for_Game_AI.pdf) (Jacopin, Game AI Pro 2, 2015) puts such planners at under one plan per second per character, with plans of at most four actions.
 - Planning covered individuals only. Squad logic was ad hoc, and the author names hierarchical task networks as the next step.
-- Other teams later dropped planners because designers found them opaque or wanted more direct control (Merrill, 2013; Zubek, 2017).
+- Other teams later dropped planners because designers found them opaque or wanted more direct control ([Merrill, 2013](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter10_Building_Utility_Decisions_into_Your_Existing_Behavior_Tree.pdf); [Zubek, 2017](http://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter34_1000_NPCs_at_60_FPS.pdf)).
 - Written by the system's author. The remarks on models are this brain's reading.
 - Read from a university-hosted copy. The session day was not found, so the date is the first day of GDC 2006 (20 to 24 March).

@@ -44,6 +44,7 @@ concepts: [learned-game-agents]
 ## Caveats
 
 - One practitioner's experience, not a controlled study. Two of the six chapters and a section of a third are marked unfinished.
+- Read: all six chapters. Scale is in [intro](https://github.com/ZealanL/RLGym-PPO-Guide/blob/main/intro.md), hardware in [learner settings](https://github.com/ZealanL/RLGym-PPO-Guide/blob/main/learner_settings.md), reaction time and playing style in [making a good bot](https://github.com/ZealanL/RLGym-PPO-Guide/blob/main/making_a_good_bot.md); the others are [rewards](https://github.com/ZealanL/RLGym-PPO-Guide/blob/main/rewards.md), [graphs](https://github.com/ZealanL/RLGym-PPO-Guide/blob/main/graphs.md) and [visualizing](https://github.com/ZealanL/RLGym-PPO-Guide/blob/main/visualizing.md).
 - Dated by the last commit, 14 July 2024. Tools have moved on since.
 - At the sample speed one billion steps take about two days (this note's arithmetic), so tens of billions take weeks.
 - Some bots of this kind are used to cheat in ranked matches, which the same author [acknowledges and opposes](https://github.com/ZealanL/RocketSim). The studio made [anti-cheat software mandatory](https://www.rocketleague.com/news/easy-anti-cheat-comes-to-rocket-league-on-pc-today?lang=en) for online PC play in April 2026.

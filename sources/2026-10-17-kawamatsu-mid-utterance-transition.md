@@ -48,4 +48,5 @@ concepts: [group-conversation]
 
 - Simulated on recorded matches, in Japanese, with two judges. The best result was not statistically different from the next.
 - The character interrupts itself here. Yielding to a person who starts to speak is another problem.
+- The authors' [earlier system](2026-06-11-kawamatsu-parallel-commentary.md) (June 2026) always finished a line before starting the next.
 - The date is the first day of the conference.

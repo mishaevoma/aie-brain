@@ -43,5 +43,6 @@ concepts: [real-time-agents]
 
 - 24 out of 100 is still weak play. The paper shows a gain, not a good player.
 - Ten test tasks per game, three runs each. Budgets were not matched with the methods it was compared with.
+- Other tests with the clock running: [Realtime-Bench](2026-10-15-tang-realtime-bench.md), [ROAR](2026-10-16-wang-roar.md) and [LiveWorldBench](2026-12-05-wang-liveworldbench.md).
 - Structured text only, no pictures. It needs states that can be saved and replayed.
 - Read: main text and the first appendix tables. The page header carries an older date; dated by the first arXiv version.

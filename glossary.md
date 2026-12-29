@@ -148,6 +148,7 @@ One line per term. The linked page has the detail and the sources.
 - **Proactive agent** — An agent that starts itself from events and schedules and decides when to involve a person. [Background agents](concepts/background-agents.md)
 - **Programmatic tool calling** — The model calls tools from code in a sandbox, and intermediate results stay out of context. [Tool design](concepts/tool-design.md)
 - **Progressive disclosure** — Loading context in layers: metadata, then body, then linked files. [Skills](concepts/skills.md)
+- **Prompt caching** — The provider keeps what it computed for the unchanged start of a prompt, so that the next call with the same start costs less. [Context engineering](concepts/context-engineering.md)
 - **Prompt injection** — An attack in which content the agent reads carries instructions for it. [Permissions and sandboxing](concepts/sandboxing-and-permissions.md)
 - **Property test** — State something that must always hold and generate many inputs against it. [Verification](concepts/verification.md)
 - **Rainbow deployment** — Shifting traffic gradually between versions running side by side, so running agents are not cut off. [Running agents in production](concepts/production-operations.md)

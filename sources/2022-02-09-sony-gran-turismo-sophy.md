@@ -43,5 +43,5 @@ concepts: [learned-game-agents]
 ## Caveats
 
 - Agents were trained per car and track combination, could not change gears, traction control or brake balance, and had weak strategy.
-- Published by the console maker's own lab. Read from the author copy of the paper; the extended-data figures were sampled.
+- Published by the console maker's own lab. Read from the [author copy](https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/nature22.pdf) of the paper; the extended-data figures were sampled.
 - **What shipped is different (from other sources).** A one-month trial in Gran Turismo 7 ended in [March 2023](https://ai.sony/blog/from-research-to-deployment-in-one-year-gt-sophy-is-now-available-to-all-gt7-players). Sophy 2.0 arrived in [November 2023](https://ai.sony/articles/sonyai022). Players [choose it](https://www.gran-turismo.com/gb/news/00_4176595.html) as the rival in the race menu. Its makers [describe](https://www.gtplanet.net/how-sophy-2-0-is-different-20231214/) one network for hundreds of cars, deliberately not superhuman, that errs on purpose and is tuned in a loop with the studio's experts. In December 2026, [update 1.73](https://www.gran-turismo.com/au/news/00_1944258.html) opened version 3.0 to the whole game.

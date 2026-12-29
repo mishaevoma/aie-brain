@@ -40,7 +40,7 @@ concepts: [group-conversation]
 
 ## Caveats
 
-- The labels favour speaking up on purpose, so that chances are not missed. A large model that holds back is therefore marked wrong. A [study from the same month](https://arxiv.org/abs/2603.11409) with other labels finds that prompted models talk too much.
+- The labels favour speaking up on purpose, so that chances are not missed. A large model that holds back is therefore marked wrong. A [study from the same month](2026-03-12-bhagtani-speak-or-stay-silent.md) with other labels finds that prompted models talk too much.
 - The text says that no large model exceeded 67% on timing. The table shows 73.66% for one of them.
 - Text chat only. Several agents in one chat were not tried.
 - Reply quality (4.72 of 5) was scored by GPT-4.

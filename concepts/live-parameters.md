@@ -22,7 +22,6 @@ A changed number is a deployment. Over three months at Facebook, 16% of high-imp
 - Check your platform for this. The Roblox pages show types but no ranges and no validators, so put a service of your own in front. [Roblox configs, Dec 2026](../sources/2026-12-18-roblox-experience-configs.md)
 - Make drafting and publishing two steps, and send the hash of the draft you read with every edit, so that an agent cannot overwrite a person's. On Roblox only publishing requires that hash, and one permission covers both steps. [Roblox configs, Dec 2026](../sources/2026-12-18-roblox-experience-configs.md)
 - Treat an empty or missing filter as an error, never as "all", and return the number of objects a bulk change will touch. At Cloudflare a clean-up job with an empty filter withdrew about 1,100 customer address ranges. [Empty filter, Feb 2026](../sources/2026-02-21-cloudflare-empty-filter-prefix-outage.md)
-
 - List the values that no agent may touch. Helldivers 2 leaves the outcome to the players. [Helldivers 2, Feb 2024](../sources/2024-02-29-windowscentral-helldivers-game-master.md) Left 4 Dead leaves the strength of its enemies to a setting they pick. [Left 4 Dead, Oct 2009](../sources/2009-10-27-booth-left-4-dead-ai-systems.md) This brain's reading: add whatever the agent is judged by, and the worth of what people already own.
 
 **Release it in steps**
@@ -52,7 +51,7 @@ A changed number is a deployment. Over three months at Facebook, 16% of high-imp
 ## Where sources disagree
 
 - **Swap or restart?** The author of an Erlang tutorial, which upgrades a small game while people play it, called live upgrades a last resort in 2011 and defended them in 2020, because restarts cost draining and lost state. [Hot code, Sep 2011](../sources/2011-09-09-hebert-leveling-up-process-quest.md)
-- **Block or advise?** Google's method obeys the rule. [Canarying, Jul 2018](../sources/2018-07-26-google-canarying-releases.md) Roblox tells the owner about early harm and leaves the decision to them. [Roblox configs, Dec 2026](../sources/2026-12-18-roblox-experience-configs.md)
+- **Block or advise?** In Google's method the rule decides. [Canarying, Jul 2018](../sources/2018-07-26-google-canarying-releases.md) Roblox tells the owner about early harm and leaves the decision to them. [Roblox configs, Dec 2026](../sources/2026-12-18-roblox-experience-configs.md)
 - **May an agent publish?** Firebase offers a tool for it, with the user's approval, and the first version of Metaplay's tools has none. (Both are named in the note on [Roblox configs, Dec 2026](../sources/2026-12-18-roblox-experience-configs.md).) This brain found no published case, up to December 2026, of a language model tuning a live game's rules without a person deciding each change. The nearest is SpaceMolt, where a person asked for one more weapon slot on a ship, an agent changed the setting and a person merged it. [Bug bot, Oct 2026](../sources/2026-10-06-spacemolt-bug-bot-got-smaller.md)
 
 ## Related

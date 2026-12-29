@@ -49,5 +49,5 @@ concepts: [classical-game-ai]
 
 - No milliseconds, plan sizes or authoring hours. "Considerably faster" compares two systems from one studio.
 - The planner cannot find a route nobody wrote, a limit the overview chapter of the same book points out.
-- Guerrilla's planner, used from Killzone 2 to Horizon Forbidden West, does not simulate effects on world state. It passes expected results along in variables (talk, 2024).
+- Guerrilla's planner, used from Killzone 2 to Horizon Forbidden West, does not simulate effects on world state. It passes expected results along in variables ([talk, 2024](https://guerrilla-games.com/read/htn-planning-in-decima)).
 - The points about models are this brain's reading. The date is the book's in Crossref; the publisher's site says September 2013.

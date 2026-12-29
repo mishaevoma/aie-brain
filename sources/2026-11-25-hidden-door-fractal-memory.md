@@ -37,6 +37,6 @@ concepts: [persistent-characters]
 
 ## Caveats
 
-- Vendor post with no benchmark or cost figures.
+- Vendor post with no benchmark or cost figures. The harness around it is in [A time-traveling narrative harness](2026-10-16-hidden-door-fast-slow-harness.md).
 - It covers one party of players inside an authored story. A persistent world with many simultaneous players has no single plot to rank relevance by.
 - The point about privacy between players is this note's extension.

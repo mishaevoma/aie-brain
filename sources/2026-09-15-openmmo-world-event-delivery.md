@@ -47,4 +47,4 @@ concepts: [worlds-open-to-agents]
 - Production load was not measured; test counts show correctness, not capacity.
 - The date is that of the first implementation; the text read includes later changes, among them protocol 83.
 - 32 m suits this game's camera and density.
-- It covers delivery to the client, not how the agent batches events for the model.
+- It covers delivery to the client. How the game's own characters queue events for the model is in [their plan](2026-11-02-openmmo-npc-agent-client.md), and the rules for agents from outside are in [equal access](2026-07-22-openmmo-remote-agent-parity.md).

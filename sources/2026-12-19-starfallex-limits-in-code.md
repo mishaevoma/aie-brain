@@ -41,6 +41,6 @@ concepts: [live-world-scripting]
 
 ## Caveats
 
-- Read: the files for limits and permissions and the README, as of the commit of 19 December 2026. Not read: the rest of the code.
+- Read, as of the commit of 19 December 2026: the README, the time and memory limits in [`instance.lua`](https://github.com/thegrb93/StarfallEx/blob/e0113c2c7ed3d557e196f43c292b1701c2f1d8e5/lua/starfall/instance.lua), the bursts for [props](https://github.com/thegrb93/StarfallEx/blob/e0113c2c7ed3d557e196f43c292b1701c2f1d8e5/lua/starfall/libs_sv/prop.lua) and [messages](https://github.com/thegrb93/StarfallEx/blob/e0113c2c7ed3d557e196f43c292b1701c2f1d8e5/lua/starfall/libs_sh/net.lua), the powers over [players](https://github.com/thegrb93/StarfallEx/blob/e0113c2c7ed3d557e196f43c292b1701c2f1d8e5/lua/starfall/libs_sv/players.lua) and the [permission code](https://github.com/thegrb93/StarfallEx/blob/e0113c2c7ed3d557e196f43c292b1701c2f1d8e5/lua/starfall/permissions/core.lua). Not read: the rest of the code.
 - Defaults only. Server owners change them, and nothing here shows what large servers use.
 - Averages allow a short burst to pass, so one tick can still run long.

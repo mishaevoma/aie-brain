@@ -46,5 +46,5 @@ concepts: [long-running-agents, memory, world-perception]
 - The Crystal control is weak: 763 turns spread over three plays from the beginning, ended when credits ran out.
 - The game was a Chinese fan translation, which is harder to read.
 - The author infers Anthropic's harness from public clues. The launch page could not be opened for this note.
-- It pulls against [The Making of Gemini Plays Pokémon](https://blog.jcz.dev/the-making-of-gemini-plays-pokemon) (August 2025), where text from game memory was judged necessary. The models are over a year apart.
+- It pulls against [The Making of Gemini Plays Pokémon](2025-08-13-zhang-making-of-gemini-plays-pokemon.md) (August 2025), where text from game memory was judged necessary. The models are over a year apart.
 - Dated from page metadata.

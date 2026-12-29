@@ -42,5 +42,5 @@ concepts: [persistent-characters]
 
 - Company figures, without latency, hardware or quality data.
 - The attention changes require training your own model. Routing, state reuse and append-only prompts do not.
-- The company later stopped building its own foundation models. A [court filing of October 2026](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf) says that it moved to open-weight models and cheaper GPUs, and that compute was still its largest cost.
-- The original address now shows a blog index, so the Internet Archive copy was read. Dated by the page's metadata.
+- The company later stopped building its own foundation models. A [court filing of October 2026](2026-10-13-characterai-first-day-declaration.md) says that it moved to open-weight models and cheaper GPUs, and that compute was still its largest cost.
+- The original address now shows a blog index, so the [Internet Archive copy](https://web.archive.org/web/20240625000000/https://research.character.ai/optimizing-inference/) was read. Dated by the page's metadata.

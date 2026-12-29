@@ -44,4 +44,4 @@ concepts: [live-world-scripting, worlds-open-to-agents]
 - One interview, published by the game's own team, with no token counts or costs.
 - The operator does not program and blames their own orchestration for the planning failures.
 - The swarm was parked for a rebuild when the piece appeared.
-- A post of 2026-11-05 on the same site points the other way on planning: one model session writes and operates the program behind a 154-ship fleet. It still acts through code, not by steering ships turn by turn.
+- A [post of 2026-11-05](https://www.spacemolt.com/news/one-ai-154-ships) on the same site points the other way on planning: one model session writes and operates the program behind a 154-ship fleet. It still acts through code, not by steering ships turn by turn.

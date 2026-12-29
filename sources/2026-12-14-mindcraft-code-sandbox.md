@@ -43,6 +43,7 @@ concepts: [live-world-scripting, sandboxing-and-permissions]
 
 ## Caveats
 
+- The research built on this framework is in [MineCollab](2025-04-24-white-minecollab.md).
 - Read: release notes, README, the sandbox, membrane, coder and action-manager files, and the related commits. Not read: the rest of the code.
 - The release notes do not explain the holes. The account above comes from the diffs and the [membrane commit](https://github.com/mindcraft-bots/mindcraft/commit/af356c66d980be66beff28c25120ff32299fbdfa). No real attack is reported.
 - There is no time limit by default. By our reading, a loop that never waits would also block the timer meant to stop it.

@@ -44,4 +44,4 @@ concepts: [real-time-agents]
 - Written in 2013 about search and storage inside one company's data centres. Applying it to model calls is this brain's reading.
 - Hedging works only when replicas are not slow for the same reason. A provider-wide incident slows both calls.
 - A duplicated model call costs a full prompt, far more than a duplicated disk read, and can miss the prompt cache.
-- The issue is dated February 2013 without a day; the first of the month is used here. The text read was the author-hosted PDF.
+- The issue is dated February 2013 without a day; the first of the month is used here. The text read was the [author-hosted PDF](https://www.barroso.org/publications/TheTailAtScale.pdf).

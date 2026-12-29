@@ -45,3 +45,4 @@ concepts: [embodied-control, group-conversation, persistent-characters, real-tim
 - Korean document, read in our own translation. It is undated; the date is the latest one in the text.
 - It gives settings and no results: nothing on cost, on typical waits or on what players think.
 - Ten seconds for a turn through a coding agent is slow for talk. The program can also call model APIs directly. The one sample log line shows 1.83 seconds and does not say through which route.
+- Which events reach a client at all is in [the delivery range](2026-09-15-openmmo-world-event-delivery.md).

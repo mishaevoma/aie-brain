@@ -42,7 +42,7 @@ concepts: [bot-movement-and-sensing]
 ## Caveats
 
 - No timings. The point mass cannot skid and can turn on the spot, as the paper says.
-- Later practice disagrees on summed forces for single characters: F1 2011 (described in 2015) and Havok's 2026 survey score candidate directions instead and keep sums for flocks.
+- Later practice disagrees on summed forces for single characters: F1 2011 ([described in 2015](http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter18_Context_Steering_Behavior-Driven_Steering_at_the_Macro_Scale.pdf)) and [Havok's 2026 survey](2026-03-12-havok-character-navigation.md) score candidate directions instead and keep sums for flocks.
 - Two traps in the printed formulas: the seek example subtracts in the opposite order to its own description, while the arrival example is right; and the motion update has no time step, so values tuned at one tick rate do not carry over.
 - Read from the Internet Archive copy. Figures were not viewed and the reference list was only sampled.
 - Dated by the paper's revision history: presented on 19 March 1999, web version edited until May.

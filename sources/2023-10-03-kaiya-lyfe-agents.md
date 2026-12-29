@@ -40,8 +40,8 @@ concepts: [persistent-characters]
 
 ## Caveats
 
-- The comparison with the Stanford agents is a guess built on guesses: a total of $2,000, 16 waking hours per game day and a game clock ten times faster than real time. The abstract claims 10 to 100 times cheaper, the introduction 30 to 100.
-- One of the three affiliations is a start-up. Four of the authors are also listed as contributors to [Project Sid](https://arxiv.org/abs/2411.00114) (October 2024), which keeps the idea of a central controller.
+- The comparison with the [Stanford agents](2023-04-07-park-generative-agents.md) is a guess built on guesses: a total of $2,000, 16 waking hours per game day and a game clock ten times faster than real time. The abstract claims 10 to 100 times cheaper, the introduction 30 to 100.
+- One of the three affiliations is a start-up. Four of the authors are also listed as contributors to [Project Sid](2024-10-31-altera-project-sid.md) (October 2024), which keeps the idea of a central controller.
 - Custom scenarios with widely spread results. The town has few usable objects, so this says little about physical tasks.
 - Prices and models of 2023. The dollar figure is out of date.
 - Main text read in full, appendices A, B, C, E and F read, D and G in part.

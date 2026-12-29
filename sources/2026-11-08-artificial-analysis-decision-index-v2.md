@@ -18,7 +18,7 @@ concepts: [real-time-agents]
 ## What it says
 
 - **What is compared.** Decision models take a state and fixed options and return a probability for each option. Language models get the same tasks as structured output. An independent benchmarking firm ran it.
-- **Speed.** Median time per task: Celeris-1.1 56 ms, Elephant 9B 70 ms, Jev 1.14 92 ms, Drex Max v1.1 275 ms. Claude Haiku 5.5 at maximum effort took 32.65 s and GPT-6 Luna at maximum 11.34 s.
+- **Speed.** Time per task: Celeris-1.1 56 ms, Elephant 9B 70 ms, Jev 1.14 92 ms, Drex Max v1.1 275 ms. Claude Haiku 5.5 at maximum effort took 32.65 s and GPT-6 Luna at maximum 11.34 s.
 - **Cost of a million tasks.** $14 for Celeris, $102 for Drex Max, $859 for Clef; $1,530 for Luna and $6,240 for Haiku. Some services bill the input once for all questions about a document, others once per question, which made GLiDE v1.2 nearly 8 times as expensive as Drex Max.
 - **Score.** Three decision models reached 72 to 73. The two language models led with 76 and 77.
 - **Errors compound.** Drex Max got 97% of single answers right on documents with 15 questions, yet only 63% of documents entirely right. Haiku managed 99% and 92%.
@@ -41,6 +41,7 @@ concepts: [real-time-agents]
 ## Caveats
 
 - Tasks are documents, tool choice and knowledge, not games.
-- The ranking moves fast. The live page for version 2.1, read on 29 December 2026, put six decision models above Haiku at maximum effort (76.5), led by Drex Max v2.5 with 80.7 at 134 ms. The decision models on it took from 61 ms (Celeris-1.1) to 360 ms (Drex Max v1.2) per task.
+- The ranking moves fast. The [live page](https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index) for version 2.1, read on 29 December 2026, put six decision models above Haiku at maximum effort (76.5), led by Drex Max v2.5 with 80.7 at 134 ms. The decision models on it took from 61 ms (Celeris-1.1) to 360 ms (Drex Max v1.2) per task.
+- The article does not say how its time per task is averaged. The live page takes the median within each evaluation and averages those medians by the index's weights.
 - Maximum effort is the slowest setting. At low effort the same page gives 3.0 s for Haiku and 4.4 s for Luna.
 - 45% of the index is private data, and the article does not say where calls were made from.

@@ -38,6 +38,6 @@ concepts: [live-world-scripting]
 
 ## Caveats
 
-- Published during the alpha test and labelled as subject to change. Later patches (12.0.1 to 12.2.0) adjusted many of the conditions.
+- Published during the alpha test and labelled as subject to change. Later patches (12.0.1 to 12.2.0) adjusted many of the conditions; the [community reference](https://warcraft.wiki.gg/wiki/Secret_Values) lists the changes. Patch 12.1.0 has [its own note](2026-06-18-blizzard-wow-aura-containers.md).
 - The details of enforcement come from the community reference, of which the main rules and the table of conditions were read.
 - Client-side interface scripts, not server-side world scripts.

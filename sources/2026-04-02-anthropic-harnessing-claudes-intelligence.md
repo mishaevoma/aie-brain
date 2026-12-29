@@ -42,4 +42,4 @@ All figures are the vendor's own, on its own models.
 - A vendor's account of its own models, without method or number of runs.
 - The game comparison sets one run beside another. It shows models, not harnesses: the memory folder was the same idea in both.
 - No latency figures, and nothing about worlds that keep running.
-- The advice on resets disagrees with [The Making of Gemini Plays Pokémon](https://blog.jcz.dev/the-making-of-gemini-plays-pokemon) (August 2025), where a reset every 100 turns ended the loops of an earlier model.
+- The advice on resets disagrees with [The Making of Gemini Plays Pokémon](2025-08-13-zhang-making-of-gemini-plays-pokemon.md) (August 2025), where a reset every 100 turns ended the loops of an earlier model.

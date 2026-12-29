@@ -57,7 +57,7 @@ Detail: [showing a world to a model](../concepts/world-perception.md).
 
 ## 6. Let it talk, and mostly let it wait
 
-- Aim for about a second to the first word, and accept two (this brain's reading). Epic measured a median of 1 second for its hosted characters in internal tests. [Fortnite conversations, Dec 2026](../sources/2026-12-07-epic-fortnite-llm-conversations.md)
+- Aim for about a second to the first word, and accept two (this brain's reading). Epic measured a median of 1 second for its hosted characters in internal tests. [Fortnite's model change, Nov 2026](../sources/2026-11-30-epic-npc-dialogue-model-switch.md)
 - Decide whether to speak apart from what to say, with silence as a normal answer. [GroupGPT, Mar 2026](../sources/2026-03-01-shen-groupgpt.md)
 - Put a name on every line the model reads. [MP-Bench, Sep 2026](../sources/2026-09-11-shih-mp-bench.md)
 - Limit in code how long agents may answer each other. [Bounded autonomy, Apr 2026](../sources/2026-04-06-kotoko-bounded-autonomy.md)

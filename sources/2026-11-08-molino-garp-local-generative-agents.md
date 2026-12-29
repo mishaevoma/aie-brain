@@ -45,4 +45,4 @@ concepts: [group-conversation, persistent-characters]
 
 - No human raters, no test of each part alone, no comparison of model sizes. The authors sell this technology.
 - The largest scene has about 20 characters, and its frame rate was not measured. No player takes part in the reported tests.
-- The cost table compares different set-ups and is an estimate: about $0.04 per character and simulated hour with GPT-4.1 nano in the cloud. At the default speed, 300 times real time, a simulated hour lasts 12 real seconds. A real hour would then cost about $12 (this note's arithmetic).
+- The cost table compares different set-ups and is an estimate: about $0.04 per character and simulated hour with GPT-4.1 nano in the cloud. At the default speed, 300 times real time, a simulated hour lasts 12 real seconds. A character would then cost about $12 per real hour (this note's arithmetic).

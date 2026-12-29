@@ -43,3 +43,4 @@ concepts: [real-time-agents]
 - A preprint. Three trials per task show only large differences, and robots are simulated.
 - One interface only: screenshots and a mouse. Structured state, typed choices and streaming models were not tested here and are promised for the next version, so this says little about agents that read game state directly.
 - Coding agents assigned the failure causes.
+- Other tests with the clock running: [Realtime-Bench](2026-10-15-tang-realtime-bench.md), [ROAR](2026-10-16-wang-roar.md) and [The world won't wait](2026-10-14-pan-world-wont-wait.md).

@@ -47,4 +47,5 @@ concepts: [live-world-scripting]
 - The date is the page's first commit in the public documentation repository. The text comes from the older Second Life Wiki, so the rules are older.
 - Experience, [teleport](https://create.secondlife.com/script/lsl-reference/functions/llteleportagent/), [push](https://create.secondlife.com/script/lsl-reference/functions/llpushobject/) and [controls](https://create.secondlife.com/script/lsl-reference/functions/lltakecontrols/) facts come from sibling pages of the same reference, not from this page.
 - The page does not say which powers are owner-only, or what abuse led to each rule. The older wiki, which may, refused automated reading.
+- How much a script may create is a separate limit: see [Grey Goo Fence](2006-05-10-linden-grey-goo-fence.md).
 - Reference text only: no evidence on whether people read the dialogs.

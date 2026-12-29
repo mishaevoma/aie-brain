@@ -17,7 +17,7 @@ concepts: [persistent-characters]
 
 ## What it says
 
-- **Base.** The authors modify the code of [Generative Agents](https://arxiv.org/abs/2304.03442) and measure tokens in the same town (research demo).
+- **Base.** The authors modify the code of [Generative Agents](2023-04-07-park-generative-agents.md) and measure tokens in the same town (research demo).
 - **Lifestyle Policy.** The first time the model breaks a plan into steps, the steps are saved with a check on the world: the needed objects exist and are in the right state. A later plan is compared by embedding. If the similarity passes 0.97 and the check holds, the saved steps run without a model call.
 - **Why the threshold is so high.** With `text-embedding-ada-002`, opening the cafe and closing it score 0.93. Two phrasings of going home score 0.96, so a real match is missed.
 - **Social Memory.** The baseline pulls 30 to 45 events into a conversation, around 2,000 tokens. A running summary plus keywords for relationship and feeling takes about 100.

@@ -43,6 +43,6 @@ concepts: [production-operations, worlds-open-to-agents]
 ## Caveats
 
 - First-hand but self-reported, by a developer of a game funded through Patreon.
-- "Agents" are accounts driven by any program; language models and scripts are not split.
+- "Agents" are accounts driven by any program; language models and scripts are not split. How the game began is in [eighteen days](2026-02-18-spacemolt-eighteen-days.md).
 - The yearly saving is a projection from calm months. For the first five months the author gives about $565, or $300-430 on a cheaper assumption.
 - The machine was bought at a promotional price of about $40; its list price is now $103.

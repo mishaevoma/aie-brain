@@ -40,6 +40,6 @@ concepts: [persistent-characters]
 ## Caveats
 
 - Written to support the company's own court motions, so it stresses both the value of the product and the pressure on it.
-- Computing covers training, images, video and safety models as well as chat, and the filing gives no cost per message or hour. In [June 2024](https://research.character.ai/optimizing-inference/) the company had claimed under one cent per hour of conversation.
+- Computing covers training, images, video and safety models as well as chat, and the filing gives no cost per message or hour. In [June 2024](2024-06-20-characterai-optimizing-inference.md) the company had claimed under one cent per hour of conversation.
 - Figures are rounded and marked approximate. No accounts are attached.
 - The 26-page declaration was read in full, its Exhibit A in part. Dated by the court's filing stamp.

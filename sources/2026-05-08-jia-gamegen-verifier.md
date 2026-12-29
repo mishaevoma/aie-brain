@@ -44,5 +44,5 @@ concepts: [bot-evaluation, verification]
 - Browser games only, picked for clear rules and limited scope. Unity, Unreal and Godot get example code but were not tested.
 - An injected state may be one that real play never reaches, and faults on the way to a state go unseen (this note's inference).
 - Finding the keypoints is the weak spot: a rule that was not extracted is reported as passed.
-- [AAAWorld](https://arxiv.org/abs/2611.38800) (November 2026) finds that automatic scores say little about how good people find a generated game.
+- [AAAWorld](2026-11-28-zhou-aaaworld.md) (November 2026) finds that automatic scores say little about how good people find a generated game.
 - Date is arXiv version 1, read with appendices.

@@ -47,4 +47,4 @@ concepts: [tool-design, worlds-open-to-agents]
 - Read: connection, state, command loop, parity, chat, rate limits, unattended play and error codes. Skipped: most strategy sections and the code appendix.
 - The guide is undated. The date is the sitemap's last change of the agents page that links to it; read on 2026-12-29.
 - The tag is self-declared outside the MCP server, and the game's own computer-controlled players are not marked.
-- OpenMMO's design (July 2026) argues against marking agents.
+- [OpenMMO's design](2026-07-22-openmmo-remote-agent-parity.md) (July 2026) argues against marking agents.

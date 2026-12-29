@@ -43,6 +43,6 @@ concepts: [live-world-scripting]
 ## Caveats
 
 - Read: every Blizzard post on the page, 18 June to 4 August 2026. Not read: the long tables of changed functions. The final build is dated 27 August 2026.
-- The page is a community copy of official posts. The policy itself is explained in Blizzard's [November 2025 article](https://worldofwarcraft.blizzard.com/en-gb/news/24246290), written before this redesign.
+- The page is a community copy of official posts. The policy itself is explained in Blizzard's [November 2025 article](https://worldofwarcraft.blizzard.com/en-gb/news/24246290), written before this redesign, and in the [October note](2025-10-23-blizzard-midnight-combat-addons.md).
 - The threat is a player automating their own play, not harm to other people.
 - No figures are given for exploits, performance or lost add-ons.

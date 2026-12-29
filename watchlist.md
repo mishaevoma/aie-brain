@@ -54,7 +54,7 @@ For agents in games and live worlds:
 | Game AI Pro | http://www.gameaipro.com | Free chapters on shipped game AI. The last volume is from 2021. |
 | GDC Vault, AI and Games Conference, AI and Games | https://gdcvault.com, https://www.aiandgamesconference.com, https://www.aiandgames.com | Where studios tell how it was done. Often video only, so look for slides or a studio's own write-up. |
 | arXiv, by game and by lab | https://arxiv.org/list/cs.AI/recent, https://arxiv.org/list/cs.HC/recent | Electronic Arts, King, Riot, Ubisoft, Tencent, NetEase, KRAFTON, Sony and Google DeepMind publish here. Check whether the clock ran during the test. |
-| Epic documentation and news | https://dev.epicgames.com/documentation | Fortnite conversations, StateTree, the engine's MCP server. Pages carry an edit date. |
+| Epic documentation and news | https://dev.epicgames.com/documentation | Fortnite conversations, StateTree, the engine's MCP server. Pages carry an edit date. Changes of model, with speed and error figures, are announced in the [developer forum](https://forums.unrealengine.com/) and not in the documentation. |
 | Roblox newsroom, creator docs and developer forum | https://about.roblox.com/newsroom, https://create.roblox.com/docs, https://devforum.roblox.com | Moderation at scale, script capabilities, experience configs, generation during play. |
 | Artificial Analysis | https://artificialanalysis.ai | Independent latency and price figures for speech models, decision models and guard models. |
 | LiveKit and Twilio blogs | https://livekit.com/blog, https://www.twilio.com/en-us/blog | Turn detection and voice latency. Both sell the tools. |

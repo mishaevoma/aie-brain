@@ -42,5 +42,5 @@ concepts: [memory, persistent-characters]
 
 - Preprint under review. Assistant chat in English: no game, no group.
 - Full context depends on the model. [MemDelta](https://arxiv.org/abs/2606.29914) (June 2026) measured 49.8% with GPT-4o-mini, 70.0% with Gemini 2.5 Flash and 14.0% with Claude Sonnet on the same benchmark.
-- Most items are direct questions. BEAM's 80 on standing instructions and preferences are not, and raw search led there too. [RAG in a Trenchcoat](https://arxiv.org/abs/2611.22179) (November 2026) found that a standing rule was often retrieved and then not applied.
+- Most items are direct questions. BEAM's 80 on standing instructions and preferences are not, and raw search led there too. [RAG in a Trenchcoat](2026-11-17-liu-rag-in-a-trenchcoat.md) (November 2026) found that a standing rule was often retrieved and then not applied.
 - Main text read, appendices not.

@@ -26,7 +26,7 @@ concepts: [embodied-control, world-perception]
 - **Text is the only sense.** The model reads text, so somebody has to describe every object in words. What nobody described does not exist for it: the assistant could not read graffiti.
 - **Writing load.** Writers produced thousands of words to feed the model and were still looking for the right amount.
 - **Team.** Ubisoft's AI programming team numbered about 30 people in March 2024 and about 80 twenty months later, in November 2025.
-- **From Game Developer's reports of the same event** (21 and 26 November 2025): designers fix what characters can say and do, and the model chooses by context. The middleware can switch models, because a new model may break existing prompts. The team wants to drop anything a controller does better.
+- **From Game Developer's reports of the same event** ([21](https://www.gamedeveloper.com/business/ubisoft-s-first-playable-generative-ai-experience-is-an-r-d-experiment-called-teammates-) and [26 November 2025](https://www.gamedeveloper.com/production/-we-need-to-be-humble-ubisoft-on-the-pitfalls-and-purported-potential-of-generative-ai)): designers fix what characters can say and do, and the model chooses by context. The middleware can switch models, because a new model may break existing prompts. The team wants to drop anything a controller does better.
 
 ## What to do with it
 
@@ -44,5 +44,5 @@ concepts: [embodied-control, world-perception]
 - One supervised demo at a press event. Ubisoft paid for travel and lodging.
 - No latency measurements, model sizes, prompts or running costs are given.
 - Reports differ on details: Sofia or Sophia, and a starting team of about 30 or about 25.
-- Ubisoft gave a technical talk at NVIDIA GTC in March 2026 (session S81739). Only its title could be read, so later changes may be missing.
-- Secondary reports of November 2026 say the team now leads a Ubisoft subsidiary, Motherbrain. Not checked against Ubisoft documents.
+- Ubisoft gave a technical talk at NVIDIA GTC in March 2026 ([session S81739](https://www.nvidia.com/en-us/on-demand/session/gtc26-s81739/)). Only its title could be read, so later changes may be missing.
+- [Secondary reports](https://explainx.ai/blog/ubisoft-motherbrain-teammates-generative-ai-npc-subsidiary-november-2026) of November 2026 say the team now leads a Ubisoft subsidiary, Motherbrain. Not checked against Ubisoft documents.

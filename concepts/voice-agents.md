@@ -18,7 +18,7 @@ On the telephone, in English, people leave a mean gap of 187 ms between turns an
 
 | System | Wait before the reply | Parts |
 |---|---|---|
-| Hosted 26B model in Fortnite, Epic's internal test | median 1 s, against 1.8 s with Gemini 3.1 Flash-Lite [Fortnite conversations, Dec 2026](../sources/2026-12-07-epic-fortnite-llm-conversations.md) | not given |
+| Hosted 26B model in Fortnite, Epic's internal test | median 1 s, against 1.8 s with Gemini 3.1 Flash-Lite [Fortnite's model change, Nov 2026](../sources/2026-11-30-epic-npc-dialogue-model-switch.md) | not given |
 | 2B model on the player's PC, PUBG Ally | about 1.6 s, or 3.4 s with a cloud model [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md) | hearing 0.12, model 0.80, voice 0.70 s; push-to-talk |
 | Text only: a merchant in OpenMMO, through a coding agent | 10 s at low effort, 11 s at medium [OpenMMO characters, Nov 2026](../sources/2026-11-02-openmmo-npc-agent-client.md) | not given |
 | Vendor's target for a phone agent | 1,115 ms, at most 1,400 [Voice latency, Nov 2025](../sources/2025-11-17-twilio-voice-latency.md) | hearing 350, model 375, voice 100 ms, the rest network and buffers |

@@ -39,4 +39,4 @@ concepts: [group-conversation]
 
 - Research demonstration on recorded videos of one game, in Japanese.
 - Each stretch of video costs a model call, and most lines are thrown away. The paper gives no cost.
-- The buffer can hold lines about events that are over. The authors' [later study](https://aclanthology.org/2026.inlg-long.39/) deals with breaking off a line for something more important.
+- The buffer can hold lines about events that are over. The authors' [later study](2026-10-17-kawamatsu-mid-utterance-transition.md) deals with breaking off a line for something more important.

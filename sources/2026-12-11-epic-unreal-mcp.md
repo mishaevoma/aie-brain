@@ -45,5 +45,5 @@ concepts: [live-world-scripting]
 ## Caveats
 
 - Epic advises caution before shipping with it. The page gives no latency figures and names no released game that hosts the server.
-- It does not mention StateTree or Behavior Tree tools. Epic's 5.9 API index lists an experimental StateTree toolset, described as for inspection. A third-party registry listing (ue-mcp.com, undated) shows 5.9 tools that edit both kinds of tree, and none that adds a StateTree transition.
+- It does not mention StateTree or Behavior Tree tools. Epic's 5.9 API index lists an experimental [StateTree toolset](https://dev.epicgames.com/documentation/unreal-engine/API/PluginIndex/StateTreeToolset?lang=en-US), described as for inspection. A [third-party registry listing](https://ue-mcp.com/docs/native-tools) (undated) shows 5.9 tools that edit both kinds of tree, and none that adds a StateTree transition.
 - Nothing here was tried. The advice on run-time agents is this brain's reading. The date is the page's, which is updated in place.

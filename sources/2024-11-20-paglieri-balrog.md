@@ -40,7 +40,7 @@ concepts: [world-perception]
 
 ## Caveats
 
-- Models are from 2024. For newer models the picture result has moved: see [VISTA](https://arxiv.org/abs/2610.02200) (October 2026), where images matched or beat a text grid at far lower token cost.
+- Models are from 2024. For newer models the picture result has moved: see [VISTA](2026-10-01-han-vista-visual-harness.md) (October 2026), where images matched or beat a text grid at far lower token cost.
 - There is no image-only condition, so the paper does not compare vision with text directly.
 - The text averages above are this note's own, from the per-game tables in the appendix. The paper's overall text averages include TextWorld, which has no pictures, so they cannot be set against its image averages.
 - Gemini scored 0% on TextWorld because its API refused the prompts, which lowers its published text average.

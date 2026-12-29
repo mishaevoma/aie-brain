@@ -48,5 +48,5 @@ concepts: [classical-game-ai]
 
 - No CPU time, think-cycle rate or character counts, and combat only.
 - The "minutes" claim cites a 2015 conference talk co-presented by the author, which was not read.
-- The Halo 2 paper (2005) calls exact priorities by score almost impossible at twenty or more options. This chapter answers with vetoes, presets and tools.
+- The [Halo 2 paper](2005-03-11-isla-halo-2-behaviour-tree.md) (2005) calls exact priorities by score almost impossible at twenty or more options. This chapter answers with vetoes, presets and tools.
 - The advice on models is this brain's reading. The date is the book's in Crossref; the publisher's site says June 2017.

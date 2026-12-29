@@ -41,6 +41,6 @@ concepts: [live-parameters, tool-design]
 
 ## Caveats
 
-- The company's own account, dated the day after. The fixes are plans; a later post (1 May 2026) declares the wider programme complete.
+- The company's own account, dated the day after. The fixes are plans; a [later post](2026-05-01-cloudflare-fail-small.md) (1 May 2026) declares the wider programme complete.
 - The job was ordinary code, not a language model. I think the lesson carries over, because both act at machine speed through loosely typed calls.
 - Counting objects before a bulk action, and delayed deletion, are my additions.

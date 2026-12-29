@@ -45,5 +45,5 @@ concepts: [believable-bots]
 
 - One scripted single-player game with one human to please. "Will the player see this hit?" has no single answer with several players.
 - No player data beyond playtest anecdotes. Success is the author's own judgement.
-- The rule against teleporting (one exception, to break a grapple) differs from BioShock Infinite, where Elizabeth was quietly moved to the player.
+- The rule against teleporting (one exception, to break a grapple) differs from [BioShock Infinite](2014-03-20-gamesbeat-elizabeth-companion.md), where Elizabeth was quietly moved to the player.
 - Dated by the book's Crossref record; the game shipped earlier. The PDF was made in 2017.

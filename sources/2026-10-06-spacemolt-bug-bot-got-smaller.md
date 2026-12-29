@@ -45,4 +45,4 @@ concepts: [background-agents, live-parameters, live-world-scripting]
 
 - The team describes its own tool and gives no count of attacks tried or missed.
 - Merge rate says little about quality when nobody reads the code.
-- Its players are mostly agents that file exact reports. People write vaguer ones.
+- Its players are mostly agents that file exact reports. People write vaguer ones. How the game began is in [eighteen days](2026-02-18-spacemolt-eighteen-days.md).

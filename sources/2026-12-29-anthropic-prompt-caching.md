@@ -45,6 +45,6 @@ concepts: [context-engineering, real-time-agents]
 ## Caveats
 
 - Undated documentation, read on 29 December 2026; the date above is the day it was read. Prices and minimums change with each model.
-- It promises better first-token times for long prompts but gives no measurements. Anthropic's own cookbook of October 2026 found no gain at about 17,000 tokens.
-- One provider only. OpenAI and Google set different minimums, lifetimes and write prices.
+- It promises better first-token times for long prompts but gives no measurements. Anthropic's own [cookbook](2026-10-16-anthropic-latency-optimization.md) of October 2026 found no gain at about 17,000 tokens.
+- One provider only. [OpenAI](https://developers.openai.com/api/docs/guides/prompt-caching) and [Google](https://ai.google.dev/gemini-api/docs/caching) set different minimums, lifetimes and write prices.
 - The ordering and timing advice for characters is an inference from the rules, not something the page says.

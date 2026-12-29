@@ -50,5 +50,5 @@ concepts: [classical-game-ai]
 
 - From 2005 and the original Xbox. The memory figures are estimates from assumed averages, and there are no CPU timings.
 - Written by the system's author, with no account of what failed after release.
-- Later games shipped scored selection at scale (Dragon Age: Inquisition, Guild Wars 2: Heart of Thorns), so the verdict on scores is contested.
+- Later games shipped scored selection at scale ([Dragon Age: Inquisition](http://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter31_Behavior_Decision_System_Dragon_Age_Inquisition%E2%80%99s_Utility_Scoring_Architecture.pdf), [Guild Wars 2: Heart of Thorns](2017-07-12-lewis-utility-considerations.md)), so the verdict on scores is contested.
 - The points about language models are this brain's reading. The date is the one on the Game Developer page.

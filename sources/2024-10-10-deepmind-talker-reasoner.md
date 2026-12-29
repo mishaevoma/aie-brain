@@ -43,7 +43,7 @@ concepts: [embodied-control]
 ## Caveats
 
 - No measurements. The paper claims lower latency but reports no latency or quality figures and has no baseline.
-- The setting is turn-based chat, where nothing moves while the Reasoner thinks. For expiry of plans in a live world see JEV-Star (2026).
+- The setting is turn-based chat, where nothing moves while the Reasoner thinks. For expiry of plans in a live world see [JEV-Star](2026-09-23-ma-jev-star.md) (2026).
 - The time on each belief and the holding action are this note's advice, not the paper's.
 - Models are from 2024; the structure matters here, not the model.
 - Dated by arXiv version 1, the version read. References skipped.

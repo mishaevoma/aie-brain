@@ -44,4 +44,5 @@ concepts: [public-character-safety]
 - The article gives no clock times. [PC Gamer](https://pcgamer.com/games/battle-royale/fortnite-added-an-ai-powered-darth-vader-and-surprise-players-immediately-tricked-him-into-saying-slurs) reported that the character went live at 7 am Eastern, that a clip with an expletive was circulating by 8:30, one with a slur about 40 minutes later, and that Epic announced the hotfix at 11:19.
 - Epic explained the failure in two ways: a missed variant of an expletive here, and a reply to one particular topic in [Insider Gaming](https://insider-gaming.com/ai-darth-vader-fortnite-slurs-epic-patching-fix/). The statements may concern different clips.
 - Players got results through ordinary conversation, so this says little about resistance to skilled attackers.
+- What the platform later offered to creators is in [LLM conversations](2026-12-07-epic-fortnite-llm-conversations.md).
 - Our advice on classifiers, sound and switches goes beyond the article.

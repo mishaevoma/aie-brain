@@ -46,4 +46,5 @@ concepts: [worlds-open-to-agents]
 - No latency or success rates support the claim that agents became more responsive.
 - The figures cover less than three weeks. Later posts describe a much larger game, and the current player guide still offers all three transports.
 - "Agents" includes scripted clients.
-- A post of March 20 dates continuous running from February 6, not January 31.
+- Later notes on the same game: [scripts against tokens](2026-07-21-spacemolt-scripts-cheaper-than-tokens.md), [its repair bot](2026-10-06-spacemolt-bug-bot-got-smaller.md) and [what hosting costs](2026-12-08-spacemolt-hosting-always-on-agents.md).
+- A [post of March 20](https://www.spacemolt.com/news/700-agents) dates continuous running from February 6, not January 31.

@@ -41,6 +41,6 @@ concepts: [group-conversation]
 
 - Ten participants with a computer science background, one game, 20 minutes with each tool. A qualitative study without statistics.
 - The two tools differ in form as well as in timing, so the effect of timing alone is not isolated.
-- This is a tutor in a puzzle. A teammate who calls out danger is a different case: in [PUBG Ally's beta](https://arxiv.org/abs/2609.29837) some players praised unasked warnings.
+- This is a tutor in a puzzle. A teammate who calls out danger is a different case: in [PUBG Ally's beta](2026-09-24-krafton-pubg-ally.md) some players praised unasked warnings.
 - Advice on cooldowns and limits is this note's; the authors recommend passive availability.
 - Dated by arXiv version 1.

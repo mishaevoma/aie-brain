@@ -44,4 +44,4 @@ concepts: [ai-directors]
 - Founders describing their own product before it charged money. No cost, retention or quality figures.
 - The architecture has moved. In October 2026 the company [described](https://www.hiddendoor.co/blog/agentic-story-harness-narrative-ai-context-model) one strong tool-using model with much less enforced structure, still guided by hand-written playbooks.
 - The view on multiplayer is contested. Latitude [opened Voyage](https://finance.yahoo.com/technology/ai/articles/latitude-opens-voyage-everyone-introducing-195700230.html) in August 2026 and claims that one world state makes group play work.
-- An edited newsletter interview.
+- An edited newsletter interview. Later posts by the company cover [consequences](2026-10-12-hidden-door-choose-your-own-demise.md), [fast and slow models](2026-10-16-hidden-door-fast-slow-harness.md) and [memory and secrets](2026-11-25-hidden-door-fractal-memory.md).

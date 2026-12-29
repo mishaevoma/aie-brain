@@ -41,5 +41,5 @@ concepts: [context-engineering, world-perception]
 
 - Older open models, no frontier model, small puzzle-like worlds and few runs. Many differences are not significant.
 - The worlds wait for the player, and latency was not measured. The summary costs an extra model call on every step.
-- Later work with frontier models found pictures better than text grids: see [VISTA](https://arxiv.org/abs/2610.02200) (October 2026).
+- Later work with frontier models found pictures better than text grids: see [VISTA](2026-10-01-han-vista-visual-harness.md) (October 2026).
 - Read in version 2 (23 December 2026), main text only. Dated by arXiv version 1.

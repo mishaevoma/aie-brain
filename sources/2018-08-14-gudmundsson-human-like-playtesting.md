@@ -43,5 +43,5 @@ concepts: [bot-evaluation]
 - Two match-3 puzzles with one move at a time. Nothing here shows that it carries over to real-time or social play.
 - The bot learns one average player. The authors name separate player types as future work.
 - Players' actual success rates are withheld as sensitive, so readers cannot judge the errors against the spread of difficulty.
-- King's own 2026 study found that such a bot still differs from people in particular kinds of level even when win rates look similar.
+- King's own [2026 study](2026-11-19-smirnov-human-agent-divergence.md) found that such a bot still differs from people in particular kinds of level even when win rates look similar.
 - Read from a [public copy](https://www.gwern.net/doc/reinforcement-learning/imitation-learning/2018-gudmundsson.pdf) of the conference paper. Dated by the first day of the conference, 14 August 2018.

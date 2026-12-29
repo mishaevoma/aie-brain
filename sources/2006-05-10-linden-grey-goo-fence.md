@@ -44,4 +44,5 @@ concepts: [live-world-scripting]
 
 - A forum thread of four pages from 10 May to 26 September 2006. All pages were read. Later rules are not covered.
 - The fence did not end the attacks. Linden's blog reports all scripts on the grid switched off on [18 September 2006](https://lindenlab.wordpress.com/2006/09/18/second-life-grid-issues-resolved-2/) and another attack on [19 November 2006](https://lindenlab.wordpress.com/2006/11/19/grey-goo-on-grid/).
+- What a script may do to a person is asked for separately: see [llRequestPermissions](2025-11-20-linden-llrequestpermissions.md).
 - An emergency update in October 2006 [misjudged legitimate content](https://lindenlab.wordpress.com/2006/10/09/goo-fence-error-message/).

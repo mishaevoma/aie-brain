@@ -45,5 +45,5 @@ concepts: [multi-agent-systems]
 - Models of 2024 to early 2025, and agents only. People did not play in the measured runs.
 - The abstract says "as much as 15%", the main text "over 15%". Building with three or more agents was not run on closed models because of the budget.
 - No token, money or time figures.
-- The live project has moved on. [Release 0.2.0](https://github.com/mindcraft-bots/mindcraft/releases) (December 2026) no longer contains MineCollab or the commands for conversation between bots, and code written by the model is [off by default](https://github.com/mindcraft-bots/mindcraft).
+- The live project has moved on; its code sandbox has [a note of its own](2026-12-14-mindcraft-code-sandbox.md). [Release 0.2.0](https://github.com/mindcraft-bots/mindcraft/releases) (December 2026) no longer contains MineCollab or the commands for conversation between bots, and code written by the model is [off by default](https://github.com/mindcraft-bots/mindcraft).
 - Main text and most appendices read. Dated by arXiv version 1.

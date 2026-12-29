@@ -48,5 +48,5 @@ concepts: [harness, long-running-agents, world-perception]
 - Rendered in 3D, the same games scored 84.12 and took more than twice the actions.
 - Main results were repeated three times. No repeats are reported for the part-by-part comparison, which uses one model.
 - The official Opus figure used a lower effort setting (high against xhigh).
-- It differs from [BALROG](https://arxiv.org/abs/2411.13543) (November 2024), where images often hurt. Models are two years newer.
+- It differs from [BALROG](2024-11-20-paglieri-balrog.md) (November 2024), where images often hurt. Models are two years newer.
 - Read in full except references. Dated by arXiv version 1.

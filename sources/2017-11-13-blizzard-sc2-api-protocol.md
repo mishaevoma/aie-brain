@@ -45,4 +45,4 @@ concepts: [tool-design, worlds-open-to-agents]
 
 - The document is old. Repository history gives a first commit on 2017-07-22 and the last change on 2017-11-13, which is the date used here.
 - It describes a game client under the bot author's control. It says nothing about accounts, abuse or shared online worlds.
-- The raw interface shows more at once than a person can see. AlphaStar's authors later added a camera limit and a cap of 22 non-duplicate actions per five seconds.
+- The raw interface shows more at once than a person can see. [AlphaStar's authors](https://storage.googleapis.com/deepmind-media/research/alphastar/AlphaStar_unformatted.pdf) later added a camera limit and a cap of 22 non-duplicate actions per five seconds.

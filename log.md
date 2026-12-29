@@ -482,3 +482,26 @@ Fifth batch: code that players or agents run inside a shared world.
 - Classical game AI and believable bots rested mostly on old sources. Both now also cite notes from 2026 that were already here (Hytale, Kingdom Come 2, Arc Raiders, PUBG Ally).
 - The overview held one bullet on evals twice. The shorter one is gone.
 - `site/graph_gif.html` sets its spacing from the number of pages, so that 45 labels fit.
+
+## [2026-12-29] edit | Corrections after a spot check, and links from notes to every page they rest on
+
+- glossary.md
+- index.md
+- watchlist.md
+- .github/knowledge-graph.gif
+- concepts/harness.md
+- concepts/live-parameters.md
+- concepts/memory.md
+- concepts/persistent-characters.md
+- concepts/real-time-agents.md
+- concepts/skills.md
+- concepts/voice-agents.md
+- playbooks/building-bots-for-a-live-world.md
+- sources/ (72 files)
+
+- Epic's latency and error figures were cited to a documentation page that does not hold them. The announcement of 30 November 2026 now has its own note, and voice agents and the playbook on live worlds cite it.
+- Speed of decision models: two readings had been merged into one range and called medians. Real-time agents now gives 56 to 275 ms (article) and 61 to 360 ms (live page) apart.
+- Continual Harness: the skill counts belong to Pokémon Emerald and were read off a chart that names no model. The note and the page on skills say so. The large model was Gemini 3.1 Pro, not Gemini 3 Pro.
+- Notes that named a second page in words now link it, and notes on the same product, study or question link each other. A script then compared every figure with all the pages its note links to. What it could not match is dates, arithmetic, other number formats and values read off charts.
+- A reader who did not know the wiki answered three questions from it and stumbled over a few sentences. Those were rewritten.
+- Left open: all 16 new pages are over 600 words, as 20 of the 29 older ones were. `index.md` has more than doubled, and most of it is the generated list of sources. 32 of the new notes rest on a partial reading.

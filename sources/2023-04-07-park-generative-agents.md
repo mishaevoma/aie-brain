@@ -46,5 +46,5 @@ concepts: [persistent-characters]
 - Early 2023 models and a run of two game days, without human players taking part.
 - All variants answered from the memory of one full run. The ratings compare answers, not separately simulated lives. The human baseline is crowdworkers, not writers.
 - The appendix gives one real second per game minute, which would make two game days last 48 minutes. The main text says several days. The paper does not reconcile the two.
-- [Affordable Generative Agents](https://arxiv.org/abs/2402.02053) (February 2024) later measured about 25 million tokens for the same town and period.
+- [Affordable Generative Agents](2024-02-03-yu-affordable-generative-agents.md) (February 2024) later measured about 25 million tokens for the same town and period.
 - Main text and appendices A and B were read in version 2 (August 2023). Dated by arXiv version 1.
