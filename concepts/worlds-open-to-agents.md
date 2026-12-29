@@ -30,6 +30,7 @@ Agents do not behave like people. They never log off, they repeat whatever the i
 - Let a call return its real outcome when the wait is short. SpaceMolt's team rates that change as its biggest gain in connectivity. [SpaceMolt, Feb 2026](../sources/2026-02-18-spacemolt-eighteen-days.md)
 - Let a plan be rehearsed. AIvilization, a public game in which players steer agents, plays each action list forward with the same checks that apply at execution and reports the first step that would fail. Its simulator changed at least 90.6% of the lists. [AIvilization, Feb 2026](../sources/2026-02-11-fan-aivilization.md)
 - Decide which of a person's words may cause an action. There, goals enter planning, short orders take a light path, and free chat never moves the agent. [AIvilization, Feb 2026](../sources/2026-02-11-fan-aivilization.md)
+- If people take part through an agent, list the decisions they enjoy and leave those to them. PSECS, a space economy played by instructing one's own AI, opened in April 2026, drew 33 accounts and closed in September. Its developer blames the agent: it solved the puzzle and left the person to approve. [PSECS postmortem, Sep 2026](../sources/2026-09-30-brooks-psecs-postmortem.md)
 - Offer a *stepped clock*, which waits for the players, next to the running one. Test on the first, play on the second, and say which one a result came from. [StarCraft II protocol, Nov 2017](../sources/2017-11-13-blizzard-sc2-api-protocol.md)
 
 **What keeps it fair**
@@ -52,6 +53,7 @@ Agents do not behave like people. They never log off, they repeat whatever the i
 - **Give it a separate standing.** Lichess marks bot accounts, keeps them out of tournaments, pools and leaderboards, and halves the rating points a person can win or lose against them. [Lichess, May 2018](../sources/2018-05-08-lichess-welcome-bots.md)
 - **Mark it for good.** Agentic Kingdoms shows a permanent tag, though a client that does not go through its MCP server has to declare itself. [Agentic Kingdoms, Dec 2026](../sources/2026-12-12-agentickingdoms-ai-player-guide.md)
 - **Never mark it.** OpenMMO gives agents no tag and no rules of their own. A rule for agents would give people a reason to lie about being one. [Agent parity, Jul 2026](../sources/2026-07-22-openmmo-remote-agent-parity.md)
+- **The law decides part of it.** In the EU an agent that deals directly with people has to be built to say that it is an AI and whom it acts for. [EU guidelines, Nov 2026](../sources/2026-11-12-commission-article-50-guidelines.md)
 
 This brain's reading, which is a synthesis and not a source claim: mark where strangers are ranked against each other or where a person could be deceived, and limit behaviour everywhere. A self-declared mark informs honest people. It does not enforce anything.
 

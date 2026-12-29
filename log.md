@@ -397,3 +397,22 @@ Fifth batch: code that players or agents run inside a shared world.
 - Recorded side by side: ready-made guard models on public sets and on one platform's chat; narrow tasks against open chat; two explanations of the show's failure.
 - The EU guidelines were checked against the Official Journal text. Rules for minors in US states, the UK and China were read about but not ingested, because they change by the month; see considered.md.
 - Not found: published rates for small action menus, for human moderators of AI characters or for kill switches, and a postmortem from any studio.
+
+## [2026-12-29] ingest | Slow models as builders and coaches, replanning, and a closed agent-only game (4 sources)
+
+- index.md
+- concepts/believable-bots.md
+- concepts/embodied-control.md
+- concepts/eval-validity.md
+- concepts/learned-game-agents.md
+- concepts/real-time-agents.md
+- concepts/worlds-open-to-agents.md
+- sources/2026-08-03-you-syncplan-replan-on-invalid.md
+- sources/2026-09-30-brooks-psecs-postmortem.md
+- sources/2026-10-14-pan-world-wont-wait.md
+- sources/2026-10-24-ma-build-dont-play.md
+- sources/2026-11-12-commission-article-50-guidelines.md
+- Thirteenth batch: a long plan that is rewritten when it breaks, a strong model that coaches a fast one between games, agents that build a game bot instead of playing, and the postmortem of a game played only through agents. Two notes were drafted by research agents and checked; two were written here from the papers.
+- Extended: agents in real time, embodied control, learned game agents, trusting eval numbers, worlds open to agents, bots as opponents and companions.
+- The EU disclosure duty now stands next to the two older disagreements about marking agents and telling players.
+- Three papers on language-model directors were checked by abstract. None compares a model director with a rule-based one, so that sentence on the directors page stands.

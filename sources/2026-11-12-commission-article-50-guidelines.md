@@ -8,7 +8,7 @@ published: 2026-11-12
 ingested: 2026-12-29
 kind: docs
 read: full
-concepts: [public-character-safety]
+concepts: [believable-bots, public-character-safety, worlds-open-to-agents]
 ---
 
 # Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689 (the ‘AI Act’)

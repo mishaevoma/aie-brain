@@ -23,6 +23,7 @@ What reached players is narrower than the headlines: one skill inside a scripted
 - Start from a complaint about one scripted behaviour, and replace only that part. In Arc Raiders learning covers walking and nothing else. [Arc Raiders, Mar 2026](../sources/2026-03-31-singh-blom-arc-raiders-locomotion.md) In a football game it covers where the goalkeeper stands. [EA, Jun 2026](../sources/2026-06-18-sestini-augmenting-game-ai-rl.md)
 - Learn what is hard to write down, and keep rules where you need control. A Counter-Strike bot learned team movement from professional matches and left aiming to rules. Raters found it 16% to 59% more human than two rule-based bots. [MLMOVE, Aug 2024](../sources/2024-08-25-durst-move-like-professional-counter-strike.md)
 - Check for a fast simulator first. One person with a gaming PC can train a strong Rocket League bot, because a copy of its physics runs without the game. [RLGym guide, Jul 2024](../sources/2024-07-14-zealanl-rlgym-ppo-guide.md)
+- Consider letting coding agents write the simulator and run the training. In 20 days they rebuilt a live card game and trained an 18-million-parameter bot that reached the server's top 100. It took about 19,900 GPU-hours and gates against false findings. [Build, don't play, Oct 2026](../sources/2026-10-24-ma-build-dont-play.md)
 - Freeze rules, inputs and actions before the long run. New inputs or actions usually mean starting again. [RLGym guide, Jul 2024](../sources/2024-07-14-zealanl-rlgym-ppo-guide.md)
 - Budget upkeep. Bots in a mobile shooter held their quality through monthly retraining. [ParliRobo, Oct 2023](../sources/2023-10-29-zheng-parlirobo-lightweight-bots.md)
 
@@ -36,6 +37,7 @@ What reached players is narrower than the headlines: one skill inside a scripted
 **Train and choose**
 
 - Practise against weak and old opponents too. Copies of itself never showed a racing agent the small mistakes people make. [Gran Turismo Sophy, Feb 2022](../sources/2022-02-09-sony-gran-turismo-sophy.md)
+- Match practice opponents to those met in real games. That alone raised a card-game bot's first places from 20.9% to 27.2%. [Build, don't play, Oct 2026](../sources/2026-10-24-ma-build-dont-play.md)
 - Stage the rare situations with an expert player, and keep them as tests. [Gran Turismo Sophy, Feb 2022](../sources/2022-02-09-sony-gran-turismo-sophy.md)
 - Watch how each reward is being cheated. [RLGym guide, Jul 2024](../sources/2024-07-14-zealanl-rlgym-ppo-guide.md)
 - Expect fixes to wear away earlier behaviour, and rerun every old test after each one. [EA, Jun 2026](../sources/2026-06-18-sestini-augmenting-game-ai-rl.md)

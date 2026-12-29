@@ -29,6 +29,7 @@ A model at every step is also expensive. In one hobby project fetching ten wood 
 **Keep the two halves in step**
 
 - Give each plan a version, an expiry and a list of events that cancel it. Leave the last valid plan in force while the next one is written. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
+- Store with each remaining step what it depends on, and plan again when that breaks, not on a timer. With accidents in a cooking game a tuned 7B planner finished 94.1% of runs this way and 23.5% on a timer, in few runs. Give every wait a time limit too: one that never came true went unnoticed. [SyncPlan, Aug 2026](../sources/2026-08-03-you-syncplan-replan-on-invalid.md)
 - Declare what may interrupt a state. Unreal's StateTree chooses again only when a transition fires, so staying with a decision is the default. [StateTree, Dec 2026](../sources/2026-12-18-epic-statetree-overview.md)
 - Hand over the newest value, not a queue, and let the fast layer read the world itself. A humanoid robot study found that splitting slow and fast control gained nothing until both held: fresh input for the controller, and practice with late input from above. [DASH, Nov 2026](../sources/2026-11-09-xpeng-dash-decoupled-fast-slow-control.md)
 - List the requests for which the fast part has to wait, such as an explicit plan or a tool result. Everything else proceeds on what is known. [Talker-Reasoner, Oct 2024](../sources/2024-10-10-deepmind-talker-reasoner.md)
@@ -47,7 +48,7 @@ A model at every step is also expensive. In one hobby project fetching ten wood 
 
 **When should a model be in the loop at all?**
 
-- **Between matches.** Live calls are too slow, so the model is the author of behaviour and not the player. [PORTAL, Mar 2025](../sources/2025-03-17-tencent-portal-behavior-trees.md)
+- **Before play.** Live calls are too slow, so the model is the author of behaviour and not the player. [PORTAL, Mar 2025](../sources/2025-03-17-tencent-portal-behavior-trees.md) A card-game bot built by language-model agents answered 91% of test decisions in 0.03 seconds each. The best language model answered 63%, and not in the time a live turn allows. [Build, don't play, Oct 2026](../sources/2026-10-24-ma-build-dont-play.md)
 - **On events.** A small model on the player's machine is woken by events and sets intent. Players rated the talk above the play. [PUBG Ally, Sep 2026](../sources/2026-09-24-krafton-pubg-ally.md)
 - **All the time, at two speeds.** This won most games, yet seven plans saved from earlier games and enforced in the same way won all ten. [JEV-Star, Sep 2026](../sources/2026-09-23-ma-jev-star.md)
 

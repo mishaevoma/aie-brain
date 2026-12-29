@@ -55,6 +55,7 @@ Both companions belong to games with one player. This brain's reading is that th
 - **It works without.** Shūkai's agent played over 500 million matches in Naruto Mobile, return visits rose by 4% on average, and its makers tried to keep players from noticing. [Shūkai, Jun 2024](../sources/2024-06-03-zhang-shukai-fighting-game-agents.md)
 - **Hiding has a price.** In the cash-game case, customers had been told over 200 times that there were no bots. After a jury verdict the judge ordered the company to pay $719 million. It has appealed. [Papaya ruling, Oct 2025](../sources/2025-10-27-sdny-skillz-v-papaya-bots.md)
 - **Telling costs little in solo play.** Players who knew that a game adapts to them were more immersed. They had reservations about the same help among rivals. [Told or not told, Dec 2018](../sources/2018-12-05-denisova-deceptive-expectations-adaptation.md)
+- **The law may ask for it.** In the EU an AI system that answers people by text, voice or action must be recognisable as one by first contact. For games the exemption covers only single-player ones where it is obvious. The text does not name opponents in a match, so take advice on silent bots. [EU guidelines, Nov 2026](../sources/2026-11-12-commission-article-50-guidelines.md)
 
 **May a companion cheat its way back to the player?** Ellie is never teleported to keep up. [Ellie, Apr 2015](../sources/2015-04-17-dyckhoff-ellie-buddy-ai.md) Elizabeth is, out of sight. [Elizabeth, Mar 2014](../sources/2014-03-20-gamesbeat-elizabeth-companion.md)
 
@@ -62,4 +63,4 @@ This brain's reading, which is a synthesis: people object to three different thi
 
 ## Related
 
-[Classical game AI](classical-game-ai.md) · [Learned game agents](learned-game-agents.md) · [Evaluating bots, and bots as testers](bot-evaluation.md) · [Directors and game masters](ai-directors.md) · [Characters that remember](persistent-characters.md) · [Worlds open to agents](worlds-open-to-agents.md)
+[Characters that talk to strangers](public-character-safety.md) · [Classical game AI](classical-game-ai.md) · [Learned game agents](learned-game-agents.md) · [Evaluating bots, and bots as testers](bot-evaluation.md) · [Directors and game masters](ai-directors.md) · [Characters that remember](persistent-characters.md) · [Worlds open to agents](worlds-open-to-agents.md)
