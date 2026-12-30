@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Verification"
-updated: 2026-11-18
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -26,12 +26,15 @@ The bottleneck has moved from writing code to being sure it is right. [Osmani, 3
 
 - Verifying means running the change end to end, as a tester would: browser, simulator, or a local run of the service. Package how to do it as a `verify` skill and keep it fast and reliable. [Osmani, 17 Nov 2026](../sources/2026-11-17-osmani-claude-code-team-verification.md)
 - Testing through the interface like a user caught far more than unit tests or direct requests. [Long-running harnesses, Nov 2025](../sources/2025-11-26-anthropic-harnesses-long-running-agents.md)
+- Where reaching a state takes long, put the running product straight into it, make one short move and judge the result. On 100 generated browser games this agreed with expert players far more often (0.866 to 0.922) than an agent that played the game through (0.510 to 0.588, where rules it could not settle counted as errors). This brain's reading: it misses faults on the way to that state. [GameGen-Verifier, May 2026](../sources/2026-05-08-jia-gamegen-verifier.md)
+- Pay a model to find the way through once, then save that run as a script and replay it on every build. [Off-the-shelf playtesting, Nov 2026](../sources/2026-11-23-maniar-off-the-shelf-playtesting.md)
 
 **Invest in tests that are hard to fool**
 
 - End-to-end tests of real user flows. Unit tests can pass while the feature is broken. [Osmani, 17 Nov 2026](../sources/2026-11-17-osmani-claude-code-team-verification.md)
 - Property tests: state what must always hold and generate thousands of inputs against it. [Osmani, 17 Nov 2026](../sources/2026-11-17-osmani-claude-code-team-verification.md)
 - Differential tests: run old and new on the same inputs and compare. A trusted implementation also works as a known-good oracle to localise failures. [Osmani, 17 Nov 2026](../sources/2026-11-17-osmani-claude-code-team-verification.md) · [C compiler, Feb 2026](../sources/2026-02-05-anthropic-building-c-compiler.md)
+- For behaviour inside a running world, test one actor with one stimulus and time advanced by hand. Where a test needs the whole scene, wait for a state instead of a fixed delay. [Automated testing at Rare, Mar 2019](../sources/2019-03-21-masella-sea-of-thieves-automated-tests.md)
 - Fix or delete flaky tests. A flaky test teaches the agent to re-run instead of fix. [Osmani, 17 Nov 2026](../sources/2026-11-17-osmani-claude-code-team-verification.md)
 
 **Separate the judge from the judged**
@@ -60,4 +63,4 @@ The bottleneck has moved from writing code to being sure it is right. [Osmani, 3
 
 ## Related
 
-[Evals](evals.md) · [Compounding](compounding.md) · [Long-running agents](long-running-agents.md) · [Background agents](background-agents.md) · [Human judgment](human-judgment.md) · [Skills](skills.md)
+[Evals](evals.md) · [Compounding](compounding.md) · [Long-running agents](long-running-agents.md) · [Background agents](background-agents.md) · [Human judgment](human-judgment.md) · [Skills](skills.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)

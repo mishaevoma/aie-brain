@@ -1,12 +1,12 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-29
 ---
 
 # Watchlist
 
 Where new material for the brain comes from. The `brain-refresh` skill reads this file.
 
-Last checked: 2026-11-18 (seed on 17 November, then research on agent platforms and durable runtimes).
+Last checked: 2026-12-29 for agents in games and live worlds. Everything else: 2026-11-18 (seed on 17 November, then research on agent platforms and durable runtimes).
 
 ## Feeds
 
@@ -46,6 +46,22 @@ Last checked: 2026-11-18 (seed on 17 November, then research on agent platforms 
 | Engineering blogs of companies that run agents | Stripe (stripe.dev/blog), Ramp (builders.ramp.com), Shopify (shopify.engineering), Spotify (engineering.atspotify.com), Dropbox (dropbox.tech), DoorDash (careersatdoordash.com/blog), Uber (uber.com/blog), Harvey (harvey.ai/blog), Sierra (sierra.ai/blog), Linear (linear.app/now), Notion (notion.com/blog), Atlassian (atlassian.com/blog), GitHub (github.blog), Meta (engineering.fb.com), Cognition (cognition.com/blog), Cursor (cursor.com/blog) | Accounts from teams that run agent platforms in production: the most useful kind of source for the runtime pages. |
 | AI Engineer talks | https://ai.engineer | Talks by teams that run agent platforms. Transcripts are rough, so check figures against the slides. |
 | IETF WIMSE working group | https://datatracker.ietf.org/wg/wimse/documents/ | Drafts on agent identity. Drafts expire and are replaced. |
+
+For agents in games and live worlds:
+
+| Source | Where | Why it is here |
+|---|---|---|
+| Game AI Pro | http://www.gameaipro.com | Free chapters on shipped game AI. The last volume is from 2021. |
+| GDC Vault, AI and Games Conference, AI and Games | https://gdcvault.com, https://www.aiandgamesconference.com, https://www.aiandgames.com | Where studios tell how it was done. Often video only, so look for slides or a studio's own write-up. |
+| arXiv, by game and by lab | https://arxiv.org/list/cs.AI/recent, https://arxiv.org/list/cs.HC/recent | Electronic Arts, King, Riot, Ubisoft, Tencent, NetEase, KRAFTON, Sony and Google DeepMind publish here. Check whether the clock ran during the test. |
+| Epic documentation and news | https://dev.epicgames.com/documentation | Fortnite conversations, StateTree, the engine's MCP server. Pages carry an edit date. Changes of model, with speed and error figures, are announced in the [developer forum](https://forums.unrealengine.com/) and not in the documentation. |
+| Roblox newsroom, creator docs and developer forum | https://about.roblox.com/newsroom, https://create.roblox.com/docs, https://devforum.roblox.com | Moderation at scale, script capabilities, experience configs, generation during play. |
+| Artificial Analysis | https://artificialanalysis.ai | Independent latency and price figures for speech models, decision models and guard models. |
+| LiveKit and Twilio blogs | https://livekit.com/blog, https://www.twilio.com/en-us/blog | Turn detection and voice latency. Both sell the tools. |
+| Thinking Machines Lab, TypeSafe AI | https://thinkingmachines.ai, https://typesafe.ai | Models that listen while they talk, and small models that only choose. |
+| Hidden Door and Latitude | https://www.hiddendoor.co/blog, https://latitude.io | Two studios whose product is a model that narrates. Hidden Door writes about method. |
+| Worlds with agents as players | https://www.spacemolt.com/news, https://github.com/Julian-adv/OpenMMO, https://agentickingdoms.com | Field reports on tools, limits, bandwidth and abuse. |
+| European Commission on the AI Act | https://digital-strategy.ec.europa.eu | Guidelines and the first enforcement cases on disclosure. |
 
 ## Open leads
 
@@ -91,9 +107,43 @@ Found during the research on agent platforms and durable runtimes (18 November 2
 - OpenTelemetry's GenAI semantic conventions for agents, and anything on tracing a run across pauses and resumes.
 - The IETF drafts that Uber says it tracks for agent authentication.
 
+Found during the research on agents in games and live worlds (29 December 2026).
+
+Talks known only from an abstract, a report or slides:
+
+- GDC: "Behavior is Brittle" and "AI Arborist" (2017), Electronic Arts on Battlefield V test bots, automated testing in The Division (both 2019), Final Fantasy VII Remake quality assurance (2021), "Growing an AI Director into a Full Adventure Director" (2025), "Learning to Move" on ARC Raiders, and Tencent and the University of Bristol on speaking characters (2026).
+- [Hierarchical dynamic pathfinding for large voxel worlds](https://gdcvault.com/play/1025151/Hierarchical-Dynamic-Pathfinding-for-Large) (GDC 2018), the closest lead on path search in block worlds.
+- [Dimensional Double Shift session](https://www.aiandgamesconference.com/schedule/from-multiplayer-to-single-player-shipping-generative-ai-temps-in-dimensional-double-shift/) (October 2026): says that a stale view of the world hurts more than latency. The game ships in 2027.
+- "AI Commander Mode" in Honor of Kings: a customer page that could not be read.
+
+Papers read in part or by abstract:
+
+- [State World Models](https://arxiv.org/abs/2610.26811): code runs the rules and a model draws the picture.
+- [Structured knowledge trees for a detective game](https://arxiv.org/abs/2609.23043): fewer false clues from a model narrator, with a user study.
+- [SharedKV-BT](https://arxiv.org/abs/2610.07327): a menu of options for each node of a behaviour tree. [LAGEN](https://arxiv.org/abs/2612.08038): latency as part of the test. [PlanFence](https://arxiv.org/abs/2609.03340): plans that went stale.
+- [Human-like goalkeeping](https://arxiv.org/abs/2510.23216) and [human-like bots for tactical shooters](https://arxiv.org/abs/2501.00078): details and timings behind learned bots.
+- [Script2Play](https://arxiv.org/abs/2611.11136): scripts as teachers for a generated game's bots.
+- [When AI Deceives](https://arxiv.org/abs/2606.27689): what players say in reviews when they notice a deceiving character.
+- [Worth the wait?](https://arxiv.org/abs/2611.33050): how waiting and streaming change the judgement of an answer.
+- [Real AI agents with fake memories](https://arxiv.org/abs/2503.16248): false memories planted in agents that move money.
+- [Bandits in Prod](https://arxiv.org/abs/2609.01335): choosing an agent's settings on live traffic.
+- [AI Native Games: a survey and roadmap](https://arxiv.org/abs/2607.00527), and a study of open against hidden balancing between unequal players ([CHI 2014](https://doi.org/10.1145/2556288.2556963)).
+- Electronic Arts' paper on dynamic difficulty (WWW 2017). No readable copy was used.
+- The paper behind BotPrize 2026, and the study of players replaced by a model of themselves (CHI 2020).
+
+Posts, documentation and cases:
+
+- OpenAI, [Expanding on what we missed with sycophancy](https://openai.com/index/expanding-on-sycophancy/) (May 2025): release gates for behaviour that no eval had caught. For the eval pages.
+- Law and companion characters in games: [a review of US law for studios](https://journals.law.harvard.edu/jsel/2026/08/ai-companion-legislation-in-the-united-states-what-it-means-for-the-video-game-industry/) (August 2026) and [a table of state laws](https://astraea.law/insights/ai-companion-chatbot-laws-by-state). Both age within months.
+- Figma, [An update on plugin security](https://www.figma.com/blog/an-update-on-plugin-security/) (October 2019): swapping the sandbox under third-party code that is already in use.
+- [Real-Time World Crafting](https://arxiv.org/abs/2510.16952): players make spells in a safe small language.
+- Mantella, [Real-time NPCs](https://art-from-the-machine.github.io/Mantella/pages/real_time_npcs.html): settings that make a popular speaking mod quick, such as transcribing while the player still talks.
+- Commentators and cameras: Rocket League's director mode, the automatic director in CS:GO, Unity's CineCast, [Proact-VL](https://arxiv.org/abs/2603.03447). Nothing on this was read in full.
+- Not looked at: NVIDIA's ACE Game Agent SDK, SkyrimNET, the advisor in Total War: PHARAOH, the StarfallEx MCP server.
+
 ## Gaps to fill
 
-From the end of [overview.md](overview.md): guidance from labs other than Anthropic, fine-tuning, voice and multimodal products, cost, and product design for AI features.
+From the end of [overview.md](overview.md): guidance from labs other than Anthropic, fine-tuning, multimodal products, pricing, and product design for AI features.
 
 Added after a design review on 17 November 2026. For each, look first for a primary source from a team that runs it in production:
 
@@ -101,6 +151,16 @@ Added after a design review on 17 November 2026. For each, look first for a prim
 - Model gateways: routing, fallback to another model, and evals that cover the fallback.
 - Agents that operate an application's interface: browser and computer use, and tools a page declares for the agent.
 - Figures for the same practices measured on models from other labs.
+
+Added after the research on agents in games and live worlds on 29 December 2026. No published answer was found to any of these:
+
+- A model as director of a live session, measured against a rule-based director.
+- A model that tunes a live game's rules in production, with the results.
+- Free code written by a model and run in a large public world, with an account of what went wrong.
+- Several bots and several people measured together in one running world, by text or by voice.
+- One character followed with real players over months: cost, drift and whether people come back.
+- First-token times from a shipped game, and a model in the browser measured while a game is drawing.
+- Postmortems by the studios themselves on speaking characters that failed in public.
 
 Added after the research on agent platforms and durable runtimes on 18 November 2026:
 

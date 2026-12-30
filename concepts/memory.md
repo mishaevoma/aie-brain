@@ -1,8 +1,8 @@
 ---
 type: concept
 title: "Memory"
-updated: 2026-11-22
-reviewed: 2026-11-17
+updated: 2026-12-29
+reviewed: 2026-12-29
 status: evolving
 ---
 
@@ -37,8 +37,12 @@ From bottom to top [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-comp
 - Keep full transcripts or traces. Every kind of learning depends on a record of what the agent did, and notes need something to be checked against. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md) · [Chase, Apr 2026](../sources/2026-04-04-chase-continual-learning-for-ai-agents.md) · [Managed Agents, Apr 2026](../sources/2026-04-08-anthropic-managed-agents.md)
 - Give a capable model a memory folder and say what memory is for. Do not prescribe rigid rules: a "record only failures" rule cut the benefit sharply. Older models need explicit steps instead. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
 - Run an offline pass that checks notes against the record. One wrong note kept trapping an agent until it was corrected. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
+- Mark notes as claims to be tested, and look at what they contain. In a long game Sonnet 3.5 wrote down what characters had said, 31 files after 14,000 steps. At the same step Opus 4.6 had 10, among them lessons from its own failures. [Harness patterns, Apr 2026](../sources/2026-04-02-anthropic-harnessing-claudes-intelligence.md) · [Vision-only Pokémon, Jul 2026](../sources/2026-07-25-hu-vision-only-pokemon-replication.md)
+- Write down at once what cannot be looked up again. That is where a lost note decides success. [Harness decides success, Oct 2026](../sources/2026-10-19-lencevicius-harness-decides-success.md)
 - Keep the always-loaded layer to a short index. Preloaded notes cost tokens and spread their errors. Claude Code loads only the first 200 lines or 25 KB of its memory index. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
-- Select what to recall instead of replaying the whole history. On a chat-memory benchmark, models from four vendors all answered better from the relevant parts than from the full history. [Context rot, Jul 2025](../sources/2025-07-14-chroma-context-rot.md)
+- Select what to recall instead of replaying the whole history. On a chat-memory benchmark, models from four vendors all answered better from the relevant parts than from the full history. The parts were picked by hand, so this is the best case for recall. [Context rot, Jul 2025](../sources/2025-07-14-chroma-context-rot.md)
+- Search the original record before you build something that rewrites it into memories. With Qwen3-30B reading, plain search over the raw messages answered 78.0% of questions about the past on one benchmark, the best of six memory systems 64.0%. On a second it was 56.2% against 53.9%. With a weaker embedding model the lead on the first was gone. Written memories did better at noticing contradictions and things that were never said. [Raw history, Oct 2026](../sources/2026-10-17-zhou-explicit-memory-vs-raw-history.md)
+- Show standing instructions apart from other memories, at the top of the prompt. In one test the rule was found in all 20 cases and ignored in 13. In a second run with GPT-4.1 mini, listing it separately raised success from 52.6% to 94.7%. [Minimal memory, Nov 2026](../sources/2026-11-17-liu-rag-in-a-trenchcoat.md)
 - Use files before a memory product. [Chase, Jun 2026](../sources/2026-06-30-chase-wiki-memory.md)
 - For long tasks, have the agent keep working notes outside the window and read them back after a reset. [Context engineering, Sep 2025](../sources/2025-09-29-anthropic-context-engineering.md)
 - Give each concurrent writer its own page. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
@@ -52,12 +56,12 @@ Suh characterizes memory as largely solved, with company-specific dreaming a pos
 
 ## Risks and open questions
 
-- Memory can be poisoned: instruction files, memory files and state directories are all read back as trusted context. This is listed as an open problem. [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md)
+- Memory can be poisoned: instruction files, memory files and state directories are all read back as trusted context. This is listed as an open problem. [Containing Claude, May 2026](../sources/2026-05-25-anthropic-how-we-contain-claude.md) In a test of two open-source assistants on GPT-OSS-120B, one stored 34.25% of the planted texts and later acted on 17.40% of what it had stored. The other stored 66.67% and acted on 64.70% of that. The first has the narrower rule for saving. Record where each memory came from. [Memory poisoning, Jun 2026](../sources/2026-06-03-dash-memory-poisoning.md)
 - A model's judgement of what is worth keeping has improved a great deal. An older Claude model, Sonnet 3.7, accumulated 413 files and spent its steps on upkeep, where a recent one, Claude Fable 5, kept 10 small ones and got further. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
-- Every figure on this page was measured on Anthropic's models, on tasks Anthropic chose. In those tests the newest models wrote useful notes unaided, and an older one gained little until it was given explicit steps. Where another vendor's models fall is not measured in these sources, so test the model you run before trusting it to decide what to keep. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
+- The figures on writing notes were measured on Anthropic's models, on tasks Anthropic chose. In those tests the newest models wrote useful notes unaided, and an older one gained little until it was given explicit steps. How well another vendor's models judge what to keep is not measured there, so test the model you run. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
 - Still open: whether to write during the task or afterwards, how often to re-verify, and what maintaining representations costs in tokens and errors. [Agent memory, Nov 2026](../sources/2026-11-06-anthropic-components-of-agent-memory.md)
 - The same author who listed writing during the task as an option in April 2026 argues in November 2026 that, for shared company knowledge, working agents should flag and a background curator should write, because agents busy with their own goals leave the store full of contradictions. No measurement is given. [Chase, Apr 2026](../sources/2026-04-04-chase-continual-learning-for-ai-agents.md) · [Knowledge factory, Nov 2026](../sources/2026-11-21-chase-how-to-build-a-knowledge-factory.md)
 
 ## Related
 
-[LLM wiki](llm-wiki.md) · [Knowledge factory](knowledge-factory.md) · [Context layer](context-layer.md) · [Context engineering](context-engineering.md) · [Compounding](compounding.md) · [Managed agent runtimes](managed-agent-runtimes.md)
+[Characters that remember](persistent-characters.md) · [LLM wiki](llm-wiki.md) · [Knowledge factory](knowledge-factory.md) · [Context layer](context-layer.md) · [Context engineering](context-engineering.md) · [Compounding](compounding.md) · [Managed agent runtimes](managed-agent-runtimes.md)

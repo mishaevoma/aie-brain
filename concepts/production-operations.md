@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Running agents in production"
-updated: 2026-11-18
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -36,6 +36,7 @@ Quality can fall while the model stays the same, and pre-release evals will not 
 - Do not count on the platform to wait. After a deploy a Cloudflare Durable Object now keeps its old code while it waits to hibernate, by default for up to 300 seconds and at most for 24 hours, as a best effort. [Deferred code updates, Oct 2026](../sources/2026-10-30-cloudflare-durable-objects-defer-code-updates.md)
 - Keep a durable session log and a stateless loop. Creating sandboxes only when needed cut median time to first token by about 60% in one hosted service. [Managed Agents, Apr 2026](../sources/2026-04-08-anthropic-managed-agents.md)
 - Store each run as one thread of events and read its state from that: the current step, whether it is waiting, how often it has retried. [12-Factor Agents, Mar 2025](../sources/2025-03-30-humanlayer-12-factor-agents.md)
+- Let the health check watch what must advance, not the port that answers. In a live world whose loop froze on its first step, web requests went on succeeding for about an hour; the release now passes only after two steps in a row. [Hosting always-on agents, Dec 2026](../sources/2026-12-08-spacemolt-hosting-always-on-agents.md)
 - Trace decision patterns for debugging without reading conversation content. [Multi-agent research system, Jun 2025](../sources/2025-06-13-anthropic-multi-agent-research-system.md)
 
 **Scale the surroundings**
@@ -48,6 +49,7 @@ Quality can fall while the model stays the same, and pre-release evals will not 
 
 - Put admission control in front of agent work before scripts and other agents can start it from a command line. The queue, the limits and the cut-offs are on [background agents](background-agents.md). [Harvey talk, Nov 2026](../sources/2026-11-11-harvey-harness-has-to-finish-the-job.md)
 - Know what waiting costs. A sandbox held for a session sits idle for most of it. A workflow engine charges little for the wait, and bills the steps and often the retries. [Google, Nov 2026](../sources/2026-11-16-google-agents-are-sessions.md) · [Diagrid pricing, Sep 2026](../sources/2026-09-17-diagrid-durable-execution-pricing.md)
+- Choose rate limits from measured use, and charge more for a caller's faulty requests than for successes, but nothing for your own server's errors. One game operator sets the limits between what 99% and 99.9% of applications use, and returns the remaining budget with every answer. [Rate limiting, Oct 2025](../sources/2025-10-07-ccp-esi-rate-limiting.md)
 - Account for cost and usage per run, and cap it with a budget that the runtime enforces. [Harvey, Apr 2026](../sources/2026-04-07-harvey-building-spectre.md) · [Managed Agents docs, Nov 2026](../sources/2026-11-17-anthropic-managed-agents-overview.md) · [Meta, Mar 2026](../sources/2026-03-17-meta-ranking-engineer-agent.md)
 
 **Stay observable**
@@ -63,4 +65,4 @@ Quality can fall while the model stays the same, and pre-release evals will not 
 
 ## Related
 
-[Evals](evals.md) · [Trusting eval numbers](eval-validity.md) · [Harness](harness.md) · [Long-running agents](long-running-agents.md) · [Durable execution](durable-execution.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Side effects and approvals](side-effects.md) · [Permissions and sandboxing](sandboxing-and-permissions.md)
+[Evals](evals.md) · [Trusting eval numbers](eval-validity.md) · [Harness](harness.md) · [Long-running agents](long-running-agents.md) · [Durable execution](durable-execution.md) · [Agent platforms](agent-platforms.md) · [Background agents](background-agents.md) · [Side effects and approvals](side-effects.md) · [Permissions and sandboxing](sandboxing-and-permissions.md) · [Live parameters](live-parameters.md) · [Worlds open to agents](worlds-open-to-agents.md)

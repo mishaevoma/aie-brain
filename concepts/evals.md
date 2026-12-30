@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Evals"
-updated: 2026-11-17
+updated: 2026-12-29
 reviewed: 2026-11-17
 status: evolving
 ---
@@ -47,6 +47,7 @@ Without evals, a team learns about regressions from complaints and cannot tell w
 - Tools: realistic tasks that take many calls, with a held-out set. [Writing tools for agents, Sep 2025](../sources/2025-09-11-anthropic-writing-tools-for-agents.md)
 - Skills: checks built from your own corrections. [Shipper, Nov 2026](../sources/2026-11-15-shipper-compounding-skills.md)
 - Reviewers: past incidents with a one-sentence answer key, a control set of clean changes, and recall measured at each stage. [Osmani, 17 Nov 2026](../sources/2026-11-17-osmani-claude-code-team-verification.md)
+- Characters and bots in a live world: separate questions for human-likeness, enjoyment, consistency and speed (this brain's reading). In one puzzle game an average hid where two test bots stopped playing like people. See [evaluating bots](bot-evaluation.md). [When agents play differently, Nov 2026](../sources/2026-11-19-smirnov-human-agent-divergence.md)
 
 ## Where sources differ
 
@@ -58,4 +59,4 @@ Evals are one layer. Production monitoring, A/B tests, user feedback and transcr
 
 ## Related
 
-[Error analysis](error-analysis.md) · [Trusting eval numbers](eval-validity.md) · [Verification](verification.md) · [Harness](harness.md) · [Running agents in production](production-operations.md)
+[Error analysis](error-analysis.md) · [Trusting eval numbers](eval-validity.md) · [Verification](verification.md) · [Harness](harness.md) · [Running agents in production](production-operations.md) · [Evaluating bots, and bots as testers](bot-evaluation.md)
